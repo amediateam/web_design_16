@@ -22,7 +22,7 @@
     "priorUnit": 4,
     "priorBrowser": 27,
     "newUnit": 12,
-    "newBrowser": 14
+    "newBrowser": 17
   },
   "holds": [
     "Original source maps",
@@ -35,5 +35,6 @@
   "newOriginRequests": 0,
   "externalIntegrationsEnabled": 0,
   "deployed": false,
-  "advanceV2": false
+  "advanceV2": false,
+  "aliasCompatibility": "React Router canonical match for layout only; exact route registry remains unchanged"
 }
