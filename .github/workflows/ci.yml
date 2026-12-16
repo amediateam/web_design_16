@@ -40,6 +40,8 @@ jobs:
             esac
           done
           npx playwright install --with-deps chromium
+      - name: Verify CSP fixture probes before full suite
+        run: npx playwright test tests/browser/production-v18.spec.js --grep 'v18 CSP'
       - run: npm run test:e2e
       - run: node scripts/summarize-v15.mjs
       - uses: actions/download-artifact@v4
@@ -75,4 +77,5 @@ jobs:
             evidence/v18/
             evidence/acceptance-v18.json
             production-v18/
+            dist/
           if-no-files-found: warn

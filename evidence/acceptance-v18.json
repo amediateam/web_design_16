@@ -51,6 +51,26 @@
       "reason": "CSP attribute apostrophes encoded as &#39; by Vite; raw string assertion rejected equivalent policy",
       "browser": "NOT_RUN",
       "fix": "Decode CSP meta attribute apostrophes before exact policy assertion; no app/CSP changes"
+    },
+    {
+      "run": 49742461559,
+      "job": 153234129963,
+      "status": "BROWSER_ORACLE_FAILURE",
+      "unitPassed": 16,
+      "browserPassed": 176,
+      "browserFailed": 5,
+      "performanceGroupsPassed": 16,
+      "performanceSamples": 80,
+      "chunkTestsPassed": 2,
+      "lifecycleTestsPassed": 2,
+      "artifact": 16973003475,
+      "artifactSha256": "b615c0a82e8c45c0bd43f1b5a447a1f1fc746a782f02db73942a5b2368cd3017",
+      "failures": [
+        "xhr/external script/external image: CSP enforcement event present, browser request-attempt event also present; actual transport not established",
+        "websocket: routeWebSocket interception could mask CSP; event missing",
+        "form: enforcement event present; internal blocked navigation prevented h1 visibility"
+      ],
+      "fix": "Independent per-probe loopback receiver with positive HTTP control, actual HTTP and upgrade receipts zero, explicit enforced CSP event; no websocket interception on probe context; no post-block document visibility requirement for form. Full suite unchanged otherwise."
     }
   ]
 }

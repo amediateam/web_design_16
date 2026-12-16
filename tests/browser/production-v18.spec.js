@@ -1,5 +1,6 @@
 import {test,expect} from '@playwright/test';
 import fs from 'node:fs';
+import {createServer} from 'node:http';
 import {routes} from '../../src/config/routes.js';
 const out='production-v18',origin='http://127.0.0.1:4173';
 const profiles=[{name:'desktop',width:1440,height:900},{name:'mobile',width:390,height:844}];
@@ -15,27 +16,41 @@ const probes=[
  {key:'frame',directive:'frame-src'},{key:'form',directive:'form-action'},{key:'object',directive:'object-src'},{key:'base',directive:'base-uri'}
 ];
 for(const probe of probes)test('v18 CSP '+probe.key,async({page,context})=>{
- await isolate(context);await page.goto('/');await ready(page,routes[0]);const attempts=[];page.on('request',q=>{if(q.url().includes('__v18_probe__'))attempts.push(q.url())});
- await page.evaluate(key=>{
-  window.__v18Violations=[];document.addEventListener('securitypolicyviolation',e=>window.__v18Violations.push({directive:e.effectiveDirective,disposition:e.disposition}));
-  const p='/__v18_probe__/'+key,external='https://example.invalid'+p;
-  if(key==='fetch'){fetch(p).catch(()=>{})}
-  else if(key==='xhr'){const x=new XMLHttpRequest();x.open('GET',p);x.onerror=()=>{};try{x.send()}catch{}}
-  else if(key==='websocket'){try{const x=new WebSocket('ws://127.0.0.1:4173'+p);x.onerror=()=>{}}catch{}}
-  else if(key==='beacon'){navigator.sendBeacon(p,'synthetic')}
-  else if(key==='inline-script'){const e=document.createElement('script');e.textContent='window.__v18InlineExecuted=true';document.head.append(e)}
-  else if(key==='external-script'){const e=document.createElement('script');e.src=external;document.head.append(e)}
-  else if(key==='external-image'){const e=document.createElement('img');e.src=external;document.body.append(e)}
-  else if(key==='frame'){const e=document.createElement('iframe');e.src=p;document.body.append(e)}
-  else if(key==='form'){const e=document.createElement('form');e.action=p;e.method='post';document.body.append(e);e.submit()}
-  else if(key==='object'){const e=document.createElement('object');e.data=p;e.type='text/html';document.body.append(e)}
-  else if(key==='base'){const e=document.createElement('base');e.href=p;document.head.append(e)}
- },probe.key);
- await expect.poll(()=>page.evaluate(d=>window.__v18Violations.some(v=>v.disposition==='enforce'&&v.directive===d),probe.directive)).toBeTruthy();
- expect(attempts).toEqual([]);await expect(page.locator('h1')).toBeVisible();
- const events=await page.evaluate(()=>window.__v18Violations);if(probe.key==='inline-script')expect(await page.evaluate(()=>Boolean(window.__v18InlineExecuted))).toBe(false);
- if(probe.key==='base')expect(await page.evaluate(()=>document.baseURI)).not.toContain('__v18_probe__');
- save('security',probe.key,{key:probe.key,expectedDirective:probe.directive,enforced:events.some(v=>v.directive===probe.directive&&v.disposition==='enforce'),probeHttpRequests:attempts.length,scope:'CSP_EVENT_AND_HTTP_REQUEST_OBSERVATION'});
+ // The fixture measures real transport, not browser request-attempt notifications.
+ // All endpoints are loopback; no external destination and no WebSocket interception for these probes.
+ const receipts=[],upgrades=[],events=[],attempts=[];
+ const server=createServer((req,res)=>{receipts.push({method:req.method,path:req.url});res.writeHead(200,{'content-type':'text/plain','access-control-allow-origin':'*','connection':'close'});res.end('synthetic fixture')});
+ server.on('upgrade',(req,socket)=>{upgrades.push(req.url);socket.destroy()});
+ await new Promise((resolve,reject)=>{server.once('error',reject);server.listen(0,'127.0.0.1',resolve)});
+ try{
+  const fixture='http://127.0.0.1:'+server.address().port;
+  const positive=await context.request.get(fixture+'/positive-control');expect(positive.status()).toBe(200);expect(receipts).toHaveLength(1);receipts.length=0;
+  await context.route('**/*',route=>[origin,fixture].includes(new URL(route.request().url()).origin)?route.continue():route.abort('blockedbyclient'));
+  await page.exposeFunction('__recordV18Csp',v=>{events.push(v)});
+  await page.goto('/');await ready(page,routes[0]);page.on('request',q=>{if(q.url().includes('__v18_probe__'))attempts.push(q.resourceType())});
+  await page.evaluate(({key,fixture})=>{
+   document.addEventListener('securitypolicyviolation',e=>{void window.__recordV18Csp({directive:e.effectiveDirective,disposition:e.disposition})});
+   const target=fixture+'/__v18_probe__/'+key;
+   if(key==='fetch'){fetch(target).catch(()=>{})}
+   else if(key==='xhr'){const x=new XMLHttpRequest();x.open('GET',target);x.onerror=()=>{};try{x.send()}catch{}}
+   else if(key==='websocket'){try{const x=new WebSocket(target.replace(/^http/,'ws'));x.onerror=()=>{}}catch{}}
+   else if(key==='beacon'){navigator.sendBeacon(target,'synthetic')}
+   else if(key==='inline-script'){const e=document.createElement('script');e.textContent='window.__v18InlineExecuted=true';document.head.append(e)}
+   else if(key==='external-script'){const e=document.createElement('script');e.src=target;document.head.append(e)}
+   else if(key==='external-image'){const e=document.createElement('img');e.src=target;document.body.append(e)}
+   else if(key==='frame'){const e=document.createElement('iframe');e.src=target;document.body.append(e)}
+   else if(key==='form'){const e=document.createElement('form');e.action=target;e.method='post';document.body.append(e);e.submit()}
+   else if(key==='object'){const e=document.createElement('object');e.data=target;e.type='text/html';document.body.append(e)}
+   else if(key==='base'){const e=document.createElement('base');e.href=target;document.head.append(e)}
+  },{key:probe.key,fixture});
+  await expect.poll(()=>events.some(v=>v.disposition==='enforce'&&v.directive===probe.directive)).toBeTruthy();
+  // A blocked navigation may replace the document with an internal error page. The fixture and enforcement event are the oracle.
+  await new Promise(resolve=>setTimeout(resolve,250));
+  expect(receipts).toEqual([]);expect(upgrades).toEqual([]);
+  if(probe.key==='inline-script')expect(await page.evaluate(()=>Boolean(window.__v18InlineExecuted))).toBe(false);
+  if(probe.key==='base')expect(await page.evaluate(()=>document.baseURI)).not.toContain('__v18_probe__');
+  save('security',probe.key,{key:probe.key,expectedDirective:probe.directive,enforced:true,positiveControl:true,probeHttpRequests:receipts.length,probeWebSocketUpgrades:upgrades.length,browserRequestAttempts:attempts.length,scope:'ENFORCED_CSP_EVENT_AND_ACTUAL_LOOPBACK_FIXTURE_RECEIPTS'});
+ }finally{server.closeAllConnections();await new Promise(resolve=>server.close(resolve))}
 });
 test('v18 response security boundary inventory',async({page,context})=>{await isolate(context);const response=await page.goto('/');await ready(page,routes[0]);const h=await response.allHeaders();const meta=await page.locator('meta[http-equiv="Content-Security-Policy"]').getAttribute('content');expect(meta).toContain("connect-src 'none'");await expect(page.locator('meta[name=robots]')).toHaveAttribute('content','noindex,nofollow');
  const keys=['content-security-policy','strict-transport-security','x-content-type-options','x-frame-options','referrer-policy','permissions-policy','cross-origin-opener-policy'];save('security','headers',{scope:'VITE_PREVIEW_ONLY',httpStatus:response.status(),metaCsp:meta,headers:Object.fromEntries(keys.map(k=>[k,h[k]??null])),deploymentHeaders:'HOLD',frameAncestors:'HOLD',tls:'HOLD'});
