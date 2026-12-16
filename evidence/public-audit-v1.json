@@ -1,0 +1,1536 @@
+{
+  "origin": "https://www.owner.com/",
+  "pages": [
+    {
+      "url": "https://www.owner.com/",
+      "status": 200,
+      "final_url": "https://www.owner.com/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 454342,
+      "state": "FETCHED",
+      "sha256": "c0189ccfef2e163b97e6da6eba15921a7f6d0e8f24adc3281cdc5c68ebb4720a",
+      "scripts": [
+        "https://cmp.osano.com/AzqBqTUKofHpN9BP6/bc5de159-9bc3-41aa-835b-aa6932b07086/osano.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c%2F689e5ba67671442434f3ca35%2F6a517cdf22baabd2e32df8b4%2Fdatadogrum-1.0.0.js",
+        "https://www.owner.com/haqt6iy0yx2eNjliOTMzMGM4YjcwMTQyZTRlNWY3ZDNj/Bivoiw0mvMwT5MHpvzKh99s-Aw",
+        "https://www.owner.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+        "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.a3140c51201be139.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.c42549641b7d4501.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.7678e32879ac56c6.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.72533d9aae0f8576.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.155ea2100295e315.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.61d0cf372c33aec0.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.1646bc3d89ebc021.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.40429cc5.c962f13a1b50382d.js",
+        "https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js",
+        "https://cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js",
+        "https://cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js",
+        "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js",
+        "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js",
+        "https://cdn.jsdelivr.net/npm/split-type@0.3.4/public/index.js",
+        "https://unpkg.com/smooothy",
+        "https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js"
+      ],
+      "styles": [
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/css/owner-redesign-2026.webflow.shared.70a9ae38b.min.css"
+      ],
+      "inline_script_count": 21,
+      "html_markers": {
+        "data-wf-site": true,
+        "data-wf-page": true
+      },
+      "lexical_markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      }
+    },
+    {
+      "url": "https://www.owner.com/pricing",
+      "status": 200,
+      "final_url": "https://www.owner.com/pricing",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 417892,
+      "state": "FETCHED",
+      "sha256": "8cf24fb5799e6db26660d31415858daea49163936337749473a4043601588362",
+      "scripts": [
+        "https://cmp.osano.com/AzqBqTUKofHpN9BP6/bc5de159-9bc3-41aa-835b-aa6932b07086/osano.js",
+        "https://js.hsforms.net/forms/embed/v2.js",
+        "https://cdnjs.cloudflare.com/ajax/libs/cleave.js/1.6.0/cleave.min.js",
+        "https://cdnjs.cloudflare.com/ajax/libs/cleave.js/1.6.0/addons/cleave-phone.us.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c%2F689e5ba67671442434f3ca35%2F6a517cdf22baabd2e32df8b4%2Fdatadogrum-1.0.0.js",
+        "https://www.owner.com/haqt6iy0yx2eNjliOTMzMGM4YjcwMTQyZTRlNWY3ZDNj/Bivoiw0mvMwT5MHpvzKh99s-Aw",
+        "https://www.owner.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+        "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.7678e32879ac56c6.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.3cc512ae.609844688aba0b3e.js",
+        "https://cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js",
+        "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js",
+        "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js",
+        "https://cdn.jsdelivr.net/npm/split-type@0.3.4/public/index.js",
+        "https://unpkg.com/smooothy",
+        "https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js"
+      ],
+      "styles": [
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/css/owner-redesign-2026.webflow.shared.70a9ae38b.min.css"
+      ],
+      "inline_script_count": 20,
+      "html_markers": {
+        "data-wf-site": true,
+        "data-wf-page": true
+      },
+      "lexical_markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      }
+    },
+    {
+      "url": "https://www.owner.com/how-owner-works",
+      "status": 200,
+      "final_url": "https://www.owner.com/how-owner-works",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 114060,
+      "state": "FETCHED",
+      "sha256": "6dc117686b716f418e8fe79227014c12ce1bb32ae3c3d75608343b6a4cde4973",
+      "scripts": [
+        "https://cmp.osano.com/AzqBqTUKofHpN9BP6/bc5de159-9bc3-41aa-835b-aa6932b07086/osano.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c%2F689e5ba67671442434f3ca35%2F6a517cdf22baabd2e32df8b4%2Fdatadogrum-1.0.0.js",
+        "https://www.owner.com/haqt6iy0yx2eNjliOTMzMGM4YjcwMTQyZTRlNWY3ZDNj/Bivoiw0mvMwT5MHpvzKh99s-Aw",
+        "https://www.owner.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+        "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.a3140c51201be139.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.c42549641b7d4501.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.7678e32879ac56c6.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.72533d9aae0f8576.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.61d0cf372c33aec0.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.fd9b9ef8be011933.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.9ef23b89.415a3f6a6e5a0a37.js",
+        "https://cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js",
+        "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js",
+        "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js",
+        "https://cdn.jsdelivr.net/npm/split-type@0.3.4/public/index.js",
+        "https://unpkg.com/smooothy",
+        "https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js"
+      ],
+      "styles": [
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/css/owner-redesign-2026.webflow.shared.70a9ae38b.min.css"
+      ],
+      "inline_script_count": 17,
+      "html_markers": {
+        "data-wf-site": true,
+        "data-wf-page": true
+      },
+      "lexical_markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      }
+    },
+    {
+      "url": "https://www.owner.com/restaurant-website-ai",
+      "status": 200,
+      "final_url": "https://www.owner.com/restaurant-website-ai",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 198404,
+      "state": "FETCHED",
+      "sha256": "7dccf4aaabd97d1da3b6dbdcb3cbc15f4078ad620174e951d2f40db8250f7e4f",
+      "scripts": [
+        "https://cmp.osano.com/AzqBqTUKofHpN9BP6/bc5de159-9bc3-41aa-835b-aa6932b07086/osano.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c%2F689e5ba67671442434f3ca35%2F6a517cdf22baabd2e32df8b4%2Fdatadogrum-1.0.0.js",
+        "https://www.owner.com/haqt6iy0yx2eNjliOTMzMGM4YjcwMTQyZTRlNWY3ZDNj/Bivoiw0mvMwT5MHpvzKh99s-Aw",
+        "https://www.owner.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+        "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.7678e32879ac56c6.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.3cc512ae.609844688aba0b3e.js",
+        "https://cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js",
+        "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js",
+        "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js",
+        "https://cdn.jsdelivr.net/npm/split-type@0.3.4/public/index.js",
+        "https://unpkg.com/smooothy",
+        "https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js",
+        "https://player.vimeo.com/api/player.js"
+      ],
+      "styles": [
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/css/owner-redesign-2026.webflow.shared.70a9ae38b.min.css"
+      ],
+      "inline_script_count": 21,
+      "html_markers": {
+        "data-wf-site": true,
+        "data-wf-page": true
+      },
+      "lexical_markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      }
+    },
+    {
+      "url": "https://www.owner.com/restaurant-seo",
+      "status": 200,
+      "final_url": "https://www.owner.com/restaurant-seo",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 196287,
+      "state": "FETCHED",
+      "sha256": "b1b0e4b14dacda44c85b55b3c3fa3b8d85841534940f66a0084a3741541e503d",
+      "scripts": [
+        "https://cmp.osano.com/AzqBqTUKofHpN9BP6/bc5de159-9bc3-41aa-835b-aa6932b07086/osano.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c%2F689e5ba67671442434f3ca35%2F6a517cdf22baabd2e32df8b4%2Fdatadogrum-1.0.0.js",
+        "https://www.owner.com/haqt6iy0yx2eNjliOTMzMGM4YjcwMTQyZTRlNWY3ZDNj/Bivoiw0mvMwT5MHpvzKh99s-Aw",
+        "https://www.owner.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+        "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.7678e32879ac56c6.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.3cc512ae.609844688aba0b3e.js",
+        "https://cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js",
+        "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js",
+        "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js",
+        "https://cdn.jsdelivr.net/npm/split-type@0.3.4/public/index.js",
+        "https://unpkg.com/smooothy",
+        "https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js",
+        "https://player.vimeo.com/api/player.js"
+      ],
+      "styles": [
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/css/owner-redesign-2026.webflow.shared.70a9ae38b.min.css"
+      ],
+      "inline_script_count": 21,
+      "html_markers": {
+        "data-wf-site": true,
+        "data-wf-page": true
+      },
+      "lexical_markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      }
+    },
+    {
+      "url": "https://www.owner.com/case-studies",
+      "status": 200,
+      "final_url": "https://www.owner.com/case-studies",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 254122,
+      "state": "FETCHED",
+      "sha256": "b39141a7ce1c4ec1b0543d315c766079208969a1177b50250f9006f68e5a743d",
+      "scripts": [
+        "https://cmp.osano.com/AzqBqTUKofHpN9BP6/bc5de159-9bc3-41aa-835b-aa6932b07086/osano.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c%2F689e5ba67671442434f3ca35%2F6a517cdf22baabd2e32df8b4%2Fdatadogrum-1.0.0.js",
+        "https://www.owner.com/haqt6iy0yx2eNjliOTMzMGM4YjcwMTQyZTRlNWY3ZDNj/Bivoiw0mvMwT5MHpvzKh99s-Aw",
+        "https://www.owner.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+        "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.7678e32879ac56c6.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.3cc512ae.609844688aba0b3e.js",
+        "https://cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js",
+        "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js",
+        "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js",
+        "https://cdn.jsdelivr.net/npm/split-type@0.3.4/public/index.js",
+        "https://unpkg.com/smooothy",
+        "https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js"
+      ],
+      "styles": [
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/css/owner-redesign-2026.webflow.shared.70a9ae38b.min.css"
+      ],
+      "inline_script_count": 18,
+      "html_markers": {
+        "data-wf-site": true,
+        "data-wf-page": true
+      },
+      "lexical_markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      }
+    },
+    {
+      "url": "https://www.owner.com/blog",
+      "status": 200,
+      "final_url": "https://www.owner.com/blog",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 156032,
+      "state": "FETCHED",
+      "sha256": "8d3cceb1dafb490614f86f120272e00cf0e18cc238961fedd00b7e91e64f880a",
+      "scripts": [
+        "https://cmp.osano.com/AzqBqTUKofHpN9BP6/bc5de159-9bc3-41aa-835b-aa6932b07086/osano.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c%2F689e5ba67671442434f3ca35%2F6a517cdf22baabd2e32df8b4%2Fdatadogrum-1.0.0.js",
+        "https://www.owner.com/haqt6iy0yx2eNjliOTMzMGM4YjcwMTQyZTRlNWY3ZDNj/Bivoiw0mvMwT5MHpvzKh99s-Aw",
+        "https://www.owner.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+        "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.7678e32879ac56c6.js",
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.3cc512ae.609844688aba0b3e.js",
+        "https://cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js",
+        "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js",
+        "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js",
+        "https://cdn.jsdelivr.net/npm/split-type@0.3.4/public/index.js",
+        "https://unpkg.com/smooothy",
+        "https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js"
+      ],
+      "styles": [
+        "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/css/owner-redesign-2026.webflow.shared.70a9ae38b.min.css"
+      ],
+      "inline_script_count": 18,
+      "html_markers": {
+        "data-wf-site": true,
+        "data-wf-page": true
+      },
+      "lexical_markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      }
+    },
+    {
+      "url": "https://www.owner.com/demo",
+      "status": 200,
+      "final_url": "https://www.owner.com/demo",
+      "content_type": "text/html",
+      "bytes": 448423,
+      "state": "FETCHED",
+      "sha256": "d8c5d1fe5b12dd40c6eb7f4657bf110df3f32079f8e0d3425fe95462676590ed",
+      "scripts": [
+        "https://cmp.osano.com/AzqBqTUKofHpN9BP6/bc5de159-9bc3-41aa-835b-aa6932b07086/osano.js",
+        "https://www.owner.com/_apps/grader/assets/_astro/Root.astro_astro_type_script_index_0_lang.C8jFHZl2.js",
+        "https://maps.googleapis.com/maps/api/js",
+        "https://www.owner.com/_apps/grader/assets/_astro/demo.astro_astro_type_script_index_0_lang.CpdnFQjE.js"
+      ],
+      "styles": [],
+      "inline_script_count": 6,
+      "html_markers": {
+        "data-wf-site": false,
+        "data-wf-page": false
+      },
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      }
+    }
+  ],
+  "resources": [
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c%2F689e5ba67671442434f3ca35%2F6a517cdf22baabd2e32df8b4%2Fdatadogrum-1.0.0.js",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c%2F689e5ba67671442434f3ca35%2F6a517cdf22baabd2e32df8b4%2Fdatadogrum-1.0.0.js",
+      "content_type": "application/javascript",
+      "bytes": 653,
+      "state": "FETCHED",
+      "sha256": "45af14a8dfd4685fb7a2d93202d8b8d61dd4328b0cc290df1f7136560472b613",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://www.owner.com/haqt6iy0yx2eNjliOTMzMGM4YjcwMTQyZTRlNWY3ZDNj/Bivoiw0mvMwT5MHpvzKh99s-Aw",
+      "status": 200,
+      "final_url": "https://www.owner.com/haqt6iy0yx2eNjliOTMzMGM4YjcwMTQyZTRlNWY3ZDNj/Bivoiw0mvMwT5MHpvzKh99s-Aw",
+      "content_type": "application/javascript; charset=UTF-8",
+      "bytes": 660138,
+      "state": "FETCHED",
+      "sha256": "0523f3586fc6fcdad34bedd91f0615c24083c90ba53df399bc18a638587efe55",
+      "lexical_markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": [
+        "https://www.owner.com/analytics.js",
+        "https://www.owner.com/gtm.js"
+      ]
+    },
+    {
+      "url": "https://www.owner.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      "status": 200,
+      "final_url": "https://www.owner.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      "content_type": "application/javascript",
+      "bytes": 1239,
+      "state": "FETCHED",
+      "sha256": "2595496fe48df6fcf9b1bc57c29a744c121eb4dd11566466bc13d2e52e6bbcc8",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.a3140c51201be139.js",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.a3140c51201be139.js",
+      "content_type": "text/javascript",
+      "bytes": 41433,
+      "state": "FETCHED",
+      "sha256": "f10c6fa12764374e526e2e99726c4fc5df492aa1357286b5e5a2342ce5341f54",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": true,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.c42549641b7d4501.js",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.c42549641b7d4501.js",
+      "content_type": "text/javascript",
+      "bytes": 304844,
+      "state": "FETCHED",
+      "sha256": "607722432d4ddeba975fd45aad48dd4ac68c28c8b8511f25b64f3a5c1e86fc06",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": true,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.7678e32879ac56c6.js",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.7678e32879ac56c6.js",
+      "content_type": "text/javascript",
+      "bytes": 50709,
+      "state": "FETCHED",
+      "sha256": "0cdcf4f4aff7c8bc8449008f9bacb6cd293c4f00467b116c6740cb151a4a761c",
+      "lexical_markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": true,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.72533d9aae0f8576.js",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.72533d9aae0f8576.js",
+      "content_type": "text/javascript",
+      "bytes": 78497,
+      "state": "FETCHED",
+      "sha256": "1873bacccc6e26a36a72555ded653c757250deb8990accdd093145fd69c3cec0",
+      "lexical_markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": true,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.155ea2100295e315.js",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.155ea2100295e315.js",
+      "content_type": "text/javascript",
+      "bytes": 224383,
+      "state": "FETCHED",
+      "sha256": "d93ee1e0b6ce8dcacb82e0bf6795509366b256c74a3d401f588b11ba29a2ec6d",
+      "lexical_markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": true,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.61d0cf372c33aec0.js",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.61d0cf372c33aec0.js",
+      "content_type": "text/javascript",
+      "bytes": 17367,
+      "state": "FETCHED",
+      "sha256": "2837995fa343e17d8ec3f769dd49146291ac87585cc11afda72446551cd4db8b",
+      "lexical_markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": true,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.1646bc3d89ebc021.js",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.1646bc3d89ebc021.js",
+      "content_type": "text/javascript",
+      "bytes": 10160,
+      "state": "FETCHED",
+      "sha256": "da1f338bba665fd920e1e008910cfff106dfea4273343fb11654b2981f2f135a",
+      "lexical_markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": true,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.40429cc5.c962f13a1b50382d.js",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.40429cc5.c962f13a1b50382d.js",
+      "content_type": "text/javascript",
+      "bytes": 51601,
+      "state": "FETCHED",
+      "sha256": "70c6e846ca8dc1bd06249bf6308d99756fd1420148d614931997973c69f0db28",
+      "lexical_markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": true,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js",
+      "content_type": "text/javascript",
+      "bytes": 72927,
+      "state": "FETCHED",
+      "sha256": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js",
+      "content_type": "text/javascript",
+      "bytes": 44575,
+      "state": "FETCHED",
+      "sha256": "b0b14d67b55b0c43c756ac0b106cfcb09d0879945f6ead64451065b0672916a2",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/css/owner-redesign-2026.webflow.shared.70a9ae38b.min.css",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/css/owner-redesign-2026.webflow.shared.70a9ae38b.min.css",
+      "content_type": "text/css",
+      "bytes": 507768,
+      "state": "FETCHED",
+      "sha256": "8ad6245387e862f2f9968f3f9972efa6912e78ed325f36d62e8fa5a98c95f1c9",
+      "lexical_markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.3cc512ae.609844688aba0b3e.js",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.3cc512ae.609844688aba0b3e.js",
+      "content_type": "text/javascript",
+      "bytes": 1085,
+      "state": "FETCHED",
+      "sha256": "e98334522aca8ed75689987e6010e2881abb1a41bcefb9774b87401dd1cb3214",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": true,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.fd9b9ef8be011933.js",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.fd9b9ef8be011933.js",
+      "content_type": "text/javascript",
+      "bytes": 45685,
+      "state": "FETCHED",
+      "sha256": "14b98ab531532c02c7e7d98f2802ee20ad0f25c09db423488966357da71fcf14",
+      "lexical_markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": true,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.9ef23b89.415a3f6a6e5a0a37.js",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.9ef23b89.415a3f6a6e5a0a37.js",
+      "content_type": "text/javascript",
+      "bytes": 1893,
+      "state": "FETCHED",
+      "sha256": "14f56f4b138c12f72bea428c1d55c052267b942c2e8c1389e53e0488a93765a9",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": true,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/Root.astro_astro_type_script_index_0_lang.C8jFHZl2.js",
+      "status": 200,
+      "final_url": "https://www.owner.com/_apps/grader/assets/_astro/Root.astro_astro_type_script_index_0_lang.C8jFHZl2.js",
+      "content_type": "text/javascript",
+      "bytes": 285,
+      "state": "FETCHED",
+      "sha256": "9b334395fe895059107c887d81c73356163898fcd46fb5886cfbabbb73183109",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": [
+        "https://www.owner.com/_apps/grader/assets/_astro/datadog.BT1CTkzL.js",
+        "https://www.owner.com/_apps/grader/assets/_astro/isInternalOwnerEmbed.7mq1TQ7Y.js",
+        "https://www.owner.com/_apps/grader/assets/_astro/osano.D0LeXEKL.js",
+        "https://www.owner.com/_apps/grader/assets/_astro/posthog.efTM9phH.js"
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/demo.astro_astro_type_script_index_0_lang.CpdnFQjE.js",
+      "status": 200,
+      "final_url": "https://www.owner.com/_apps/grader/assets/_astro/demo.astro_astro_type_script_index_0_lang.CpdnFQjE.js",
+      "content_type": "text/javascript",
+      "bytes": 99,
+      "state": "FETCHED",
+      "sha256": "b5047b94692633455e7108eb533253aa40a7f9766f1e6ab0856ab3ac8d7ac8f0",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": [
+        "https://www.owner.com/_apps/grader/assets/_astro/intercom.CMNwOsd6.js"
+      ]
+    },
+    {
+      "url": "https://www.owner.com/analytics.js",
+      "state": "HTTP_ERROR",
+      "status": 404
+    },
+    {
+      "url": "https://www.owner.com/gtm.js",
+      "state": "HTTP_ERROR",
+      "status": 404
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/posthog.efTM9phH.js",
+      "status": 200,
+      "final_url": "https://www.owner.com/_apps/grader/assets/_astro/posthog.efTM9phH.js",
+      "content_type": "text/javascript",
+      "bytes": 12650,
+      "state": "FETCHED",
+      "sha256": "26d8da44032cfb5446f22432274e572ca3a47e033ba0364672ad1bea4441785c",
+      "lexical_markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": [
+        "https://www.owner.com/_apps/grader/assets/_astro/env.DV7Q5qI2.js",
+        "https://www.owner.com/_apps/grader/assets/_astro/featureFlags.g5fBknya.js",
+        "https://www.owner.com/_apps/grader/assets/_astro/graderLocale.DbSZbfTd.js",
+        "https://www.owner.com/_apps/grader/assets/_astro/graderSurfaces.BT0dIcax.js",
+        "https://www.owner.com/_apps/grader/assets/_astro/module.7gWLvw4D.js",
+        "https://www.owner.com/_apps/grader/assets/_astro/phone.C7XUb0Lf.js",
+        "https://www.owner.com/_apps/grader/assets/_astro/reportLinkKey.D2RqLVl5.js"
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/osano.D0LeXEKL.js",
+      "status": 200,
+      "final_url": "https://www.owner.com/_apps/grader/assets/_astro/osano.D0LeXEKL.js",
+      "content_type": "text/javascript",
+      "bytes": 1769,
+      "state": "FETCHED",
+      "sha256": "833b654b3675d9ad8739c73f359fb88e21e93becfc7c083efdb5e8d746af9b9e",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": [
+        "https://www.owner.com/_apps/grader/assets/_astro/module.7gWLvw4D.js"
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/datadog.BT1CTkzL.js",
+      "status": 200,
+      "final_url": "https://www.owner.com/_apps/grader/assets/_astro/datadog.BT1CTkzL.js",
+      "content_type": "text/javascript",
+      "bytes": 17735,
+      "state": "FETCHED",
+      "sha256": "181d2b939b498d40f10990717dd60cdc64193138794b75cadf30490087f84434",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": [
+        "https://www.owner.com/_apps/grader/assets/_astro/env.DV7Q5qI2.js",
+        "https://www.owner.com/_apps/grader/assets/_astro/main.BXm1TPGT.js",
+        "https://www.owner.com/_apps/grader/assets/_astro/posthog.efTM9phH.js"
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/isInternalOwnerEmbed.7mq1TQ7Y.js",
+      "status": 200,
+      "final_url": "https://www.owner.com/_apps/grader/assets/_astro/isInternalOwnerEmbed.7mq1TQ7Y.js",
+      "content_type": "text/javascript",
+      "bytes": 979,
+      "state": "FETCHED",
+      "sha256": "d1e0f2088c7307983a53378680755c400635828a5fc1a846dbff50596fde4169",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/intercom.CMNwOsd6.js",
+      "status": 200,
+      "final_url": "https://www.owner.com/_apps/grader/assets/_astro/intercom.CMNwOsd6.js",
+      "content_type": "text/javascript",
+      "bytes": 4254,
+      "state": "FETCHED",
+      "sha256": "2b34e6b3836bdfc48bbe62e954f761db30190a3aba98a225fba21ffa49dadd64",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": [
+        "https://www.owner.com/_apps/grader/assets/_astro/env.DV7Q5qI2.js",
+        "https://www.owner.com/_apps/grader/assets/_astro/featureFlags.g5fBknya.js",
+        "https://www.owner.com/_apps/grader/assets/_astro/react.Bg3d_2vx.js",
+        "https://www.owner.com/_apps/grader/assets/_astro/usePostHogFeatureFlagsReady.DBr_Pany.js"
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/module.7gWLvw4D.js",
+      "status": 200,
+      "final_url": "https://www.owner.com/_apps/grader/assets/_astro/module.7gWLvw4D.js",
+      "content_type": "text/javascript",
+      "bytes": 364007,
+      "state": "FETCHED",
+      "sha256": "f38b9d9a570950d27d4f115a81fd8bdd5a4a8325c153211ca7ea2dc8f9569129",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/env.DV7Q5qI2.js",
+      "status": 200,
+      "final_url": "https://www.owner.com/_apps/grader/assets/_astro/env.DV7Q5qI2.js",
+      "content_type": "text/javascript",
+      "bytes": 1097,
+      "state": "FETCHED",
+      "sha256": "56fea6f2b552cc9a030565e6467ba5b60fb565bac8740be773229698fde34b62",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/graderSurfaces.BT0dIcax.js",
+      "status": 200,
+      "final_url": "https://www.owner.com/_apps/grader/assets/_astro/graderSurfaces.BT0dIcax.js",
+      "content_type": "text/javascript",
+      "bytes": 3868,
+      "state": "FETCHED",
+      "sha256": "25a7885af08debc1eade73e31f639f1fd294a05769a47521b6ed5f0419c9ada2",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/featureFlags.g5fBknya.js",
+      "status": 200,
+      "final_url": "https://www.owner.com/_apps/grader/assets/_astro/featureFlags.g5fBknya.js",
+      "content_type": "text/javascript",
+      "bytes": 3428,
+      "state": "FETCHED",
+      "sha256": "a6f8fc922c53f8c212ac975eb46714a7fe1243cc34ce387b166dd534289187ac",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/graderLocale.DbSZbfTd.js",
+      "status": 200,
+      "final_url": "https://www.owner.com/_apps/grader/assets/_astro/graderLocale.DbSZbfTd.js",
+      "content_type": "text/javascript",
+      "bytes": 1360,
+      "state": "FETCHED",
+      "sha256": "7025b803970ba49499bb26d75a44ef0df7063e5f7fc4dc839c9714d97c078aec",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/reportLinkKey.D2RqLVl5.js",
+      "status": 200,
+      "final_url": "https://www.owner.com/_apps/grader/assets/_astro/reportLinkKey.D2RqLVl5.js",
+      "content_type": "text/javascript",
+      "bytes": 1060,
+      "state": "FETCHED",
+      "sha256": "983bd1042a50f5fba9f8d7cbde2fa1e1a3652b76df5e18b810ea99b9187cb351",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/phone.C7XUb0Lf.js",
+      "status": 200,
+      "final_url": "https://www.owner.com/_apps/grader/assets/_astro/phone.C7XUb0Lf.js",
+      "content_type": "text/javascript",
+      "bytes": 700,
+      "state": "FETCHED",
+      "sha256": "1d5abca21e663972ebfc56f9f313affc740ed4dc30f3c3297e1c058c1253ca7b",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/main.BXm1TPGT.js",
+      "status": 200,
+      "final_url": "https://www.owner.com/_apps/grader/assets/_astro/main.BXm1TPGT.js",
+      "content_type": "text/javascript",
+      "bytes": 169341,
+      "state": "FETCHED",
+      "sha256": "49fbffcbfae79e5b9e93331c80e4c5028875573b6dfb04593df3cfcaf14be03c",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": [
+        "https://www.owner.com/_apps/grader/assets/_astro/preload-helper.C8D_Bk6_.js"
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/react.Bg3d_2vx.js",
+      "status": 200,
+      "final_url": "https://www.owner.com/_apps/grader/assets/_astro/react.Bg3d_2vx.js",
+      "content_type": "text/javascript",
+      "bytes": 8822,
+      "state": "FETCHED",
+      "sha256": "b49ba2d3084a28be1fed492bce05e95dbe2dff81229be1aab477ba054766d629",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/usePostHogFeatureFlagsReady.DBr_Pany.js",
+      "status": 200,
+      "final_url": "https://www.owner.com/_apps/grader/assets/_astro/usePostHogFeatureFlagsReady.DBr_Pany.js",
+      "content_type": "text/javascript",
+      "bytes": 1512,
+      "state": "FETCHED",
+      "sha256": "94b90630bca2cd1882006dfa6d4dece33213eb95213b4916e918569e9da142f1",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": [
+        "https://www.owner.com/_apps/grader/assets/_astro/react.Bg3d_2vx.js"
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/preload-helper.C8D_Bk6_.js",
+      "status": 200,
+      "final_url": "https://www.owner.com/_apps/grader/assets/_astro/preload-helper.C8D_Bk6_.js",
+      "content_type": "text/javascript",
+      "bytes": 1581,
+      "state": "FETCHED",
+      "sha256": "e8bb6b559567b20c6a287a19e9b31284ab3aa9fc71e4ef8b7da5bddcd51d674b",
+      "lexical_markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "lexical_dependency_candidates": []
+    }
+  ],
+  "maps": [
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c%2F689e5ba67671442434f3ca35%2F6a517cdf22baabd2e32df8b4%2Fdatadogrum-1.0.0.js.map",
+      "state": "HTTP_ERROR",
+      "status": 403,
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c%2F689e5ba67671442434f3ca35%2F6a517cdf22baabd2e32df8b4%2Fdatadogrum-1.0.0.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://www.owner.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js.map",
+      "state": "HTTP_ERROR",
+      "status": 404,
+      "discovery": [
+        {
+          "from": "https://www.owner.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.a3140c51201be139.js.map",
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.a3140c51201be139.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.c42549641b7d4501.js.map",
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.c42549641b7d4501.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.7678e32879ac56c6.js.map",
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.7678e32879ac56c6.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.72533d9aae0f8576.js.map",
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.72533d9aae0f8576.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.155ea2100295e315.js.map",
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.155ea2100295e315.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.61d0cf372c33aec0.js.map",
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.61d0cf372c33aec0.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.1646bc3d89ebc021.js.map",
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.1646bc3d89ebc021.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.40429cc5.c962f13a1b50382d.js.map",
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.40429cc5.c962f13a1b50382d.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js.map",
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js.map",
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/css/owner-redesign-2026.webflow.shared.70a9ae38b.min.css.map",
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/css/owner-redesign-2026.webflow.shared.70a9ae38b.min.css",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.3cc512ae.609844688aba0b3e.js.map",
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.3cc512ae.609844688aba0b3e.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.fd9b9ef8be011933.js.map",
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.fd9b9ef8be011933.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.9ef23b89.415a3f6a6e5a0a37.js.map",
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.9ef23b89.415a3f6a6e5a0a37.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/Root.astro_astro_type_script_index_0_lang.C8jFHZl2.js.map",
+      "state": "HTTP_ERROR",
+      "status": 508,
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/Root.astro_astro_type_script_index_0_lang.C8jFHZl2.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/demo.astro_astro_type_script_index_0_lang.CpdnFQjE.js.map",
+      "state": "HTTP_ERROR",
+      "status": 508,
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/demo.astro_astro_type_script_index_0_lang.CpdnFQjE.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/posthog.efTM9phH.js.map",
+      "state": "HTTP_ERROR",
+      "status": 508,
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/posthog.efTM9phH.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/osano.D0LeXEKL.js.map",
+      "state": "HTTP_ERROR",
+      "status": 508,
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/osano.D0LeXEKL.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/datadog.BT1CTkzL.js.map",
+      "state": "HTTP_ERROR",
+      "status": 508,
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/datadog.BT1CTkzL.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/isInternalOwnerEmbed.7mq1TQ7Y.js.map",
+      "state": "HTTP_ERROR",
+      "status": 508,
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/isInternalOwnerEmbed.7mq1TQ7Y.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/intercom.CMNwOsd6.js.map",
+      "state": "HTTP_ERROR",
+      "status": 508,
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/intercom.CMNwOsd6.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/module.7gWLvw4D.js.map",
+      "state": "HTTP_ERROR",
+      "status": 508,
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/module.7gWLvw4D.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/env.DV7Q5qI2.js.map",
+      "state": "HTTP_ERROR",
+      "status": 508,
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/env.DV7Q5qI2.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/graderSurfaces.BT0dIcax.js.map",
+      "state": "HTTP_ERROR",
+      "status": 508,
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/graderSurfaces.BT0dIcax.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/featureFlags.g5fBknya.js.map",
+      "state": "HTTP_ERROR",
+      "status": 508,
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/featureFlags.g5fBknya.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/graderLocale.DbSZbfTd.js.map",
+      "state": "HTTP_ERROR",
+      "status": 508,
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/graderLocale.DbSZbfTd.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/reportLinkKey.D2RqLVl5.js.map",
+      "state": "HTTP_ERROR",
+      "status": 508,
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/reportLinkKey.D2RqLVl5.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/phone.C7XUb0Lf.js.map",
+      "state": "HTTP_ERROR",
+      "status": 508,
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/phone.C7XUb0Lf.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/main.BXm1TPGT.js.map",
+      "state": "HTTP_ERROR",
+      "status": 508,
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/main.BXm1TPGT.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/react.Bg3d_2vx.js.map",
+      "state": "HTTP_ERROR",
+      "status": 508,
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/react.Bg3d_2vx.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/usePostHogFeatureFlagsReady.DBr_Pany.js.map",
+      "state": "HTTP_ERROR",
+      "status": 508,
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/usePostHogFeatureFlagsReady.DBr_Pany.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    },
+    {
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/preload-helper.C8D_Bk6_.js.map",
+      "state": "HTTP_ERROR",
+      "status": 508,
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/preload-helper.C8D_Bk6_.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ]
+    }
+  ],
+  "discovered_routes": [
+    "",
+    "/",
+    "/accessibility",
+    "/agent",
+    "/ai-phone-ordering",
+    "/automatic-marketing",
+    "/b",
+    "/blog",
+    "/blog-author/adam-guild",
+    "/blog-author/hengameh-stanfield",
+    "/blog-category/increase-sales",
+    "/blog-category/industry-trends-data",
+    "/blog-category/marketing-strategy",
+    "/blog-category/restaurant-software",
+    "/blog-category/restaurant-websites",
+    "/blog/197-best-pizzeria-slogans-you-can-use-for-free-2019",
+    "/blog/97-best-burger-captions-for-instagram",
+    "/blog/97-best-pizza-captions-for-instagram",
+    "/blog/97-best-restaurant-captions-for-instagram",
+    "/blog/97-best-taco-captions-for-instagram",
+    "/blog/ai-for-restaurants",
+    "/blog/ai-phone-ordering-for-restaurants",
+    "/blog/average-restaurant-profit-margin",
+    "/blog/best-ai-phone-ordering-systems-for-restaurants",
+    "/blog/best-apps-for-restaurant-owners",
+    "/blog/best-pizza-websites",
+    "/blog/best-restaurant-crms",
+    "/blog/best-restaurant-websites",
+    "/blog/catering-delivery-apps",
+    "/blog/catering-marketing",
+    "/blog/common-restaurant-website-mistakes",
+    "/blog/digital-marketing-for-restaurants",
+    "/blog/email-marketing-for-restaurants",
+    "/blog/food-cost-percentage",
+    "/blog/food-delivery-statistics",
+    "/blog/food-trends",
+    "/blog/google-business-profiles-for-restaurants",
+    "/blog/google-reviews-restaurants",
+    "/blog/how-much-does-a-restaurant-website-cost",
+    "/blog/how-to-create-a-restaurant-marketing-plan",
+    "/blog/how-to-create-a-restaurant-website",
+    "/blog/how-to-create-online-ordering-restaurant",
+    "/blog/how-to-increase-average-check-size",
+    "/blog/how-to-increase-restaurant-sales",
+    "/blog/how-to-make-a-menu",
+    "/blog/instagram-for-restaurants",
+    "/blog/local-restaurant-marketing",
+    "/blog/local-seo-for-restaurants",
+    "/blog/menu-engineering",
+    "/blog/menu-pricing",
+    "/blog/mobile-app-for-restaurants",
+    "/blog/mobile-marketing-for-restaurants",
+    "/blog/online-ordering-benefits-restaurants",
+    "/blog/online-ordering-delivery-multi-location-restaurant",
+    "/blog/online-ordering-system-for-restaurants",
+    "/blog/online-ordering-system-restaurants-increase-sales",
+    "/blog/pizza-advertising-ideas",
+    "/blog/pizza-marketing-strategy",
+    "/blog/pos-reporting",
+    "/blog/pos-restaurant-meaning",
+    "/blog/restaurant-accounting",
+    "/blog/restaurant-analytics",
+    "/blog/restaurant-branding-more-direct-orders",
+    "/blog/restaurant-business-plan",
+    "/blog/restaurant-costs",
+    "/blog/restaurant-customer-retention",
+    "/blog/restaurant-description",
+    "/blog/restaurant-failure-rate",
+    "/blog/restaurant-growth",
+    "/blog/restaurant-growth-secrets-guides",
+    "/blog/restaurant-loyalty-programs",
+    "/blog/restaurant-management-software",
+    "/blog/restaurant-marketing",
+    "/blog/restaurant-marketing-ideas",
+    "/blog/restaurant-marketing-tools",
+    "/blog/restaurant-menu-examples",
+    "/blog/restaurant-mobile-app",
+    "/blog/restaurant-pos-launch-plan",
+    "/blog/restaurant-pos-system-cost",
+    "/blog/restaurant-pos-system-features",
+    "/blog/restaurant-prime-cost",
+    "/blog/restaurant-promotion-ideas",
+    "/blog/restaurant-review-management",
+    "/blog/restaurant-seo-services",
+    "/blog/restaurant-tech-stack",
+    "/blog/restaurant-trends",
+    "/blog/restaurant-website-design",
+    "/blog/seo-for-restaurants",
+    "/blog/seo-keywords-for-restaurants",
+    "/blog/sms-marketing-for-restaurants",
+    "/blog/social-media-for-restaurants",
+    "/blog/the-complete-guide-to-online-ordering-systems-for-restaurants",
+    "/blog/the-ultimate-guide-to-chatgpt-for-restaurants-how-to-get-recommended-in-ai-search",
+    "/blog/third-party-vs-direct-ordering",
+    "/blog/toast-competitors",
+    "/blog/toast-vs-clover",
+    "/blog/toast-vs-square",
+    "/blog/website-builders-for-restaurants",
+    "/branded-apps",
+    "/builders-wanted",
+    "/c",
+    "/ca/pricing",
+    "/careers",
+    "/case-studies",
+    "/case-studies/arzeh-grill",
+    "/case-studies/ashleys-cafe",
+    "/case-studies/cyclo-noodles",
+    "/case-studies/goi-cuon",
+    "/case-studies/gyro-concept",
+    "/case-studies/hillcrust-pizza",
+    "/case-studies/karv-greek-kouzina",
+    "/case-studies/mattengas-pizzeria",
+    "/case-studies/metro-pizza",
+    "/case-studies/rig-a-tonys",
+    "/case-studies/saffron",
+    "/case-studies/salud",
+    "/case-studies/samos-oaxaca",
+    "/case-studies/san-diego-kabob-shack",
+    "/case-studies/sushi-addicts",
+    "/case-studies/sushi-me-rollin",
+    "/case-studies/suzies-fusion-cuisine",
+    "/case-studies/talkin-tacos",
+    "/case-studies/the-hunger-tamer",
+    "/case-studies/township-line-pizza",
+    "/catering",
+    "/cdn-cgi/l/email-protection",
+    "/copyright-policy",
+    "/customer-stories/6th-street-deli",
+    "/customer-stories/arzeh-grill",
+    "/customer-stories/berry-forkin-good",
+    "/customer-stories/chili-hots",
+    "/customer-stories/kabob-shack",
+    "/customer-stories/mattengas-pizzeria",
+    "/customer-stories/samos-oaxaca",
+    "/customer-stories/sauce-wing-co",
+    "/customer-stories/suzies-fusion-cuisine",
+    "/customer-stories/talkin-tacos",
+    "/customer-stories/the-hunger-tamer",
+    "/customer-stories/township-line-pizza",
+    "/d",
+    "/delivery",
+    "/demo",
+    "/disclaimer",
+    "/email-sms-marketing",
+    "/funnel-demo-requested",
+    "/givefront-joins-owner",
+    "/how-owner-works",
+    "/kitchen-tablet",
+    "/leadership",
+    "/listings-management",
+    "/loyalty-rewards",
+    "/marketplace-integrations",
+    "/mobile",
+    "/online-menu",
+    "/online-ordering",
+    "/our-story",
+    "/owner-affiliate",
+    "/partner-request",
+    "/partner-with-owner",
+    "/platform-terms",
+    "/pos",
+    "/pos-integrations",
+    "/pos-subscription-fee-waiver-terms",
+    "/press",
+    "/pricing",
+    "/privacy-policy",
+    "/push-notifications",
+    "/reporting-analytics",
+    "/restaurant-participation-agreement",
+    "/restaurant-seo",
+    "/restaurant-website-ai",
+    "/reviews",
+    "/reviews-engine",
+    "/smart-upsells",
+    "/support",
+    "/website-terms"
+  ],
+  "supporting_documents": [
+    {
+      "url": "https://www.owner.com/robots.txt",
+      "status": 200,
+      "final_url": "https://www.owner.com/robots.txt",
+      "content_type": "text/plain; charset=utf-8",
+      "bytes": 449,
+      "state": "FETCHED",
+      "sha256": "67285c122ea48a59c5d9d029ed98f99f13247d234256ac00758d1c9c7c379ee1"
+    },
+    {
+      "url": "https://www.owner.com/sitemap.xml",
+      "status": 200,
+      "final_url": "https://www.owner.com/sitemap.xml",
+      "content_type": "application/xml; charset=utf-8",
+      "bytes": 24755,
+      "state": "FETCHED",
+      "sha256": "ed9e4158381622c48424a032dab823021bd8ebc8c6e16266f7263907f0562e26",
+      "location_count": 169
+    }
+  ],
+  "limitations": [
+    "Lexical candidates are not proven runtime edges.",
+    "No source, source map contents or media published.",
+    "Queries omitted; resources requiring query signatures may be unavailable.",
+    "Bounded crawl; no bypass of access controls."
+  ],
+  "remaining_asset_queue": 0,
+  "unprobed_map_candidates": 0,
+  "blocked_hosts": [
+    "cdn.prod.website-files.com"
+  ]
+}

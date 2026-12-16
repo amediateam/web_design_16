@@ -71,7 +71,7 @@
     "bytes": 63171,
     "packageRecords": 123,
     "archiveVerified": true,
-    "repositoryState": "PENDING_IMPORT",
+    "repositoryState": "VERIFIED_ARTIFACT_IMPORTED",
     "lockedCI": "PENDING"
   },
   "holds": [
@@ -80,7 +80,7 @@
     "Original source/media authorization",
     "API contracts",
     "Exact visual/motion parity",
-    "Locked CI and repository lockfile pending verification"
+    "Locked CI pending verification"
   ],
   "originalCodeImported": 0,
   "deployed": false,
