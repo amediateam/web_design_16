@@ -1,0 +1,2 @@
+import React from 'react';
+export default function Demo(){return <section className="section"><h1>Request a demo</h1><p role="status">The demo service is not connected. No personal information is collected or transmitted.</p></section>}

@@ -1,0 +1,2 @@
+// TODO: inferred from build — API contract unknown; never submit to the original.
+export function searchRestaurants(_query){return {status:'unavailable',message:'Restaurant lookup is not connected in this prototype.'};}

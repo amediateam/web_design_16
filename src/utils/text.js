@@ -1,0 +1,1 @@
+export const normalizeQuery=value=>String(value).trim().replace(/\s+/g,' ');
