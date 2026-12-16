@@ -1,0 +1,166 @@
+{
+  "scope": "LOCAL_BEHAVIOR_BASELINE",
+  "memberCount": 40,
+  "members": [
+    {
+      "path": "history-navigation.json",
+      "sha256": "39cd789f078e6d683815f5747048fc4b7793d816cba0b82a20c117a927bc0dda"
+    },
+    {
+      "path": "keyboard-pointer-equivalence.json",
+      "sha256": "3d4f838afdec3b45e00f575e09b4362ad28c6a74d75416994e2071f3f34b96bf"
+    },
+    {
+      "path": "navigation-lifecycle-oracle.json",
+      "sha256": "71d150f2969f7a28a6c602b8ed85301ce1d02fd4134cc65c4602853650daadfd"
+    },
+    {
+      "path": "rapid-interaction-stress.json",
+      "sha256": "879482a62f31b9612d0c1f2c245f3acfb77babc0b8a40e5549f258e055526feb"
+    },
+    {
+      "path": "records/desktop-currency.json",
+      "sha256": "0a684950d8fed0c98f191920c08f5d9081f658dab5a4327c3d5fac15b4977529"
+    },
+    {
+      "path": "records/desktop-history.json",
+      "sha256": "b070bc2cb4cd799377857fb0ae6ecc0c84d7dc36c4ffff6cb98eb48a7ae4a61e"
+    },
+    {
+      "path": "records/desktop-lookup.json",
+      "sha256": "aa8b06b618f6ca0149d1cb18fe9ca60f01709c82895c7def7029764436c7a9d2"
+    },
+    {
+      "path": "records/desktop-persistence.json",
+      "sha256": "8ba49827284416237617ad179de70bee481e4304aca6bedb509f18dc3b102041"
+    },
+    {
+      "path": "records/desktop-rapid.json",
+      "sha256": "df1025d913d124a8eb643d76873387e14cd9bb36807e5677f8c3af8d93eb3199"
+    },
+    {
+      "path": "records/desktop-tab-keyboard.json",
+      "sha256": "6527ae0b1ac49cee694fab4fd1c03451e4641d9586520398b99abf663e77a92c"
+    },
+    {
+      "path": "records/desktop-tab-pointer.json",
+      "sha256": "211d8fdbf5326c2642b250282d7bf65fddd8cae1b544ab8f23a85c425d0ef243"
+    },
+    {
+      "path": "records/mobile-currency.json",
+      "sha256": "0292041098506a172d7722dc83daa93446e526ee7ebe976c69883acd4e7b2bcb"
+    },
+    {
+      "path": "records/mobile-history.json",
+      "sha256": "4e46f1fdf63cc2fb38436e447354b0829d620b5a9b1ad220ce402f3d1ffca6e1"
+    },
+    {
+      "path": "records/mobile-lookup.json",
+      "sha256": "d8c7f002e93b1bad115ec4fb562e569dcec17527436c5d87cfb487f53653044b"
+    },
+    {
+      "path": "records/mobile-menu.json",
+      "sha256": "a477d1df94c81d315461bf13cf2ae041fe21eaa3b384afe1217ace2e2ed48c6d"
+    },
+    {
+      "path": "records/mobile-persistence.json",
+      "sha256": "7c5c458db252301f41ab0b75d0b4cd1eeb3eeeeecdfcef0aac93f9a1752b8d77"
+    },
+    {
+      "path": "records/mobile-rapid.json",
+      "sha256": "19fe2f9546f70456b23c36ac19889e31760dfb5723cf15b1355c588ef73a157f"
+    },
+    {
+      "path": "records/mobile-tab-keyboard.json",
+      "sha256": "44395ae73981f02ef4755fcfec14a9cdfd9786b9337153cfb6f7404ea7dff1ee"
+    },
+    {
+      "path": "records/mobile-tab-pointer.json",
+      "sha256": "bb5f5b08d636b95d3ecf1c6d6186e68d010bc513cf10ec79ef06631583ee7d77"
+    },
+    {
+      "path": "records/navigation-01.json",
+      "sha256": "7b2b819381862997b4e9581248ffabdcccc3cf8f379a33d7d810502d283d4a88"
+    },
+    {
+      "path": "records/navigation-02.json",
+      "sha256": "a254cad2fb2812c076fcf9b4c1dc410296e52eddb2f92459f333e07a8f48348b"
+    },
+    {
+      "path": "records/navigation-03.json",
+      "sha256": "88edcfdf4d7949a12c7057ec960b0030a538c3ab431e714276afdc4415e49ae8"
+    },
+    {
+      "path": "records/navigation-04.json",
+      "sha256": "ac902a31e9fb8f3119e4867605230919b476df363667c6db510ff52e920521d5"
+    },
+    {
+      "path": "records/navigation-05.json",
+      "sha256": "75af0d5deddda623f50f8558dbeef3625f8d2ba80405ab0aba55e1ddf87a7ad3"
+    },
+    {
+      "path": "records/navigation-06.json",
+      "sha256": "9886a07b330c9c77c3d4856d4059835cc5cefef98207eb502f4f2cb4f3b38562"
+    },
+    {
+      "path": "records/navigation-07.json",
+      "sha256": "5dd57a9eee5a7c79fbc5cf5f4a552361a3e9576ef5c19a2a0650a5ce5ed97ae2"
+    },
+    {
+      "path": "records/navigation-08.json",
+      "sha256": "31e3f0f60b36f32e9b2d6906d7573f651697dc7261ec0be1ef37f318eb9a89be"
+    },
+    {
+      "path": "records/synthetic-burst.json",
+      "sha256": "267eaa5bc3efd317bf4ce38fabdeda8c66c67d9e9696a2c54a225bd85cb8dcf4"
+    },
+    {
+      "path": "records/tablet-currency.json",
+      "sha256": "72fe02fe678efa19d0127d3332d9825b9dcf430064ce029ce2820e7f4adf3c97"
+    },
+    {
+      "path": "records/tablet-history.json",
+      "sha256": "aa5fe8abda69dd810db1d74c13678d8b318c60e0ce3d03ae56c2d143ee18d518"
+    },
+    {
+      "path": "records/tablet-lookup.json",
+      "sha256": "ebbf94facf09bd6211aff0f5498fed7ae0a02cdc2d34581cda4c730ea4c50f60"
+    },
+    {
+      "path": "records/tablet-menu.json",
+      "sha256": "647cf77811dda6da0c03b296151186350979597f8c4d165603c443e3d7956c57"
+    },
+    {
+      "path": "records/tablet-persistence.json",
+      "sha256": "c0ed6bd2c7d711ba844eda17cefe287e4489b5f0e9949e59a7fd5058bc506a1d"
+    },
+    {
+      "path": "records/tablet-rapid.json",
+      "sha256": "7715218c62d04edd123717c1820d9676b96be5a6e68d085c3d53cee0b2b9d619"
+    },
+    {
+      "path": "records/tablet-tab-keyboard.json",
+      "sha256": "4772cc4b18e42ba1878e904ece2b028f1bab8e4d4265af26440bc6ebbf9792b7"
+    },
+    {
+      "path": "records/tablet-tab-pointer.json",
+      "sha256": "1355be7f8a74936cfa821029593e55e414309e9328e6f599d3375cac31615230"
+    },
+    {
+      "path": "records/unknown-history.json",
+      "sha256": "60fd95504d431569b7d81c4865c1e90e1c52d22d5cb2de9244416f8235a9f51b"
+    },
+    {
+      "path": "state-reset-persistence.json",
+      "sha256": "4589be04dc15aa8a418874b8f354359b630a07d9c64ca7f7c9bafc121dd5a14a"
+    },
+    {
+      "path": "state-transition-coverage.json",
+      "sha256": "4087c2241ed0d905f9d56846d6696292c908335075624d1ab01a9b82940c90f4"
+    },
+    {
+      "path": "summary.json",
+      "sha256": "5ee965ff29ef262bd6e799771111c55c02cb00900951d89b2d8360e016d8eab7"
+    }
+  ]
+}

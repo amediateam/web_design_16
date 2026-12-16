@@ -1,7 +1,7 @@
 {
   "version": "1.7",
   "baseCommit": "2b1218f6986c4fbef52dc142dc45dead634d7d86",
-  "status": "CI_PENDING",
+  "status": "CALIBRATION_ACCEPTED_CROSS_RUN_PENDING",
   "priorCI": [
     49734656994,
     49735675632,
@@ -33,5 +33,60 @@
   ],
   "newOriginRequests": 0,
   "deployed": false,
-  "advanceV2": false
+  "advanceV2": false,
+  "calibration": {
+    "run": 49740397733,
+    "job": 153227447056,
+    "testedCommit": "64b48f3b687e81f97ebdbbacfb3e7c9be8f7a952",
+    "conclusion": "success",
+    "unitPassed": 16,
+    "browserPassed": 149,
+    "testsPassed": 165,
+    "testsTotal": 165,
+    "buildMs": 906,
+    "artifact": 16971957245,
+    "artifactBytes": 4462327,
+    "artifactSha256": "77f5ea1c04689f037a9583d7472cc3599a31bceb1b34fb4240e7253aa85431e9",
+    "artifactContentVerified": true,
+    "crc": "PASS",
+    "embeddedReportCRC": "PASS",
+    "browserReport": {
+      "total": 149,
+      "expected": 149,
+      "unexpected": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "ok": true
+    },
+    "historicalV15Files": 54,
+    "historicalV16Files": 113,
+    "historicalRegisters": 16,
+    "lockfileMatch": true,
+    "protectedComparisons": 38,
+    "protectedChangedPixels": 0,
+    "observations": 355,
+    "recordCount": 33,
+    "pointerTabEdges": 48,
+    "keyboardTabEdges": 48,
+    "currencyEdges": 36,
+    "navigationPairs": 64,
+    "lookupObservations": 21,
+    "menuObservations": 34,
+    "rapidObservations": 72,
+    "historyObservations": 16,
+    "persistenceObservations": 12,
+    "syntheticBurstEvents": 99,
+    "manifestMembers": 40,
+    "manifestSha256": "7c83a9869d3647bdf8a0d9387fa7fd6cb289e235a568cce7b3632c22919f6d53"
+  },
+  "defectDisposition": {
+    "confirmedInMeasuredScope": 0,
+    "applicationChanges": 0,
+    "limits": [
+      "Only six local state machines and tested event sequences",
+      "Navigation matrix uses desktop footer links; history tests include all three profiles",
+      "Synthetic bursts are not pointer timing measurements",
+      "Original runtime and manual accessibility HOLD"
+    ]
+  }
 }
