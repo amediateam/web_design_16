@@ -1,0 +1,39 @@
+{
+  "version": "1.4",
+  "baseCommit": "9763020902a85788caf32e9286ad86c5f0dc9af8",
+  "status": "CI_PENDING",
+  "previousCI": [
+    49730793885,
+    49730965526
+  ],
+  "previousArtifact": {
+    "id": 16968350938,
+    "sha256": "3335cdfbdbbeaae5841af8aa658aaabb6c1235168b7b0f1389aef2884d250ac2",
+    "crc": "PASS",
+    "evidenceMembers": 16,
+    "lockSha256Match": true
+  },
+  "counts": {
+    "paths": 175,
+    "registered": 8,
+    "unregistered": 167,
+    "integrationsDisabled": 10,
+    "syntheticFixtures": 2,
+    "priorUnit": 4,
+    "priorBrowser": 27,
+    "newUnit": 12,
+    "newBrowser": 14
+  },
+  "holds": [
+    "Original source maps",
+    "Original component identity and runtime",
+    "Original API contracts",
+    "Visual and motion parity",
+    "Source/media rights",
+    "167 unverified path HTTP statuses"
+  ],
+  "newOriginRequests": 0,
+  "externalIntegrationsEnabled": 0,
+  "deployed": false,
+  "advanceV2": false
+}

@@ -16,7 +16,9 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - run: node scripts/derive-v12.mjs
       - run: node scripts/derive-v13.mjs
+      - run: node scripts/verify-v14.mjs
       - run: npm test
+      - run: node --test tests/offline-v14.test.mjs
       - run: npm run build
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
@@ -30,4 +32,5 @@ jobs:
             package-lock.json
             evidence/v12/
             evidence/v13/
+            evidence/acceptance-v14.json
           if-no-files-found: warn

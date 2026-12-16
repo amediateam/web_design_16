@@ -1,2 +1,3 @@
-// TODO: inferred from build — API contract unknown; never submit to the original.
-export function searchRestaurants(_query){return {status:'unavailable',message:'Restaurant lookup is not connected in this prototype.'};}
+import {executeOffline} from './offline/contracts.js';
+// Preserve the existing service response for nonempty UI queries.
+export function searchRestaurants(query){return executeOffline({kind:'restaurant.lookup',query:typeof query==='string'&&query.trim()?query:'(unspecified)'})}
