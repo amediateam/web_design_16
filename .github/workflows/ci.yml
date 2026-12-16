@@ -8,7 +8,7 @@ permissions:
 jobs:
   checks:
     runs-on: ubuntu-26.04
-    timeout-minutes: 25
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -23,6 +23,7 @@ jobs:
       - run: node scripts/verify-v17.mjs
       - run: node scripts/verify-v18.mjs
       - run: node scripts/verify-v181.mjs
+      - run: node scripts/verify-v182.mjs
       - run: npm test
       - run: node --test tests/offline-v14.test.mjs
       - run: npm run build
@@ -56,6 +57,9 @@ jobs:
       - run: node scripts/summarize-v17.mjs
       - run: node scripts/summarize-v18.mjs
       - run: python3 scripts/analyze-v181.py
+      - run: npx vite build --config vite.v182.config.js
+      - run: npx playwright test --config playwright.v182.config.js
+      - run: python3 scripts/analyze-v182.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -83,4 +87,10 @@ jobs:
             evidence/v181/
             evidence/acceptance-v181.json
             deep-v181/
+            deep-v182/
+            dist-v182/
+            lab-v182-report.json
+            lab-v182-results/
+            evidence/v182/
+            evidence/acceptance-v182.json
           if-no-files-found: warn

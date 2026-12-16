@@ -1,0 +1,8 @@
+/* Opt-in build only. Restrict changes to the direct Suspense fallback. */
+main:has(> p[role="status"]:only-child) {
+  display: flow-root;
+  min-block-size: 100svh;
+}
+main > p[role="status"]:only-child {
+  margin: 0;
+}

@@ -1,0 +1,48 @@
+{
+  "version": "1.8.2",
+  "baseCommit": "f5a9ca398010a17376085a22a24e1b545188e25b",
+  "status": "CI_PENDING",
+  "priorCI": [
+    49745655616,
+    49753716366
+  ],
+  "priorArtifacts": [
+    {
+      "id": 16974777175,
+      "sha256": "633c72769eca5dc6e7ccbddc573f5e0204f50752e4864a00132aed9e26b62fd7"
+    },
+    {
+      "id": 16977488843,
+      "sha256": "2dc5a290d80ea574313fa68e5fac1d1fc198377b897c6e3d12449613d0e9aa59"
+    }
+  ],
+  "preservation": {
+    "baselineFiles": 111,
+    "protectedFiles": 110,
+    "baselineTests": 219,
+    "settledPngMatches": 60,
+    "priorHeapSnapshots": 20,
+    "priorRetainingPaths": 150,
+    "priorGraphEdges": 2033,
+    "priorTransitions": 1600
+  },
+  "planned": {
+    "newTests": 51,
+    "total": 270,
+    "layoutSamples": 340,
+    "heapRuns": 15,
+    "heapSnapshots": 30,
+    "postWarmTransitions": 3200
+  },
+  "holds": [
+    "Candidate integration and holdout acceptance pending",
+    "Complete leak proof",
+    "Field CWV",
+    "Hosting/security headers and TLS",
+    "Original runtime/source/API/visual/motion",
+    "Manual accessibility"
+  ],
+  "newOriginRequests": 0,
+  "deployed": false,
+  "advanceV2": false
+}

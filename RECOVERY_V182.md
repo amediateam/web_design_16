@@ -1,0 +1,9 @@
+# OWNER V1.8.2 — Adaptive Suspense Stabilization & V8 Code Retention
+
+Base f5a9ca398010a17376085a22a24e1b545188e25b. Closing V1.8.1 CI 49753716366 job 153271199202 succeeded (219 unique tests); artifacts 16974777175 and 16977488843 verified SHA-256/CRC. 60/60 V1.8.1 settled PNGs, 54 V1.5, 113 V1.6, 41 V1.7, 16 historical registers, nine dist files, lockfile and V1.8 deterministic register byte-identical. No origin requests.
+
+## Isolated candidate and causal experiment
+Baseline src and dist stay unchanged. Separate Vite config produces dist-v182, appending CSS restricted to direct Suspense status fallback: flow-root, zero paragraph margins, 100svh minimum block size. No hardcoded route heights or hidden content. All eight paths, four viewport profiles (two calibration, two new holdouts), five independently created contexts for each control/candidate condition, artificial 450ms chunk delay, paired settled PNG hash equality. Four margin-only calibration groups separately isolate margin correction (20 samples). 340 layout samples planned. Candidate CLS recorded; if a regression appears, candidate remains HOLD; no threshold weakening or baseline rewrite.
+
+## Heap control
+Five normal, five jitless launch-flag and five idle runs, fresh browser each; normal/jitless 40 cycles of eight routes after warmup, idle checkpoint-matched not duration-matched. No page listener wrappers, no persistent JSHandle; normal history semantics unchanged. 30 real snapshots, 90 checkpoints, 3200 transitions planned. Independent non-weak graph immediate dominators using Cooper-Harvey-Kennedy algorithm, synthetic graph tests and retained shallow bytes within reachable dominator tree; includes shortcut edges, not DevTools-equivalent or proof of leak absence. 51 new tests separate from historical 219; no source changes, public deploy, or original network. CI pending.

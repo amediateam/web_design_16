@@ -1,0 +1,2 @@
+import {defineConfig} from '@playwright/test';
+export default defineConfig({testDir:'./tests/lab-v182',workers:2,reporter:[['list'],['json',{outputFile:'lab-v182-report.json'}]],outputDir:'lab-v182-results',use:{browserName:'chromium'},webServer:[{command:'npm run preview -- --port 4173 --strictPort',url:'http://127.0.0.1:4173',reuseExistingServer:false},{command:'npx vite preview --config vite.v182.config.js --port 4174 --strictPort',url:'http://127.0.0.1:4174',reuseExistingServer:false}]});

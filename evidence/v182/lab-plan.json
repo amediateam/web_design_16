@@ -1,0 +1,74 @@
+{
+  "scope": "ISOLATED_LOCAL_PRODUCTION_CANDIDATE",
+  "base": "f5a9ca398010a17376085a22a24e1b545188e25b",
+  "closingCI": {
+    "run": 49753716366,
+    "job": 153271199202,
+    "artifact": 16977488843,
+    "sha256": "2dc5a290d80ea574313fa68e5fac1d1fc198377b897c6e3d12449613d0e9aa59"
+  },
+  "layout": {
+    "routes": 8,
+    "profiles": [
+      {
+        "width": 1440,
+        "height": 900,
+        "kind": "calibration"
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "kind": "calibration"
+      },
+      {
+        "width": 360,
+        "height": 800,
+        "kind": "holdout"
+      },
+      {
+        "width": 1024,
+        "height": 900,
+        "kind": "holdout"
+      }
+    ],
+    "conditions": [
+      "control",
+      "candidate"
+    ],
+    "repetitions": 5,
+    "pairedSamples": 160,
+    "totalSamples": 320,
+    "marginOnlySamples": 20,
+    "delayMs": 450,
+    "gate": "all settled PNG pairs exact; candidate CLS and main Y evaluated, no production acceptance if regression"
+  },
+  "heap": {
+    "modes": [
+      "normal",
+      "jitless",
+      "idle"
+    ],
+    "repetitions": 5,
+    "postWarmCycles": 40,
+    "transitionsPerNavigationCycle": 8,
+    "plannedTransitions": 3200,
+    "snapshots": 30,
+    "checkpoints": 90,
+    "history": "native pushState unchanged; idle checkpoint-matched, not time-matched"
+  },
+  "planned": {
+    "oldTests": 219,
+    "newLayoutTests": 36,
+    "newHeapTests": 15,
+    "newTests": 51,
+    "total": 270
+  },
+  "holds": [
+    "production integration",
+    "field CLS",
+    "general leak proof",
+    "original runtime/source/API/visual/motion",
+    "host TLS/security",
+    "manual accessibility"
+  ]
+}
