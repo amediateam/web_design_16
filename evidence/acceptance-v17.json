@@ -1,7 +1,7 @@
 {
   "version": "1.7",
   "baseCommit": "2b1218f6986c4fbef52dc142dc45dead634d7d86",
-  "status": "CALIBRATION_ACCEPTED_CROSS_RUN_PENDING",
+  "status": "LOCAL_BEHAVIOR_AND_INDEPENDENT_CROSS_RUN_ACCEPTED_ORIGINAL_RUNTIME_HOLD",
   "priorCI": [
     49734656994,
     49735675632,
@@ -28,8 +28,7 @@
     "Original runtime/source maps/API",
     "Original visual and motion parity",
     "Source/media rights",
-    "Manual accessibility audit",
-    "V1.7 independent regression pending"
+    "Manual accessibility audit"
   ],
   "newOriginRequests": 0,
   "deployed": false,
@@ -88,5 +87,52 @@
       "Synthetic bursts are not pointer timing measurements",
       "Original runtime and manual accessibility HOLD"
     ]
+  },
+  "ci": {
+    "run": 49740992051,
+    "job": 153229378453,
+    "testedCommit": "054d2aeda25af0542f779c99bb31ee217a624671",
+    "conclusion": "success",
+    "testsPassed": 165,
+    "testsTotal": 165,
+    "unitPassed": 16,
+    "browserPassed": 149,
+    "build": "PASS",
+    "buildMs": 990,
+    "browserDurationReported": "1.7m",
+    "artifact": 16973040199,
+    "artifactBytes": 4464857,
+    "artifactSha256": "175a6483897838853b83ef14b2dc0beee04a1f0ea037c4ef122f9b7a7a7129e3",
+    "artifactContentVerified": true,
+    "crc": "PASS",
+    "embeddedReportCRC": "PASS",
+    "browserReport": {
+      "total": 149,
+      "expected": 149,
+      "unexpected": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "ok": true
+    },
+    "behaviorMembersMatched": 40,
+    "behaviorFilesIncludingManifestMatched": 41,
+    "manifestSha256": "7c83a9869d3647bdf8a0d9387fa7fd6cb289e235a568cce7b3632c22919f6d53",
+    "historicalV15VisualFilesMatched": 54,
+    "historicalV16VisualFilesMatched": 113,
+    "historicalEvidenceRegistersMatched": 16,
+    "lockfileSha256": "75e8ac182baeff2020a2ebdd4f5e6f5bc4755e7f1d0d2bf2a11edd338ac447ad",
+    "protectedComparisons": 38,
+    "protectedChangedPixels": 0,
+    "behaviorObservations": 355,
+    "navigationPairs": 64
+  },
+  "preservation": {
+    "baselineFiles": 88,
+    "finalFiles": 95,
+    "identicalHistoricalFiles": 87,
+    "modifiedHistoricalFiles": [
+      ".github/workflows/ci.yml"
+    ],
+    "appTestsAndLockfileIdentical": true
   }
 }
