@@ -1,0 +1,533 @@
+{
+  "pathFamilies": [
+    {
+      "family": "BLOG_ARTICLE",
+      "count": 83,
+      "status": "INFERRED_PATH_TAXONOMY",
+      "paths": [
+        "/blog/197-best-pizzeria-slogans-you-can-use-for-free-2019",
+        "/blog/97-best-burger-captions-for-instagram",
+        "/blog/97-best-pizza-captions-for-instagram",
+        "/blog/97-best-restaurant-captions-for-instagram",
+        "/blog/97-best-taco-captions-for-instagram",
+        "/blog/ai-for-restaurants",
+        "/blog/ai-phone-ordering-for-restaurants",
+        "/blog/average-restaurant-profit-margin",
+        "/blog/best-ai-phone-ordering-systems-for-restaurants",
+        "/blog/best-apps-for-restaurant-owners",
+        "/blog/best-pizza-websites",
+        "/blog/best-restaurant-crms",
+        "/blog/best-restaurant-websites",
+        "/blog/catering-delivery-apps",
+        "/blog/catering-marketing",
+        "/blog/common-restaurant-website-mistakes",
+        "/blog/digital-marketing-for-restaurants",
+        "/blog/email-marketing-for-restaurants",
+        "/blog/food-cost-percentage",
+        "/blog/food-delivery-statistics",
+        "/blog/food-trends",
+        "/blog/google-business-profiles-for-restaurants",
+        "/blog/google-reviews-restaurants",
+        "/blog/how-much-does-a-restaurant-website-cost",
+        "/blog/how-to-create-a-restaurant-marketing-plan",
+        "/blog/how-to-create-a-restaurant-website",
+        "/blog/how-to-create-online-ordering-restaurant",
+        "/blog/how-to-increase-average-check-size",
+        "/blog/how-to-increase-restaurant-sales",
+        "/blog/how-to-make-a-menu",
+        "/blog/instagram-for-restaurants",
+        "/blog/local-restaurant-marketing",
+        "/blog/local-seo-for-restaurants",
+        "/blog/menu-engineering",
+        "/blog/menu-pricing",
+        "/blog/mobile-app-for-restaurants",
+        "/blog/mobile-marketing-for-restaurants",
+        "/blog/online-ordering-benefits-restaurants",
+        "/blog/online-ordering-delivery-multi-location-restaurant",
+        "/blog/online-ordering-system-for-restaurants",
+        "/blog/online-ordering-system-restaurants-increase-sales",
+        "/blog/pizza-advertising-ideas",
+        "/blog/pizza-marketing-strategy",
+        "/blog/pos-reporting",
+        "/blog/pos-restaurant-meaning",
+        "/blog/restaurant-accounting",
+        "/blog/restaurant-analytics",
+        "/blog/restaurant-branding-more-direct-orders",
+        "/blog/restaurant-business-plan",
+        "/blog/restaurant-costs",
+        "/blog/restaurant-customer-retention",
+        "/blog/restaurant-description",
+        "/blog/restaurant-failure-rate",
+        "/blog/restaurant-growth",
+        "/blog/restaurant-growth-secrets-guides",
+        "/blog/restaurant-loyalty-programs",
+        "/blog/restaurant-management-software",
+        "/blog/restaurant-marketing",
+        "/blog/restaurant-marketing-ideas",
+        "/blog/restaurant-marketing-tools",
+        "/blog/restaurant-menu-examples",
+        "/blog/restaurant-mobile-app",
+        "/blog/restaurant-pos-launch-plan",
+        "/blog/restaurant-pos-system-cost",
+        "/blog/restaurant-pos-system-features",
+        "/blog/restaurant-prime-cost",
+        "/blog/restaurant-promotion-ideas",
+        "/blog/restaurant-review-management",
+        "/blog/restaurant-seo-services",
+        "/blog/restaurant-tech-stack",
+        "/blog/restaurant-trends",
+        "/blog/restaurant-website-design",
+        "/blog/seo-for-restaurants",
+        "/blog/seo-keywords-for-restaurants",
+        "/blog/sms-marketing-for-restaurants",
+        "/blog/social-media-for-restaurants",
+        "/blog/the-complete-guide-to-online-ordering-systems-for-restaurants",
+        "/blog/the-ultimate-guide-to-chatgpt-for-restaurants-how-to-get-recommended-in-ai-search",
+        "/blog/third-party-vs-direct-ordering",
+        "/blog/toast-competitors",
+        "/blog/toast-vs-clover",
+        "/blog/toast-vs-square",
+        "/blog/website-builders-for-restaurants"
+      ]
+    },
+    {
+      "family": "BLOG_AUTHOR",
+      "count": 2,
+      "status": "INFERRED_PATH_TAXONOMY",
+      "paths": [
+        "/blog-author/adam-guild",
+        "/blog-author/hengameh-stanfield"
+      ]
+    },
+    {
+      "family": "BLOG_CATEGORY",
+      "count": 5,
+      "status": "INFERRED_PATH_TAXONOMY",
+      "paths": [
+        "/blog-category/increase-sales",
+        "/blog-category/industry-trends-data",
+        "/blog-category/marketing-strategy",
+        "/blog-category/restaurant-software",
+        "/blog-category/restaurant-websites"
+      ]
+    },
+    {
+      "family": "BLOG_INDEX",
+      "count": 1,
+      "status": "INFERRED_PATH_TAXONOMY",
+      "paths": [
+        "/blog"
+      ]
+    },
+    {
+      "family": "CASE_STUDY_DETAIL",
+      "count": 20,
+      "status": "INFERRED_PATH_TAXONOMY",
+      "paths": [
+        "/case-studies/arzeh-grill",
+        "/case-studies/ashleys-cafe",
+        "/case-studies/cyclo-noodles",
+        "/case-studies/goi-cuon",
+        "/case-studies/gyro-concept",
+        "/case-studies/hillcrust-pizza",
+        "/case-studies/karv-greek-kouzina",
+        "/case-studies/mattengas-pizzeria",
+        "/case-studies/metro-pizza",
+        "/case-studies/rig-a-tonys",
+        "/case-studies/saffron",
+        "/case-studies/salud",
+        "/case-studies/samos-oaxaca",
+        "/case-studies/san-diego-kabob-shack",
+        "/case-studies/sushi-addicts",
+        "/case-studies/sushi-me-rollin",
+        "/case-studies/suzies-fusion-cuisine",
+        "/case-studies/talkin-tacos",
+        "/case-studies/the-hunger-tamer",
+        "/case-studies/township-line-pizza"
+      ]
+    },
+    {
+      "family": "CASE_STUDY_INDEX",
+      "count": 1,
+      "status": "INFERRED_PATH_TAXONOMY",
+      "paths": [
+        "/case-studies"
+      ]
+    },
+    {
+      "family": "COMPANY",
+      "count": 6,
+      "status": "INFERRED_PATH_TAXONOMY",
+      "paths": [
+        "/builders-wanted",
+        "/careers",
+        "/givefront-joins-owner",
+        "/leadership",
+        "/our-story",
+        "/press"
+      ]
+    },
+    {
+      "family": "CONVERSION",
+      "count": 3,
+      "status": "INFERRED_PATH_TAXONOMY",
+      "paths": [
+        "/demo",
+        "/funnel-demo-requested",
+        "/partner-request"
+      ]
+    },
+    {
+      "family": "CUSTOMER_STORY",
+      "count": 12,
+      "status": "INFERRED_PATH_TAXONOMY",
+      "paths": [
+        "/customer-stories/6th-street-deli",
+        "/customer-stories/arzeh-grill",
+        "/customer-stories/berry-forkin-good",
+        "/customer-stories/chili-hots",
+        "/customer-stories/kabob-shack",
+        "/customer-stories/mattengas-pizzeria",
+        "/customer-stories/samos-oaxaca",
+        "/customer-stories/sauce-wing-co",
+        "/customer-stories/suzies-fusion-cuisine",
+        "/customer-stories/talkin-tacos",
+        "/customer-stories/the-hunger-tamer",
+        "/customer-stories/township-line-pizza"
+      ]
+    },
+    {
+      "family": "HOME",
+      "count": 1,
+      "status": "INFERRED_PATH_TAXONOMY",
+      "paths": [
+        "/"
+      ]
+    },
+    {
+      "family": "INFRASTRUCTURE",
+      "count": 1,
+      "status": "INFERRED_PATH_TAXONOMY",
+      "paths": [
+        "/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "family": "LEGAL_POLICY",
+      "count": 8,
+      "status": "INFERRED_PATH_TAXONOMY",
+      "paths": [
+        "/accessibility",
+        "/copyright-policy",
+        "/disclaimer",
+        "/platform-terms",
+        "/pos-subscription-fee-waiver-terms",
+        "/privacy-policy",
+        "/restaurant-participation-agreement",
+        "/website-terms"
+      ]
+    },
+    {
+      "family": "OPAQUE",
+      "count": 3,
+      "status": "INFERRED_PATH_TAXONOMY",
+      "paths": [
+        "/b",
+        "/c",
+        "/d"
+      ]
+    },
+    {
+      "family": "PARTNER",
+      "count": 2,
+      "status": "INFERRED_PATH_TAXONOMY",
+      "paths": [
+        "/owner-affiliate",
+        "/partner-with-owner"
+      ]
+    },
+    {
+      "family": "PRICING",
+      "count": 2,
+      "status": "INFERRED_PATH_TAXONOMY",
+      "paths": [
+        "/ca/pricing",
+        "/pricing"
+      ]
+    },
+    {
+      "family": "PRODUCT",
+      "count": 24,
+      "status": "INFERRED_PATH_TAXONOMY",
+      "paths": [
+        "/agent",
+        "/ai-phone-ordering",
+        "/automatic-marketing",
+        "/branded-apps",
+        "/catering",
+        "/delivery",
+        "/email-sms-marketing",
+        "/how-owner-works",
+        "/kitchen-tablet",
+        "/listings-management",
+        "/loyalty-rewards",
+        "/marketplace-integrations",
+        "/mobile",
+        "/online-menu",
+        "/online-ordering",
+        "/pos",
+        "/pos-integrations",
+        "/push-notifications",
+        "/reporting-analytics",
+        "/restaurant-seo",
+        "/restaurant-website-ai",
+        "/reviews",
+        "/reviews-engine",
+        "/smart-upsells"
+      ]
+    },
+    {
+      "family": "SUPPORT",
+      "count": 1,
+      "status": "INFERRED_PATH_TAXONOMY",
+      "paths": [
+        "/support"
+      ]
+    }
+  ],
+  "exactDirectResourceClusters": [
+    {
+      "id": "ALL-1",
+      "resourceIds": [
+        "EXT-001",
+        "EXT-002",
+        "EXT-003",
+        "EXT-004",
+        "EXT-005",
+        "EXT-006",
+        "EXT-007",
+        "EXT-008",
+        "RES-001",
+        "RES-002",
+        "RES-003",
+        "RES-004",
+        "RES-005",
+        "RES-006",
+        "RES-007",
+        "RES-008",
+        "RES-009",
+        "RES-010",
+        "RES-011",
+        "RES-012",
+        "RES-013",
+        "RES-014"
+      ],
+      "paths": [
+        "/"
+      ],
+      "status": "CONFIRMED_SET_EQUALITY",
+      "templateIdentity": "HOLD"
+    },
+    {
+      "id": "ALL-2",
+      "resourceIds": [
+        "EXT-001",
+        "EXT-002",
+        "EXT-003",
+        "EXT-004",
+        "EXT-005",
+        "EXT-006",
+        "EXT-007",
+        "EXT-008",
+        "EXT-009",
+        "EXT-010",
+        "EXT-011",
+        "RES-001",
+        "RES-002",
+        "RES-003",
+        "RES-006",
+        "RES-014",
+        "RES-015"
+      ],
+      "paths": [
+        "/pricing"
+      ],
+      "status": "CONFIRMED_SET_EQUALITY",
+      "templateIdentity": "HOLD"
+    },
+    {
+      "id": "ALL-3",
+      "resourceIds": [
+        "EXT-001",
+        "EXT-002",
+        "EXT-003",
+        "EXT-004",
+        "EXT-005",
+        "EXT-006",
+        "EXT-007",
+        "EXT-008",
+        "RES-001",
+        "RES-002",
+        "RES-003",
+        "RES-004",
+        "RES-005",
+        "RES-006",
+        "RES-007",
+        "RES-009",
+        "RES-014",
+        "RES-016",
+        "RES-017"
+      ],
+      "paths": [
+        "/how-owner-works"
+      ],
+      "status": "CONFIRMED_SET_EQUALITY",
+      "templateIdentity": "HOLD"
+    },
+    {
+      "id": "ALL-4",
+      "resourceIds": [
+        "EXT-001",
+        "EXT-002",
+        "EXT-003",
+        "EXT-004",
+        "EXT-005",
+        "EXT-006",
+        "EXT-007",
+        "EXT-008",
+        "EXT-012",
+        "RES-001",
+        "RES-002",
+        "RES-003",
+        "RES-006",
+        "RES-014",
+        "RES-015"
+      ],
+      "paths": [
+        "/restaurant-website-ai",
+        "/restaurant-seo"
+      ],
+      "status": "CONFIRMED_SET_EQUALITY",
+      "templateIdentity": "HOLD"
+    },
+    {
+      "id": "ALL-5",
+      "resourceIds": [
+        "EXT-001",
+        "EXT-002",
+        "EXT-003",
+        "EXT-004",
+        "EXT-005",
+        "EXT-006",
+        "EXT-007",
+        "EXT-008",
+        "RES-001",
+        "RES-002",
+        "RES-003",
+        "RES-006",
+        "RES-014",
+        "RES-015"
+      ],
+      "paths": [
+        "/case-studies",
+        "/blog"
+      ],
+      "status": "CONFIRMED_SET_EQUALITY",
+      "templateIdentity": "HOLD"
+    },
+    {
+      "id": "ALL-6",
+      "resourceIds": [
+        "EXT-001",
+        "EXT-013",
+        "RES-018",
+        "RES-019"
+      ],
+      "paths": [
+        "/demo"
+      ],
+      "status": "CONFIRMED_SET_EQUALITY",
+      "templateIdentity": "HOLD"
+    }
+  ],
+  "exactHttp200ResourceClusters": [
+    {
+      "id": "HTTP-1",
+      "resourceIds": [
+        "RES-001",
+        "RES-002",
+        "RES-003",
+        "RES-004",
+        "RES-005",
+        "RES-006",
+        "RES-007",
+        "RES-008",
+        "RES-009",
+        "RES-010",
+        "RES-011",
+        "RES-012",
+        "RES-013",
+        "RES-014"
+      ],
+      "paths": [
+        "/"
+      ],
+      "status": "CONFIRMED_SET_EQUALITY",
+      "templateIdentity": "HOLD"
+    },
+    {
+      "id": "HTTP-2",
+      "resourceIds": [
+        "RES-001",
+        "RES-002",
+        "RES-003",
+        "RES-006",
+        "RES-014",
+        "RES-015"
+      ],
+      "paths": [
+        "/pricing",
+        "/restaurant-website-ai",
+        "/restaurant-seo",
+        "/case-studies",
+        "/blog"
+      ],
+      "status": "CONFIRMED_SET_EQUALITY",
+      "templateIdentity": "HOLD"
+    },
+    {
+      "id": "HTTP-3",
+      "resourceIds": [
+        "RES-001",
+        "RES-002",
+        "RES-003",
+        "RES-004",
+        "RES-005",
+        "RES-006",
+        "RES-007",
+        "RES-009",
+        "RES-014",
+        "RES-016",
+        "RES-017"
+      ],
+      "paths": [
+        "/how-owner-works"
+      ],
+      "status": "CONFIRMED_SET_EQUALITY",
+      "templateIdentity": "HOLD"
+    },
+    {
+      "id": "HTTP-4",
+      "resourceIds": [
+        "RES-018",
+        "RES-019"
+      ],
+      "paths": [
+        "/demo"
+      ],
+      "status": "CONFIRMED_SET_EQUALITY",
+      "templateIdentity": "HOLD"
+    }
+  ],
+  "limit": "Asset equality is not template equality"
+}

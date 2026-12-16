@@ -1,0 +1,520 @@
+{
+  "metric": "Jaccard = intersection/union; null if empty union; rounded to six decimal places",
+  "scope": "8_HTTP_VERIFIED_PAGES",
+  "rows": [
+    {
+      "a": "/",
+      "b": "/",
+      "allJaccard": 1,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/",
+      "b": "/pricing",
+      "allJaccard": 0.5,
+      "http200Jaccard": 0.333333,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/",
+      "b": "/how-owner-works",
+      "allJaccard": 0.708333,
+      "http200Jaccard": 0.5625,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/",
+      "b": "/restaurant-website-ai",
+      "allJaccard": 0.541667,
+      "http200Jaccard": 0.333333,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/",
+      "b": "/restaurant-seo",
+      "allJaccard": 0.541667,
+      "http200Jaccard": 0.333333,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/",
+      "b": "/case-studies",
+      "allJaccard": 0.565217,
+      "http200Jaccard": 0.333333,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/",
+      "b": "/blog",
+      "allJaccard": 0.565217,
+      "http200Jaccard": 0.333333,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/",
+      "b": "/demo",
+      "allJaccard": 0.04,
+      "http200Jaccard": 0,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/pricing",
+      "b": "/",
+      "allJaccard": 0.5,
+      "http200Jaccard": 0.333333,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/pricing",
+      "b": "/pricing",
+      "allJaccard": 1,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/pricing",
+      "b": "/how-owner-works",
+      "allJaccard": 0.565217,
+      "http200Jaccard": 0.416667,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/pricing",
+      "b": "/restaurant-website-ai",
+      "allJaccard": 0.777778,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/pricing",
+      "b": "/restaurant-seo",
+      "allJaccard": 0.777778,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/pricing",
+      "b": "/case-studies",
+      "allJaccard": 0.823529,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/pricing",
+      "b": "/blog",
+      "allJaccard": 0.823529,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/pricing",
+      "b": "/demo",
+      "allJaccard": 0.05,
+      "http200Jaccard": 0,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/how-owner-works",
+      "b": "/",
+      "allJaccard": 0.708333,
+      "http200Jaccard": 0.5625,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/how-owner-works",
+      "b": "/pricing",
+      "allJaccard": 0.565217,
+      "http200Jaccard": 0.416667,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/how-owner-works",
+      "b": "/how-owner-works",
+      "allJaccard": 1,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/how-owner-works",
+      "b": "/restaurant-website-ai",
+      "allJaccard": 0.619048,
+      "http200Jaccard": 0.416667,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/how-owner-works",
+      "b": "/restaurant-seo",
+      "allJaccard": 0.619048,
+      "http200Jaccard": 0.416667,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/how-owner-works",
+      "b": "/case-studies",
+      "allJaccard": 0.65,
+      "http200Jaccard": 0.416667,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/how-owner-works",
+      "b": "/blog",
+      "allJaccard": 0.65,
+      "http200Jaccard": 0.416667,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/how-owner-works",
+      "b": "/demo",
+      "allJaccard": 0.045455,
+      "http200Jaccard": 0,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/restaurant-website-ai",
+      "b": "/",
+      "allJaccard": 0.541667,
+      "http200Jaccard": 0.333333,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/restaurant-website-ai",
+      "b": "/pricing",
+      "allJaccard": 0.777778,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/restaurant-website-ai",
+      "b": "/how-owner-works",
+      "allJaccard": 0.619048,
+      "http200Jaccard": 0.416667,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/restaurant-website-ai",
+      "b": "/restaurant-website-ai",
+      "allJaccard": 1,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/restaurant-website-ai",
+      "b": "/restaurant-seo",
+      "allJaccard": 1,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/restaurant-website-ai",
+      "b": "/case-studies",
+      "allJaccard": 0.933333,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/restaurant-website-ai",
+      "b": "/blog",
+      "allJaccard": 0.933333,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/restaurant-website-ai",
+      "b": "/demo",
+      "allJaccard": 0.055556,
+      "http200Jaccard": 0,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/restaurant-seo",
+      "b": "/",
+      "allJaccard": 0.541667,
+      "http200Jaccard": 0.333333,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/restaurant-seo",
+      "b": "/pricing",
+      "allJaccard": 0.777778,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/restaurant-seo",
+      "b": "/how-owner-works",
+      "allJaccard": 0.619048,
+      "http200Jaccard": 0.416667,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/restaurant-seo",
+      "b": "/restaurant-website-ai",
+      "allJaccard": 1,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/restaurant-seo",
+      "b": "/restaurant-seo",
+      "allJaccard": 1,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/restaurant-seo",
+      "b": "/case-studies",
+      "allJaccard": 0.933333,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/restaurant-seo",
+      "b": "/blog",
+      "allJaccard": 0.933333,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/restaurant-seo",
+      "b": "/demo",
+      "allJaccard": 0.055556,
+      "http200Jaccard": 0,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/case-studies",
+      "b": "/",
+      "allJaccard": 0.565217,
+      "http200Jaccard": 0.333333,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/case-studies",
+      "b": "/pricing",
+      "allJaccard": 0.823529,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/case-studies",
+      "b": "/how-owner-works",
+      "allJaccard": 0.65,
+      "http200Jaccard": 0.416667,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/case-studies",
+      "b": "/restaurant-website-ai",
+      "allJaccard": 0.933333,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/case-studies",
+      "b": "/restaurant-seo",
+      "allJaccard": 0.933333,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/case-studies",
+      "b": "/case-studies",
+      "allJaccard": 1,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/case-studies",
+      "b": "/blog",
+      "allJaccard": 1,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/case-studies",
+      "b": "/demo",
+      "allJaccard": 0.058824,
+      "http200Jaccard": 0,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/blog",
+      "b": "/",
+      "allJaccard": 0.565217,
+      "http200Jaccard": 0.333333,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/blog",
+      "b": "/pricing",
+      "allJaccard": 0.823529,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/blog",
+      "b": "/how-owner-works",
+      "allJaccard": 0.65,
+      "http200Jaccard": 0.416667,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/blog",
+      "b": "/restaurant-website-ai",
+      "allJaccard": 0.933333,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/blog",
+      "b": "/restaurant-seo",
+      "allJaccard": 0.933333,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/blog",
+      "b": "/case-studies",
+      "allJaccard": 1,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/blog",
+      "b": "/blog",
+      "allJaccard": 1,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/blog",
+      "b": "/demo",
+      "allJaccard": 0.058824,
+      "http200Jaccard": 0,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/demo",
+      "b": "/",
+      "allJaccard": 0.04,
+      "http200Jaccard": 0,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/demo",
+      "b": "/pricing",
+      "allJaccard": 0.05,
+      "http200Jaccard": 0,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/demo",
+      "b": "/how-owner-works",
+      "allJaccard": 0.045455,
+      "http200Jaccard": 0,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/demo",
+      "b": "/restaurant-website-ai",
+      "allJaccard": 0.055556,
+      "http200Jaccard": 0,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/demo",
+      "b": "/restaurant-seo",
+      "allJaccard": 0.055556,
+      "http200Jaccard": 0,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/demo",
+      "b": "/case-studies",
+      "allJaccard": 0.058824,
+      "http200Jaccard": 0,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/demo",
+      "b": "/blog",
+      "allJaccard": 0.058824,
+      "http200Jaccard": 0,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    },
+    {
+      "a": "/demo",
+      "b": "/demo",
+      "allJaccard": 1,
+      "http200Jaccard": 1,
+      "status": "CONFIRMED_SET_SIMILARITY",
+      "visualSimilarity": "HOLD"
+    }
+  ],
+  "unknownPaths": 167,
+  "unknownPathSimilarity": "HOLD"
+}

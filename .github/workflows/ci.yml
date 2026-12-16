@@ -15,6 +15,7 @@ jobs:
           node-version: '22'
       - run: npm ci --no-audit --no-fund
       - run: node scripts/derive-v12.mjs
+      - run: node scripts/derive-v13.mjs
       - run: npm test
       - run: npm run build
       - run: npx playwright install --with-deps chromium
@@ -28,4 +29,5 @@ jobs:
             test-results/
             package-lock.json
             evidence/v12/
+            evidence/v13/
           if-no-files-found: warn

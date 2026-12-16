@@ -1,0 +1,451 @@
+{
+  "rows": [
+    {
+      "id": "INT-01",
+      "name": "Consent/privacy",
+      "classificationStatus": "INFERRED",
+      "referenceEvidence": "CONFIRMED",
+      "runtimeStatus": "HOLD",
+      "resources": [
+        {
+          "id": "EXT-001",
+          "url": "https://cmp.osano.com/AzqBqTUKofHpN9BP6/bc5de159-9bc3-41aa-835b-aa6932b07086/osano.js",
+          "httpStatus": null,
+          "directPaths": [
+            "/",
+            "/pricing",
+            "/how-owner-works",
+            "/restaurant-website-ai",
+            "/restaurant-seo",
+            "/case-studies",
+            "/blog",
+            "/demo"
+          ]
+        },
+        {
+          "id": "RES-023",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/osano.D0LeXEKL.js",
+          "httpStatus": 200,
+          "directPaths": []
+        }
+      ],
+      "limit": "Consent state and provider configuration unavailable",
+      "localPolicy": "NO_LIVE_NETWORK_INTEGRATION; OFFLINE_STUB_OR_DISABLED_UNTIL_AUTHORIZED"
+    },
+    {
+      "id": "INT-02",
+      "name": "Monitoring/analytics",
+      "classificationStatus": "INFERRED",
+      "referenceEvidence": "CONFIRMED",
+      "runtimeStatus": "HOLD",
+      "resources": [
+        {
+          "id": "RES-001",
+          "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c%2F689e5ba67671442434f3ca35%2F6a517cdf22baabd2e32df8b4%2Fdatadogrum-1.0.0.js",
+          "httpStatus": 200,
+          "directPaths": [
+            "/",
+            "/pricing",
+            "/how-owner-works",
+            "/restaurant-website-ai",
+            "/restaurant-seo",
+            "/case-studies",
+            "/blog"
+          ]
+        },
+        {
+          "id": "RES-022",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/posthog.efTM9phH.js",
+          "httpStatus": 200,
+          "directPaths": []
+        },
+        {
+          "id": "RES-024",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/datadog.BT1CTkzL.js",
+          "httpStatus": 200,
+          "directPaths": []
+        },
+        {
+          "id": "RES-020",
+          "url": "https://www.owner.com/analytics.js",
+          "httpStatus": 404,
+          "directPaths": []
+        },
+        {
+          "id": "RES-021",
+          "url": "https://www.owner.com/gtm.js",
+          "httpStatus": 404,
+          "directPaths": []
+        }
+      ],
+      "limit": "No event schema; two targets HTTP 404",
+      "localPolicy": "NO_LIVE_NETWORK_INTEGRATION; OFFLINE_STUB_OR_DISABLED_UNTIL_AUTHORIZED"
+    },
+    {
+      "id": "INT-03",
+      "name": "Marketing forms and input formatting",
+      "classificationStatus": "INFERRED",
+      "referenceEvidence": "CONFIRMED",
+      "runtimeStatus": "HOLD",
+      "resources": [
+        {
+          "id": "EXT-009",
+          "url": "https://js.hsforms.net/forms/embed/v2.js",
+          "httpStatus": null,
+          "directPaths": [
+            "/pricing"
+          ]
+        },
+        {
+          "id": "EXT-010",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/cleave.js/1.6.0/cleave.min.js",
+          "httpStatus": null,
+          "directPaths": [
+            "/pricing"
+          ]
+        },
+        {
+          "id": "EXT-011",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/cleave.js/1.6.0/addons/cleave-phone.us.js",
+          "httpStatus": null,
+          "directPaths": [
+            "/pricing"
+          ]
+        }
+      ],
+      "limit": "No form schema or verified submission",
+      "localPolicy": "NO_LIVE_NETWORK_INTEGRATION; OFFLINE_STUB_OR_DISABLED_UNTIL_AUTHORIZED"
+    },
+    {
+      "id": "INT-04",
+      "name": "Motion and UI libraries",
+      "classificationStatus": "INFERRED",
+      "referenceEvidence": "CONFIRMED",
+      "runtimeStatus": "HOLD",
+      "resources": [
+        {
+          "id": "RES-012",
+          "url": "https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js",
+          "httpStatus": 200,
+          "directPaths": [
+            "/"
+          ]
+        },
+        {
+          "id": "RES-013",
+          "url": "https://cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js",
+          "httpStatus": 200,
+          "directPaths": [
+            "/"
+          ]
+        },
+        {
+          "id": "EXT-002",
+          "url": "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js",
+          "httpStatus": null,
+          "directPaths": [
+            "/",
+            "/pricing",
+            "/how-owner-works",
+            "/restaurant-website-ai",
+            "/restaurant-seo",
+            "/case-studies",
+            "/blog"
+          ]
+        },
+        {
+          "id": "EXT-003",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js",
+          "httpStatus": null,
+          "directPaths": [
+            "/",
+            "/pricing",
+            "/how-owner-works",
+            "/restaurant-website-ai",
+            "/restaurant-seo",
+            "/case-studies",
+            "/blog"
+          ]
+        },
+        {
+          "id": "EXT-004",
+          "url": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js",
+          "httpStatus": null,
+          "directPaths": [
+            "/",
+            "/pricing",
+            "/how-owner-works",
+            "/restaurant-website-ai",
+            "/restaurant-seo",
+            "/case-studies",
+            "/blog"
+          ]
+        },
+        {
+          "id": "EXT-005",
+          "url": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js",
+          "httpStatus": null,
+          "directPaths": [
+            "/",
+            "/pricing",
+            "/how-owner-works",
+            "/restaurant-website-ai",
+            "/restaurant-seo",
+            "/case-studies",
+            "/blog"
+          ]
+        },
+        {
+          "id": "EXT-006",
+          "url": "https://cdn.jsdelivr.net/npm/split-type@0.3.4/public/index.js",
+          "httpStatus": null,
+          "directPaths": [
+            "/",
+            "/pricing",
+            "/how-owner-works",
+            "/restaurant-website-ai",
+            "/restaurant-seo",
+            "/case-studies",
+            "/blog"
+          ]
+        },
+        {
+          "id": "EXT-007",
+          "url": "https://unpkg.com/smooothy",
+          "httpStatus": null,
+          "directPaths": [
+            "/",
+            "/pricing",
+            "/how-owner-works",
+            "/restaurant-website-ai",
+            "/restaurant-seo",
+            "/case-studies",
+            "/blog"
+          ]
+        },
+        {
+          "id": "EXT-008",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js",
+          "httpStatus": null,
+          "directPaths": [
+            "/",
+            "/pricing",
+            "/how-owner-works",
+            "/restaurant-website-ai",
+            "/restaurant-seo",
+            "/case-studies",
+            "/blog"
+          ]
+        }
+      ],
+      "limit": "No execution/animation target evidence",
+      "localPolicy": "NO_LIVE_NETWORK_INTEGRATION; OFFLINE_STUB_OR_DISABLED_UNTIL_AUTHORIZED"
+    },
+    {
+      "id": "INT-05",
+      "name": "Video embed",
+      "classificationStatus": "INFERRED",
+      "referenceEvidence": "CONFIRMED",
+      "runtimeStatus": "HOLD",
+      "resources": [
+        {
+          "id": "EXT-012",
+          "url": "https://player.vimeo.com/api/player.js",
+          "httpStatus": null,
+          "directPaths": [
+            "/restaurant-website-ai",
+            "/restaurant-seo"
+          ]
+        }
+      ],
+      "limit": "No playback configuration",
+      "localPolicy": "NO_LIVE_NETWORK_INTEGRATION; OFFLINE_STUB_OR_DISABLED_UNTIL_AUTHORIZED"
+    },
+    {
+      "id": "INT-06",
+      "name": "Maps reference",
+      "classificationStatus": "INFERRED",
+      "referenceEvidence": "CONFIRMED",
+      "runtimeStatus": "HOLD",
+      "resources": [
+        {
+          "id": "EXT-013",
+          "url": "https://maps.googleapis.com/maps/api/js",
+          "httpStatus": null,
+          "directPaths": [
+            "/demo"
+          ]
+        }
+      ],
+      "limit": "No maps API configuration; no key retained",
+      "localPolicy": "NO_LIVE_NETWORK_INTEGRATION; OFFLINE_STUB_OR_DISABLED_UNTIL_AUTHORIZED"
+    },
+    {
+      "id": "INT-07",
+      "name": "Demo communications",
+      "classificationStatus": "INFERRED",
+      "referenceEvidence": "CONFIRMED",
+      "runtimeStatus": "HOLD",
+      "resources": [
+        {
+          "id": "RES-026",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/intercom.CMNwOsd6.js",
+          "httpStatus": 200,
+          "directPaths": []
+        }
+      ],
+      "limit": "No Intercom behavior or credentials",
+      "localPolicy": "NO_LIVE_NETWORK_INTEGRATION; OFFLINE_STUB_OR_DISABLED_UNTIL_AUTHORIZED"
+    },
+    {
+      "id": "INT-08",
+      "name": "Demo application configuration",
+      "classificationStatus": "INFERRED",
+      "referenceEvidence": "CONFIRMED",
+      "runtimeStatus": "HOLD",
+      "resources": [
+        {
+          "id": "RES-025",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/isInternalOwnerEmbed.7mq1TQ7Y.js",
+          "httpStatus": 200,
+          "directPaths": []
+        },
+        {
+          "id": "RES-028",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/env.DV7Q5qI2.js",
+          "httpStatus": 200,
+          "directPaths": []
+        },
+        {
+          "id": "RES-029",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/graderSurfaces.BT0dIcax.js",
+          "httpStatus": 200,
+          "directPaths": []
+        },
+        {
+          "id": "RES-030",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/featureFlags.g5fBknya.js",
+          "httpStatus": 200,
+          "directPaths": []
+        },
+        {
+          "id": "RES-031",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/graderLocale.DbSZbfTd.js",
+          "httpStatus": 200,
+          "directPaths": []
+        },
+        {
+          "id": "RES-032",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/reportLinkKey.D2RqLVl5.js",
+          "httpStatus": 200,
+          "directPaths": []
+        },
+        {
+          "id": "RES-033",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/phone.C7XUb0Lf.js",
+          "httpStatus": 200,
+          "directPaths": []
+        },
+        {
+          "id": "RES-036",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/usePostHogFeatureFlagsReady.DBr_Pany.js",
+          "httpStatus": 200,
+          "directPaths": []
+        }
+      ],
+      "limit": "Filename-level evidence only; no data contracts",
+      "localPolicy": "NO_LIVE_NETWORK_INTEGRATION; OFFLINE_STUB_OR_DISABLED_UNTIL_AUTHORIZED"
+    },
+    {
+      "id": "INT-09",
+      "name": "Opaque/support resources",
+      "classificationStatus": "INFERRED",
+      "referenceEvidence": "CONFIRMED",
+      "runtimeStatus": "HOLD",
+      "resources": [
+        {
+          "id": "RES-002",
+          "url": "https://www.owner.com/haqt6iy0yx2eNjliOTMzMGM4YjcwMTQyZTRlNWY3ZDNj/Bivoiw0mvMwT5MHpvzKh99s-Aw",
+          "httpStatus": 200,
+          "directPaths": [
+            "/",
+            "/pricing",
+            "/how-owner-works",
+            "/restaurant-website-ai",
+            "/restaurant-seo",
+            "/case-studies",
+            "/blog"
+          ]
+        },
+        {
+          "id": "RES-003",
+          "url": "https://www.owner.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+          "httpStatus": 200,
+          "directPaths": [
+            "/",
+            "/pricing",
+            "/how-owner-works",
+            "/restaurant-website-ai",
+            "/restaurant-seo",
+            "/case-studies",
+            "/blog"
+          ]
+        }
+      ],
+      "limit": "Opaque resource purpose not inferred; email decode filename only",
+      "localPolicy": "NO_LIVE_NETWORK_INTEGRATION; OFFLINE_STUB_OR_DISABLED_UNTIL_AUTHORIZED"
+    },
+    {
+      "id": "INT-10",
+      "name": "Demo build entry/runtime candidates",
+      "classificationStatus": "INFERRED",
+      "referenceEvidence": "CONFIRMED",
+      "runtimeStatus": "HOLD",
+      "resources": [
+        {
+          "id": "RES-018",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/Root.astro_astro_type_script_index_0_lang.C8jFHZl2.js",
+          "httpStatus": 200,
+          "directPaths": [
+            "/demo"
+          ]
+        },
+        {
+          "id": "RES-019",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/demo.astro_astro_type_script_index_0_lang.CpdnFQjE.js",
+          "httpStatus": 200,
+          "directPaths": [
+            "/demo"
+          ]
+        },
+        {
+          "id": "RES-027",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/module.7gWLvw4D.js",
+          "httpStatus": 200,
+          "directPaths": []
+        },
+        {
+          "id": "RES-034",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/main.BXm1TPGT.js",
+          "httpStatus": 200,
+          "directPaths": []
+        },
+        {
+          "id": "RES-035",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/react.Bg3d_2vx.js",
+          "httpStatus": 200,
+          "directPaths": []
+        },
+        {
+          "id": "RES-037",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/preload-helper.C8D_Bk6_.js",
+          "httpStatus": 200,
+          "directPaths": []
+        }
+      ],
+      "limit": "No hydration/import graph proven",
+      "localPolicy": "NO_LIVE_NETWORK_INTEGRATION; OFFLINE_STUB_OR_DISABLED_UNTIL_AUTHORIZED"
+    }
+  ],
+  "limit": "Reference or filename evidence only; no external runtime executed"
+}

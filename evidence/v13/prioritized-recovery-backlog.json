@@ -1,0 +1,150 @@
+{
+  "rows": [
+    {
+      "id": "WP-01",
+      "priority": "P0",
+      "title": "Verify route catalog and distinguish infrastructure/opaque paths",
+      "dependsOn": [],
+      "boundaryIds": [
+        "BND-05"
+      ],
+      "acceptance": "All discovered paths have provenance; no HTTP promotion absent evidence",
+      "status": "HOLD_PENDING_EVIDENCE",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "WP-02",
+      "priority": "P0",
+      "title": "Define marketing shared shell capture protocol",
+      "dependsOn": [
+        "WP-01"
+      ],
+      "boundaryIds": [
+        "BND-01"
+      ],
+      "acceptance": "Authorized DOM, responsive geometry and navigation fixtures",
+      "status": "HOLD_PENDING_EVIDENCE",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "WP-03",
+      "priority": "P0",
+      "title": "Define independent demo boundary capture protocol",
+      "dependsOn": [
+        "WP-01"
+      ],
+      "boundaryIds": [
+        "BND-04"
+      ],
+      "acceptance": "Authorized local/demo fixtures; no live submissions",
+      "status": "HOLD_PENDING_EVIDENCE",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "WP-04",
+      "priority": "P0",
+      "title": "Establish authorized source and media rights gate",
+      "dependsOn": [],
+      "boundaryIds": [],
+      "acceptance": "Document permission or independent replacement; no proprietary imports",
+      "status": "HOLD_PENDING_EVIDENCE",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "WP-05",
+      "priority": "P1",
+      "title": "Compare home and how-it-works layouts",
+      "dependsOn": [
+        "WP-02",
+        "WP-04"
+      ],
+      "boundaryIds": [
+        "BND-02"
+      ],
+      "acceptance": "Separate authorized captures, geometry and state checks",
+      "status": "HOLD_PENDING_EVIDENCE",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "WP-06",
+      "priority": "P1",
+      "title": "Compare five marketing information pages",
+      "dependsOn": [
+        "WP-02",
+        "WP-04"
+      ],
+      "boundaryIds": [
+        "BND-03"
+      ],
+      "acceptance": "Page-specific section and navigation tests",
+      "status": "HOLD_PENDING_EVIDENCE",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "WP-07",
+      "priority": "P1",
+      "title": "Sample editorial and story detail templates",
+      "dependsOn": [
+        "WP-01",
+        "WP-04"
+      ],
+      "boundaryIds": [
+        "BND-05"
+      ],
+      "acceptance": "Representative authorized HTTP/capture evidence per family",
+      "status": "HOLD_PENDING_EVIDENCE",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "WP-08",
+      "priority": "P1",
+      "title": "Model local integration contracts",
+      "dependsOn": [
+        "WP-03",
+        "WP-04"
+      ],
+      "boundaryIds": [
+        "BND-06"
+      ],
+      "acceptance": "Synthetic typed fixtures; reject live requests; provider runtime remains HOLD",
+      "status": "HOLD_PENDING_EVIDENCE",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "WP-09",
+      "priority": "P1",
+      "title": "Create visual and motion acceptance protocol",
+      "dependsOn": [
+        "WP-05",
+        "WP-06"
+      ],
+      "boundaryIds": [],
+      "acceptance": "Independent captures and reduced-motion checks; no claimed parity",
+      "status": "HOLD_PENDING_EVIDENCE",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "WP-10",
+      "priority": "P2",
+      "title": "Implement evidence-supported route/template changes",
+      "dependsOn": [
+        "WP-05",
+        "WP-06",
+        "WP-07",
+        "WP-08",
+        "WP-09"
+      ],
+      "boundaryIds": [],
+      "acceptance": "All existing tests plus new targeted regression; no unverified routes",
+      "status": "HOLD_PENDING_EVIDENCE",
+      "execution": "NOT_RUN"
+    }
+  ],
+  "priorityCounts": {
+    "P0": 4,
+    "P1": 5,
+    "P2": 1
+  },
+  "dependencyEdges": 17,
+  "executionAuthorized": false
+}

@@ -1,0 +1,122 @@
+{
+  "status": "PROPOSED_INDEPENDENT_ARCHITECTURE",
+  "notOriginalSource": true,
+  "existingRouteMappings": [
+    {
+      "path": "/",
+      "observedPageId": "PAGE-1",
+      "existingLocalFile": "src/pages/Home.jsx",
+      "existingStatus": "CONFIRMED_LOCAL",
+      "proposedBoundary": "BND-02",
+      "proposedStatus": "INFERRED",
+      "originalParity": "HOLD"
+    },
+    {
+      "path": "/pricing",
+      "observedPageId": "PAGE-2",
+      "existingLocalFile": "src/pages/Pricing.jsx",
+      "existingStatus": "CONFIRMED_LOCAL",
+      "proposedBoundary": "BND-03",
+      "proposedStatus": "INFERRED",
+      "originalParity": "HOLD"
+    },
+    {
+      "path": "/how-owner-works",
+      "observedPageId": "PAGE-3",
+      "existingLocalFile": "src/pages/Info.jsx",
+      "existingStatus": "CONFIRMED_LOCAL",
+      "proposedBoundary": "BND-02",
+      "proposedStatus": "INFERRED",
+      "originalParity": "HOLD"
+    },
+    {
+      "path": "/restaurant-website-ai",
+      "observedPageId": "PAGE-4",
+      "existingLocalFile": "src/pages/Info.jsx",
+      "existingStatus": "CONFIRMED_LOCAL",
+      "proposedBoundary": "BND-03",
+      "proposedStatus": "INFERRED",
+      "originalParity": "HOLD"
+    },
+    {
+      "path": "/restaurant-seo",
+      "observedPageId": "PAGE-5",
+      "existingLocalFile": "src/pages/Info.jsx",
+      "existingStatus": "CONFIRMED_LOCAL",
+      "proposedBoundary": "BND-03",
+      "proposedStatus": "INFERRED",
+      "originalParity": "HOLD"
+    },
+    {
+      "path": "/case-studies",
+      "observedPageId": "PAGE-6",
+      "existingLocalFile": "src/pages/Info.jsx",
+      "existingStatus": "CONFIRMED_LOCAL",
+      "proposedBoundary": "BND-03",
+      "proposedStatus": "INFERRED",
+      "originalParity": "HOLD"
+    },
+    {
+      "path": "/blog",
+      "observedPageId": "PAGE-7",
+      "existingLocalFile": "src/pages/Info.jsx",
+      "existingStatus": "CONFIRMED_LOCAL",
+      "proposedBoundary": "BND-03",
+      "proposedStatus": "INFERRED",
+      "originalParity": "HOLD"
+    },
+    {
+      "path": "/demo",
+      "observedPageId": "PAGE-8",
+      "existingLocalFile": "src/pages/Demo.jsx",
+      "existingStatus": "CONFIRMED_LOCAL",
+      "proposedBoundary": "BND-04",
+      "proposedStatus": "INFERRED",
+      "originalParity": "HOLD"
+    }
+  ],
+  "proposedLayers": [
+    {
+      "name": "Route registry and discovery catalog",
+      "path": "src/config/",
+      "status": "INFERRED",
+      "rule": "Keep 167 discovered-only paths in evidence; do not register automatically"
+    },
+    {
+      "name": "Marketing layout and content templates",
+      "path": "src/components/layout/ and src/pages/",
+      "status": "INFERRED",
+      "rule": "Separate data, layout and interaction; validate shared shell independently"
+    },
+    {
+      "name": "Demo route boundary",
+      "path": "src/features/demo/",
+      "status": "INFERRED",
+      "rule": "Isolated local feature; preserve current Demo placeholder until contracts exist"
+    },
+    {
+      "name": "Integration adapters",
+      "path": "src/services/",
+      "status": "INFERRED",
+      "rule": "Offline fixtures; no live external API or copied keys"
+    },
+    {
+      "name": "Motion and design tokens",
+      "path": "src/styles/ and src/components/",
+      "status": "INFERRED",
+      "rule": "Implement only authorized evidence; keep reduced-motion/accessibility"
+    },
+    {
+      "name": "Evidence and tests",
+      "path": "evidence/ and tests/",
+      "status": "INFERRED",
+      "rule": "Keep original captures and local test oracle separated"
+    }
+  ],
+  "acceptancePolicy": {
+    "originalSource": "HOLD",
+    "liveIntegration": "HOLD",
+    "publicDeployment": "NOT_RUN",
+    "promoteOnlyWith": "Authorized evidence, matching tests and explicit acceptance"
+  }
+}
