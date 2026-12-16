@@ -1,7 +1,7 @@
 {
   "version": "1.6",
   "baseCommit": "1725cb0dc843cc2017a5519daec7002cdc9abe64",
-  "status": "CALIBRATION_PASS_INDEPENDENT_REGRESSION_PENDING",
+  "status": "LOCAL_ACCESSIBILITY_INTERACTION_AND_CROSS_RUN_REGRESSION_ACCEPTED_ORIGINAL_PARITY_HOLD",
   "priorCI": [
     49733006864,
     49733539920,
@@ -33,8 +33,7 @@
     "Original visual/motion parity",
     "Original source maps/runtime/API",
     "Source/media rights",
-    "Manual accessibility audit",
-    "Interaction baseline cross-run acceptance"
+    "Manual accessibility audit"
   ],
   "newOriginRequests": 0,
   "deployed": false,
@@ -111,5 +110,60 @@
       "Target spacing approximated by bounding rectangles; not hit-test certification",
       "Keyboard coverage limited to tested paths and focus scenarios"
     ]
+  },
+  "ci": {
+    "run": 49735675632,
+    "job": 153212047316,
+    "testedCommit": "b7dc2cf7ecc16edf465f6c4235148c6146740f2a",
+    "conclusion": "success",
+    "testsPassed": 132,
+    "testsTotal": 132,
+    "unitPassed": 16,
+    "browserPassed": 116,
+    "build": "PASS",
+    "buildMs": 921,
+    "browserSeconds": 54.1,
+    "artifact": 16970965636,
+    "artifactSha256": "7556d744daeb1489617199f63a279ccaeba97089288d576cdde2bb21ebfb0011",
+    "artifactBytes": 4313620,
+    "artifactContentVerified": true,
+    "crc": "PASS",
+    "embeddedReportCRC": "PASS",
+    "browserReport": {
+      "total": 116,
+      "expected": 116,
+      "unexpected": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "ok": true
+    },
+    "crossRunMemberByteMatches": 113,
+    "crossRunPngByteMatches": 56,
+    "crossRunJsonByteMatches": 57,
+    "manifestSha256": "c1cfadca799698a0d0a901d3dd1224839190321296dcb9e37ab0ae7b24dfff68",
+    "rootRegisterHashMatches": 8,
+    "historicalV15VisualFileByteMatches": 54,
+    "historicalEvidenceByteMatches": 16,
+    "lockfileSha256": "75e8ac182baeff2020a2ebdd4f5e6f5bc4755e7f1d0d2bf2a11edd338ac447ad",
+    "protectedComparisons": 38,
+    "protectedPixels": 23011860,
+    "protectedChangedPixels": 0,
+    "independentRGBDecoder": "Pillow",
+    "contrastObservations": 456,
+    "contrastReview": 0,
+    "stressRows": 40,
+    "stressOverflowRows": 0,
+    "statePairs": 14,
+    "keyboardSequences": 3,
+    "motionRows": 24
+  },
+  "preservation": {
+    "baselineFiles": 80,
+    "finalFiles": 88,
+    "identicalHistoricalFiles": 79,
+    "modifiedHistoricalFiles": [
+      ".github/workflows/ci.yml"
+    ],
+    "appTestsAndLockfileIdentical": true
   }
 }
