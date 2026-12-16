@@ -1,7 +1,7 @@
 {
   "version": "1.6",
   "baseCommit": "1725cb0dc843cc2017a5519daec7002cdc9abe64",
-  "status": "CI_PENDING",
+  "status": "CALIBRATION_PASS_INDEPENDENT_REGRESSION_PENDING",
   "priorCI": [
     49733006864,
     49733539920,
@@ -38,5 +38,78 @@
   ],
   "newOriginRequests": 0,
   "deployed": false,
-  "advanceV2": false
+  "advanceV2": false,
+  "calibration": {
+    "run": 49734656994,
+    "job": 153208721479,
+    "testedCommit": "5ab48659ce1bed786c67f6d80c0bc8807455585c",
+    "conclusion": "success",
+    "tests": 132,
+    "unit": 16,
+    "browser": 116,
+    "artifact": 16970070404,
+    "artifactSha256": "9ca4e037517835827c3ef83ccc8fba044a9873a397123a4149adbed6abd1b3ad",
+    "artifactBytes": 4311522,
+    "crc": "PASS",
+    "browserReport": {
+      "total": 116,
+      "expected": 116,
+      "unexpected": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    "historicalVisualFilesMatched": 54,
+    "historicalEvidenceMatches": 16,
+    "lockfileMatch": true,
+    "pngDecoded": 56,
+    "protectedComparisons": 38,
+    "protectedPixels": 23011860,
+    "protectedChangedPixels": 0,
+    "contrastObservations": 456,
+    "contrastMinimum": 10.2269,
+    "contrastReview": 0,
+    "historicalSmallTargets": 270,
+    "offscreenSkipLinks": 24,
+    "stateSmallTargets": 171,
+    "stateSpacingConflicts": 0,
+    "statePairs": 14,
+    "stressRows": 40,
+    "stressOverflowRows": 0,
+    "keyboardSequences": 3,
+    "motionRows": 24
+  },
+  "interactionBaseline": {
+    "scope": "LOCAL_INDEPENDENT_INTERACTION_CALIBRATION",
+    "artifact": 16970070404,
+    "artifactSha256": "9ca4e037517835827c3ef83ccc8fba044a9873a397123a4149adbed6abd1b3ad",
+    "calibrationCommit": "5ab48659ce1bed786c67f6d80c0bc8807455585c",
+    "algorithm": "SHA-256 of sorted POSIX relative path + ASCII space + lowercase file SHA-256 + LF, UTF-8, every regular file under visual-v16",
+    "memberCount": 113,
+    "manifestSha256": "c1cfadca799698a0d0a901d3dd1224839190321296dcb9e37ab0ae7b24dfff68",
+    "memberTypes": {
+      "png": 56,
+      "json": 57
+    },
+    "rootRegisterSha256": {
+      "color-contrast-oracle.json": "c3a2dc53b6aa20dd9dd3e0d484038d36a856a635c01a8120d049327c1b1afe83",
+      "interaction-state-baseline.json": "ba0fc6f6c6587254129563e190f34c8f754d61d1679920607b5d1992fb31e522",
+      "keyboard-navigation-register.json": "2687e076cd980de4db2940af3647a4573446e84727f87249b7c72e860b59df58",
+      "protected-region-pixel-diff.json": "e97459e72a6f5fec760ec4d7cd6abaaa11c40afe342c809e75429b23500630d6",
+      "reduced-motion-register.json": "c6b04d73efcccb6113d92820080a828d3203c9004fa6a3fcb64dd44c604e5a02",
+      "responsive-stress-matrix.json": "443923a7669b412e322990025521448922c4b375a8b89d92dda33ae79b5b39c1",
+      "summary.json": "c34d370f779f41398d1d00ab1290e1b0e3c8631e630b8791283dba47813a92da",
+      "target-size-oracle.json": "98b0f9bc92e428b7ec03a110adb6a28589065424149e6826e70353c9a2aff4e8"
+    },
+    "originalParity": "HOLD"
+  },
+  "defectDisposition": {
+    "confirmedInMeasuredScope": 0,
+    "sourceChanges": 0,
+    "manualReview": "HOLD",
+    "limitations": [
+      "Solid-background text contrast only; not complete text/non-text or all interaction states",
+      "Target spacing approximated by bounding rectangles; not hit-test certification",
+      "Keyboard coverage limited to tested paths and focus scenarios"
+    ]
+  }
 }
