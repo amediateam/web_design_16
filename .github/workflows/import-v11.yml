@@ -61,17 +61,13 @@ jobs:
           report["holds"]=[x for x in report["holds"] if not x.startswith("Locked CI")]
           report["holds"].append("Locked CI pending verification")
           p.write_text(json.dumps(report,indent=2)+"\n")
-          p=pathlib.Path(".github/workflows/ci.yml")
-          s=p.read_text()
-          assert s.count("npm install --no-audit --no-fund")==1
-          p.write_text(s.replace("npm install --no-audit --no-fund","npm ci --no-audit --no-fund"))
           PY
       - name: Commit verified evidence (fast-forward only)
         id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add package-lock.json evidence/public-audit-v1.json evidence/route-inventory-v11.json evidence/acceptance-v11.json .github/workflows/ci.yml
+          git add package-lock.json evidence/public-audit-v1.json evidence/route-inventory-v11.json evidence/acceptance-v11.json
           git commit -m "Preserve verified V1 audit metadata and exact CI lockfile"
           git push origin HEAD:refs/heads/recovery/production-audit
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
