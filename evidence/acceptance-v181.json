@@ -1,7 +1,7 @@
 {
   "version": "1.8.1",
   "baseCommit": "b68fb2d889c9b635ec35666abebc5510802e51ae",
-  "status": "CI_PENDING",
+  "status": "LOCAL_CAUSAL_AND_HEAP_LAB_ACCEPTED_PRODUCTION_MITIGATION_AND_FULL_LEAK_PROOF_HOLD",
   "priorClosing": {
     "run": 49743876070,
     "job": 153238735672,
@@ -30,16 +30,83 @@
     "postWarmTransitions": 1600
   },
   "holds": [
-    "Layout shift cause pending actual measurements",
     "Heap leak causal attribution",
     "Production headers/TLS",
     "Dependency advisory audit",
     "Field CWV/INP",
     "Manual accessibility",
     "Original runtime/source/API/visual/motion",
-    "Source/media rights"
+    "Source/media rights",
+    "Adaptive production fallback integration and residual 16px attribution",
+    "Longer handle-free heap controls and dominator/retained-size proof"
   ],
   "newOriginRequests": 0,
   "deployed": false,
-  "advanceV2": false
+  "advanceV2": false,
+  "ci": {
+    "run": 49745655616,
+    "job": 153244553828,
+    "testedCommit": "c3f421acec823aa2fc88024004c9aa768b222e30",
+    "conclusion": "success",
+    "unitPassed": 16,
+    "browserPassed": 203,
+    "testsPassed": 219,
+    "testsTotal": 219,
+    "preflightCspPassed": 11,
+    "artifact": 16974777175,
+    "artifactBytes": 39658562,
+    "artifactSha256": "633c72769eca5dc6e7ccbddc573f5e0204f50752e4864a00132aed9e26b62fd7",
+    "artifactContentVerified": true,
+    "crc": "PASS",
+    "embeddedReportCRC": "PASS",
+    "browserReport": {
+      "total": 203,
+      "expected": 203,
+      "unexpected": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "ok": true
+    },
+    "historicalMatches": {
+      "v15": 54,
+      "v16": 113,
+      "v17": 41,
+      "registers": 16,
+      "dist": 9,
+      "deterministicV18": 1,
+      "lockfile": 1
+    },
+    "historicalProtectedComparisons": 38,
+    "historicalChangedPixels": 0,
+    "layoutGroups": 12,
+    "layoutSamples": 60,
+    "settledPngByteMatches": 60,
+    "sessionWindowCLSRecalculated": 60,
+    "shiftEntries": 60,
+    "shiftSources": 110,
+    "heapRuns": 10,
+    "heapSnapshots": 20,
+    "heapCheckpoints": 60,
+    "postWarmTransitions": 1600,
+    "verifiedStrongRootPaths": 150,
+    "verifiedPathEdges": 2033,
+    "verifiedNodeIdentities": 2183
+  },
+  "preservation": {
+    "baselineFiles": 104,
+    "finalFiles": 111,
+    "identicalHistoricalFiles": 103,
+    "modifiedHistoricalFiles": [
+      ".github/workflows/ci.yml"
+    ],
+    "appTestsLockfileAndDistIdentical": true
+  },
+  "findingsRegister": "evidence/v181/causal-findings.json",
+  "defectDisposition": {
+    "confirmedLocalLayoutDefect": true,
+    "diagnosticMitigation": "PASS",
+    "productionIntegration": "HOLD",
+    "heapLeakProven": false,
+    "applicationChanges": 0
+  }
 }

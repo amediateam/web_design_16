@@ -1,0 +1,226 @@
+{
+  "scope": "LOCAL_CONTROLLED_CHROMIUM_EXPERIMENTS",
+  "artifact": 16974777175,
+  "findings": [
+    {
+      "id": "PERF-18-01",
+      "status": "LOCAL_CAUSAL_ATTRIBUTION_CONFIRMED_DIAGNOSTIC_MITIGATION_PASS_PRODUCTION_INTEGRATION_HOLD",
+      "groups": [
+        {
+          "profile": "desktop",
+          "path": "/",
+          "control": 0.9088888888888889,
+          "delay": 0.9088888888888889,
+          "reserve": 0.010098765432098766,
+          "controlReadyMedianMs": 363.9000000000233,
+          "delayReadyMedianMs": 674,
+          "reserveReadyMedianMs": 681.7999999999884,
+          "finalMainHeightPx": 1796.484375,
+          "samplesPerCondition": 5,
+          "reductionPercent": 98.88888888888889
+        },
+        {
+          "profile": "desktop",
+          "path": "/pricing",
+          "control": 0.348787109375,
+          "delay": 0.348787109375,
+          "reserve": 0.009753086419753088,
+          "controlReadyMedianMs": 363.3999999999651,
+          "delayReadyMedianMs": 671.3999999999651,
+          "reserveReadyMedianMs": 675.3999999999069,
+          "finalMainHeightPx": 641.609375,
+          "samplesPerCondition": 5,
+          "reductionPercent": 97.20371362427073
+        },
+        {
+          "profile": "mobile",
+          "path": "/",
+          "control": 0.9075829383886256,
+          "delay": 0.9075829383886256,
+          "reserve": 0.017205363760921813,
+          "controlReadyMedianMs": 365,
+          "delayReadyMedianMs": 670.8000000000466,
+          "reserveReadyMedianMs": 672.8000000000466,
+          "finalMainHeightPx": 1815.71875,
+          "samplesPerCondition": 5,
+          "reductionPercent": 98.10426540284361
+        },
+        {
+          "profile": "mobile",
+          "path": "/pricing",
+          "control": 0.6245513440988523,
+          "delay": 0.6245513440988523,
+          "reserve": 0.017205363760921813,
+          "controlReadyMedianMs": 362.19999999995343,
+          "delayReadyMedianMs": 676.5999999999767,
+          "reserveReadyMedianMs": 675.4000000000233,
+          "finalMainHeightPx": 638.390625,
+          "samplesPerCondition": 5,
+          "reductionPercent": 97.24516424094051
+        }
+      ],
+      "layoutSamples": 60,
+      "sessionWindowRecalculations": 60,
+      "shiftEvents": 60,
+      "shiftSources": 110,
+      "sourceCounts": {
+        "main": 60,
+        "footer": 50
+      },
+      "shiftAfterReadyMs": {
+        "min": 1.4,
+        "median": 9.65,
+        "max": 19.5
+      },
+      "unreservedMainHeightPx": 25.59375,
+      "mainVerticalDeltaPx": -16,
+      "mainVerticalDeltaMatches": 60,
+      "settledPngMatches": 60,
+      "conclusion": "Changing chunk delay preserves CLS; reserving fallback height reduces it 97.2–98.89% in four groups. Insufficient fallback space is a demonstrated local cause. Residual -16 px main position change persists even in reserve; paragraph margin collapse is a hypothesis, not independently isolated. Fixed reserve heights were injected only in intercepted HTML; no shipping fix. Candidate must cover additional widths, routes and interactions while preserving frozen V1.5–V1.8 baselines."
+    },
+    {
+      "id": "PERF-18-02",
+      "status": "HISTORY_GROWTH_NOT_NECESSARY_CODE_CATEGORY_GROWTH_OBSERVED_FULL_LEAK_PROOF_HOLD",
+      "heapRuns": 10,
+      "snapshots": 20,
+      "postWarmTransitions": 1600,
+      "checkpoints": 60,
+      "cycles": [
+        0,
+        1,
+        5,
+        10,
+        15,
+        20
+      ],
+      "groups": [
+        {
+          "mode": "push",
+          "replicates": 5,
+          "heapDeltaMedianBytes": [
+            0,
+            104668,
+            271512,
+            323380,
+            342888,
+            380432
+          ],
+          "historyLength": [
+            10,
+            50
+          ],
+          "snapshotNetSelfDeltaMedianBytes": 387468,
+          "codeNetSelfDeltaMedianBytes": 358432,
+          "codeShareMedianPercent": 92.52376970485305,
+          "nativeNetSelfDeltaMedianBytes": 25568,
+          "navigationHistoryEntryNodes": [
+            11,
+            52
+          ],
+          "instructionStreamNodes": [
+            537,
+            732
+          ],
+          "trustedByteArrayNodes": [
+            1162,
+            1594
+          ],
+          "reactFiberNamedYvNodes": [
+            121,
+            122
+          ]
+        },
+        {
+          "mode": "replace",
+          "replicates": 5,
+          "heapDeltaMedianBytes": [
+            0,
+            105120,
+            272036,
+            323880,
+            342832,
+            380932
+          ],
+          "historyLength": [
+            2,
+            2
+          ],
+          "snapshotNetSelfDeltaMedianBytes": 373972,
+          "codeNetSelfDeltaMedianBytes": 358932,
+          "codeShareMedianPercent": 95.97830853646798,
+          "nativeNetSelfDeltaMedianBytes": 11640,
+          "navigationHistoryEntryNodes": [
+            3,
+            3
+          ],
+          "instructionStreamNodes": [
+            537,
+            733
+          ],
+          "trustedByteArrayNodes": [
+            1162,
+            1596
+          ],
+          "reactFiberNamedYvNodes": [
+            121,
+            122
+          ]
+        }
+      ],
+      "stableCounters": {
+        "documents": 1,
+        "cdpNodes": 131,
+        "cdpJsEventListeners": 186,
+        "windowKeydownListeners": 1
+      },
+      "detachedness2NodesAcross20Snapshots": 0,
+      "verifiedNonWeakRootPaths": 150,
+      "verifiedEdges": 2033,
+      "verifiedNodeIdentities": 2183,
+      "conclusion": "Runtime heap growth nearly equal despite different history length. In snapshots net shallow size growth dominated by code category (InstructionStream, TrustedByteArray, Code, FeedbackVector), consistent with code warmup/optimization; cannot equate snapshot shallow bytes with runtime used heap or prove JIT exclusively responsible. Strong path examples through active DOM/react fiber/context and navigation entries verified; not dominator/retained-size proof. No detachedness=2 nodes observed; not full leak proof. Preserve normal history semantics; no replaceState production change."
+    },
+    {
+      "id": "PERF-18-03",
+      "status": "MEASUREMENT_METHOD_ACCEPTED_LOCAL_DOM_READINESS",
+      "groups": [
+        {
+          "profile": "desktop",
+          "path": "/",
+          "controlReadyMedianMs": 363.9000000000233,
+          "delayReadyMedianMs": 674,
+          "reserveReadyMedianMs": 681.7999999999884
+        },
+        {
+          "profile": "desktop",
+          "path": "/pricing",
+          "controlReadyMedianMs": 363.3999999999651,
+          "delayReadyMedianMs": 671.3999999999651,
+          "reserveReadyMedianMs": 675.3999999999069
+        },
+        {
+          "profile": "mobile",
+          "path": "/",
+          "controlReadyMedianMs": 365,
+          "delayReadyMedianMs": 670.8000000000466,
+          "reserveReadyMedianMs": 672.8000000000466
+        },
+        {
+          "profile": "mobile",
+          "path": "/pricing",
+          "controlReadyMedianMs": 362.19999999995343,
+          "delayReadyMedianMs": 676.5999999999767,
+          "reserveReadyMedianMs": 675.4000000000233
+        }
+      ],
+      "conclusion": "MutationObserver ready marks collected in all 60 samples; control median 362.2–365 ms, delayed 670.8–676.6 ms. Removes locator polling from timestamp definition, not a paint-completion or field CWV measure. Historical polling measurements preserved."
+    },
+    {
+      "id": "SEC-18-01",
+      "status": "HOLD_DEPLOYMENT_ENVIRONMENT",
+      "conclusion": "No host/TLS validation in this stage."
+    }
+  ],
+  "applicationChanges": 0,
+  "newOriginRequests": 0,
+  "deployed": false
+}
