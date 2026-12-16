@@ -132,7 +132,13 @@
   "regularCI": {
     "run": 49727841959,
     "commit": "160eeacc20097fe05b02f02bb311b5169503bb21",
-    "statusAtAcceptance": "BROWSER_RUNNING",
-    "note": "Supplementary normal CI; locked acceptance verified against same application and dependency files."
+    "job": 153186544962,
+    "status": "PASS",
+    "unitPassed": 4,
+    "browserPassed": 27,
+    "build": "PASS",
+    "artifact": 16966597104,
+    "artifactDigestReported": "sha256:b340abb3b379e7c0fe241ad9b6cf7a1d4dcc978b562142901bc440b6c49cd650",
+    "artifactContentVerified": false
   }
 }
