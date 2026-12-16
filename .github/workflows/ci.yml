@@ -4,6 +4,7 @@ on:
   pull_request:
 permissions:
   contents: read
+  actions: read
 jobs:
   checks:
     runs-on: ubuntu-26.04
@@ -18,6 +19,7 @@ jobs:
       - run: node scripts/derive-v13.mjs
       - run: node scripts/verify-v14.mjs
       - run: node scripts/verify-v15.mjs
+      - run: node scripts/verify-v16.mjs
       - run: npm test
       - run: node --test tests/offline-v14.test.mjs
       - run: npm run build
@@ -37,6 +39,13 @@ jobs:
           npx playwright install --with-deps chromium
       - run: npm run test:e2e
       - run: node scripts/summarize-v15.mjs
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49733539920
+          name: owner-local-browser
+          path: historical-v15
+      - run: python3 scripts/visual-v16.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -51,4 +60,7 @@ jobs:
             evidence/v15/
             visual-v15/
             evidence/acceptance-v15.json
+            evidence/v16/
+            evidence/acceptance-v16.json
+            visual-v16/
           if-no-files-found: warn

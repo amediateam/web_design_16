@@ -1,0 +1,23 @@
+{
+  "scope": "LOCAL_ONLY",
+  "baseline": "V1.5 unchanged",
+  "historicalArtifacts": [
+    16969187518,
+    16968034695
+  ],
+  "protectedHistoricalPngs": 24,
+  "planned": {
+    "contrastMotionTests": 24,
+    "stateTests": 14,
+    "stressTests": 8,
+    "stressRows": 40,
+    "totalNewBrowser": 46,
+    "protectedDiffs": 38
+  },
+  "method": {
+    "target": "24 CSS px circle / rectangle distance; historical bounding rectangles, not complete hit-test certification",
+    "contrast": "solid background direct text nodes, no opacity/gradient inference",
+    "pixelDiff": "decoded RGB; zero changed pixels required in protected regions; state screenshots calibrated separately",
+    "accessibility": "limited automated checks, manual review HOLD"
+  }
+}

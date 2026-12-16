@@ -1,0 +1,42 @@
+{
+  "version": "1.6",
+  "baseCommit": "1725cb0dc843cc2017a5519daec7002cdc9abe64",
+  "status": "CI_PENDING",
+  "priorCI": [
+    49733006864,
+    49733539920,
+    49733785187
+  ],
+  "priorArtifacts": [
+    {
+      "id": 16969187518,
+      "sha256": "a13ce5174d4d216ef2e32bd237ca0795c5a2c57d62a7815d3d85bbf7c4e5a169"
+    },
+    {
+      "id": 16968034695,
+      "sha256": "08340ebaa6ecb85dd5100bd667628c8cf0418de60dbbfa88e4ecfbaca11b4f96"
+    }
+  ],
+  "priorVisualFilesMatched": 54,
+  "historicalTargets": {
+    "small": 294,
+    "offscreenSkip": 24,
+    "other": 270,
+    "spacingConflicts": 0
+  },
+  "planned": {
+    "oldTests": 86,
+    "newBrowserTests": 46,
+    "totalTests": 132
+  },
+  "holds": [
+    "Original visual/motion parity",
+    "Original source maps/runtime/API",
+    "Source/media rights",
+    "Manual accessibility audit",
+    "Interaction baseline cross-run acceptance"
+  ],
+  "newOriginRequests": 0,
+  "deployed": false,
+  "advanceV2": false
+}
