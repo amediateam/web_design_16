@@ -1,7 +1,7 @@
 {
   "version": "1.5",
   "baseCommit": "f7652237525174fa9354cdfaf0f2310f8be30415",
-  "status": "CALIBRATION_PASS_CROSS_RUN_PENDING",
+  "status": "LOCAL_DESIGN_AND_CROSS_RUN_VISUAL_ACCEPTED_ORIGINAL_PARITY_HOLD",
   "priorCI": [
     49732347849,
     49732619521
@@ -26,8 +26,7 @@
     "Original runtime and API",
     "Original motion",
     "Source/media rights",
-    "Manual accessibility audit",
-    "Cross-run screenshot baseline until verified"
+    "Manual accessibility audit"
   ],
   "newOriginRequests": 0,
   "deployed": false,
@@ -70,5 +69,65 @@
     "job": 153204513230,
     "status": "INFRASTRUCTURE_FAILURE",
     "reason": "Microsoft apt repository HTTP 403; browser tests and visual comparison skipped"
+  },
+  "ci": {
+    "run": 49733539920,
+    "job": 153205069215,
+    "testedCommit": "a4c5855da8618e73fd1eb0565979bc9f4db9ed41",
+    "conclusion": "success",
+    "unitPassed": 16,
+    "unitTotal": 16,
+    "browserPassed": 70,
+    "browserTotal": 70,
+    "testsPassed": 86,
+    "testsTotal": 86,
+    "build": "PASS",
+    "buildMs": 918,
+    "browserSeconds": 36.6,
+    "artifact": 16968034695,
+    "artifactSha256": "08340ebaa6ecb85dd5100bd667628c8cf0418de60dbbfa88e4ecfbaca11b4f96",
+    "artifactBytes": 1419896,
+    "artifactContentVerified": true,
+    "crc": "PASS",
+    "browserReport": {
+      "total": 70,
+      "expected": 70,
+      "unexpected": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    "historicalEvidenceMatches": 16,
+    "lockfileMatch": true,
+    "crossRunPngByteMatches": 24,
+    "withinRunRepeatMatches": 24,
+    "crossRunRegisterByteMatches": 5,
+    "crossRunRawRecordByteMatches": 24,
+    "manifestByteMatch": true
+  },
+  "accessibility": {
+    "scope": "LIMITED_AUTOMATED_OBSERVATIONS",
+    "smallTargetObservations": 294,
+    "offscreenSkipLinkObservations": 24,
+    "otherObservations": 270,
+    "manualReview": "HOLD",
+    "missingAriaTargets": 0,
+    "emptyControlNames": 0,
+    "mainAndH1Matches": 24
+  },
+  "preservation": {
+    "baselineFiles": 72,
+    "finalFiles": 80,
+    "identicalHistoricalFiles": 71,
+    "modifiedHistoricalFiles": [
+      ".github/workflows/ci.yml"
+    ],
+    "appTestsAndLockfileIdentical": true,
+    "lockfileBlob": "6ebd2d8b93ea4981a53ae7b16a8b7fda20a51707"
+  },
+  "observedRegistersLocation": {
+    "artifact": 16968034695,
+    "directory": "visual-v15/",
+    "pinnedManifest": "evidence/v15/screenshot-baseline.json",
+    "runtimeRegisterHashes": "calibration.registerSha256"
   }
 }
