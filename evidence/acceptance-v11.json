@@ -1,7 +1,7 @@
 {
   "version": "1.1",
   "baseCommit": "f5eecc944d2afc9ed7f4b78c1ff25aae15d4b5d2",
-  "stage": "PARTIAL_PASS",
+  "stage": "V1.1_EVIDENCE_AND_LOCAL_CI_PASS_ORIGINAL_RECOVERY_HOLD",
   "historicalBaseline": {
     "unit": {
       "passed": 4,
@@ -32,6 +32,12 @@
       "id": 16966207012,
       "sha256": "3073302c4be3edad98111c42830ee128b48e726aed7ea07fceecff50cb07b9b6",
       "verified": true
+    },
+    {
+      "id": 16967196379,
+      "sha256": "5781ff8f8cd2b41b60e3c3f06886271ae40fddc33403082afee70b00253a6c6a",
+      "verified": true,
+      "lockfileSha256": "75e8ac182baeff2020a2ebdd4f5e6f5bc4755e7f1d0d2bf2a11edd338ac447ad"
     }
   ],
   "audit": {
@@ -75,7 +81,7 @@
     "packageRecords": 123,
     "archiveVerified": true,
     "repositoryState": "VERIFIED_ARTIFACT_IMPORTED",
-    "lockedCI": "PENDING",
+    "lockedCI": "PASS",
     "repositoryCommit": "a3e267d865709264d76d7519572979cd0e636d7f",
     "gitBlob": "6ebd2d8b93ea4981a53ae7b16a8b7fda20a51707",
     "versions": {
@@ -86,15 +92,28 @@
       "viteReactPlugin": "5.2.0",
       "playwright": "1.66.0"
     },
-    "lockedRun": 49727737899
+    "lockedRun": 49727737899,
+    "testedCommit": "a3e267d865709264d76d7519572979cd0e636d7f",
+    "lockedJob": 153186318472,
+    "lockedArtifact": 16967196379,
+    "lockedResult": {
+      "unitPassed": 4,
+      "unitTotal": 4,
+      "browserPassed": 27,
+      "browserTotal": 27,
+      "unexpected": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "build": "PASS",
+      "modules": 55
+    }
   },
   "holds": [
     "Exact source maps (14 skipped; 20 HTTP errors)",
     "Original module graph and runtime",
     "Original source/media authorization",
     "API contracts",
-    "Exact visual/motion parity",
-    "Locked CI pending verification"
+    "Exact visual/motion parity"
   ],
   "originalCodeImported": 0,
   "deployed": false,
@@ -107,7 +126,13 @@
     },
     {
       "id": 49727737899,
-      "state": "PRESERVATION_PASS_LOCKED_CHECKS_PENDING"
+      "state": "PASS"
     }
-  ]
+  ],
+  "regularCI": {
+    "run": 49727841959,
+    "commit": "160eeacc20097fe05b02f02bb311b5169503bb21",
+    "statusAtAcceptance": "BROWSER_RUNNING",
+    "note": "Supplementary normal CI; locked acceptance verified against same application and dependency files."
+  }
 }
