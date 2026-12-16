@@ -1,0 +1,104 @@
+name: V1.1 evidence import and locked acceptance
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths: ['.github/workflows/import-v11.yml']
+permissions:
+  contents: read
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: read
+    outputs:
+      sha: ${{ steps.commit.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49726998094
+          name: owner-public-audit
+          path: ${{ runner.temp }}/owner-audit
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49726997997
+          name: owner-local-browser
+          path: ${{ runner.temp }}/owner-ci
+      - name: Verify exact historical evidence and restore lock
+        env:
+          AUDIT_DIR: ${{ runner.temp }}/owner-audit
+          CI_DIR: ${{ runner.temp }}/owner-ci
+        run: |
+          python3 - <<'PY'
+          import os, hashlib, json, pathlib, shutil
+          audit = pathlib.Path(os.environ["AUDIT_DIR"])/"public-audit.json"
+          lock = pathlib.Path(os.environ["CI_DIR"])/"package-lock.json"
+          def verify(path, expected):
+              assert hashlib.sha256(path.read_bytes()).hexdigest() == expected, path.name
+          verify(audit, "91d03eb343328f71b953bc17dedb1681ce1eadda5e6252ddbe2a2ade3270042a")
+          verify(lock, "75e8ac182baeff2020a2ebdd4f5e6f5bc4755e7f1d0d2bf2a11edd338ac447ad")
+          data=json.loads(audit.read_bytes())
+          assert len(data["pages"])==8 and all(x["status"]==200 for x in data["pages"])
+          assert len(data["resources"])==37 and len(data["maps"])==34
+          assert len(data["discovered_routes"])==176
+          assert len([x for x in data["discovered_routes"] if x])==175
+          lock_data=json.loads(lock.read_bytes())
+          manifest=json.loads(pathlib.Path("package.json").read_text())
+          assert lock_data["lockfileVersion"]==3
+          for key in ("dependencies","devDependencies"):
+              assert lock_data["packages"][""][key]==manifest[key]
+          assert all(not x.get("resolved") or x["resolved"].startswith("https://registry.npmjs.org/") for x in lock_data["packages"].values())
+          shutil.copyfile(audit, "evidence/public-audit-v1.json")
+          shutil.copyfile(lock, "package-lock.json")
+          pathlib.Path("evidence/route-inventory-v11.json").write_text(json.dumps({"source":"evidence/public-audit-v1.json","paths":[x for x in data["discovered_routes"] if x],"excludedEmpty":1,"verifiedHttp200":[x["url"] for x in data["pages"]]},indent=2)+"\n")
+          p=pathlib.Path("evidence/acceptance-v11.json")
+          report=json.loads(p.read_text())
+          report["lockfile"]["repositoryState"]="VERIFIED_ARTIFACT_IMPORTED"
+          report["holds"]=[x for x in report["holds"] if not x.startswith("Locked CI")]
+          report["holds"].append("Locked CI pending verification")
+          p.write_text(json.dumps(report,indent=2)+"\n")
+          p=pathlib.Path(".github/workflows/ci.yml")
+          s=p.read_text()
+          assert s.count("npm install --no-audit --no-fund")==1
+          p.write_text(s.replace("npm install --no-audit --no-fund","npm ci --no-audit --no-fund"))
+          PY
+      - name: Commit verified evidence (fast-forward only)
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add package-lock.json evidence/public-audit-v1.json evidence/route-inventory-v11.json evidence/acceptance-v11.json .github/workflows/ci.yml
+          git commit -m "Preserve verified V1 audit metadata and exact CI lockfile"
+          git push origin HEAD:refs/heads/recovery/production-audit
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  locked-checks:
+    needs: preserve
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.preserve.outputs.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm test
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: owner-v11-locked-browser
+          path: |
+            playwright-report/
+            test-results/
+            package-lock.json
+          if-no-files-found: warn

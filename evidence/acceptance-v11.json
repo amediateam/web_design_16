@@ -1,0 +1,88 @@
+{
+  "version": "1.1",
+  "baseCommit": "f5eecc944d2afc9ed7f4b78c1ff25aae15d4b5d2",
+  "stage": "PARTIAL_PASS",
+  "historicalBaseline": {
+    "unit": {
+      "passed": 4,
+      "total": 4
+    },
+    "browser": {
+      "passed": 27,
+      "total": 27,
+      "unexpected": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    "build": "PASS",
+    "runs": [
+      49726998094,
+      49726997997
+    ]
+  },
+  "artifacts": [
+    {
+      "id": 16966910461,
+      "sha256": "ca47b2ee016160e4d3f46e9e616dc4482c2be4de2caf4bebed80a577031abd29",
+      "file": "public-audit.json",
+      "fileSha256": "91d03eb343328f71b953bc17dedb1681ce1eadda5e6252ddbe2a2ade3270042a",
+      "verified": true
+    },
+    {
+      "id": 16966207012,
+      "sha256": "3073302c4be3edad98111c42830ee128b48e726aed7ea07fceecff50cb07b9b6",
+      "verified": true
+    }
+  ],
+  "audit": {
+    "pagesHttp200": 8,
+    "webflowPages": 7,
+    "resources": 37,
+    "resourcesHttp200": 35,
+    "resourcesHttp404": 2,
+    "uniqueScriptRefs": 31,
+    "uniqueCssRefs": 1,
+    "webpackMarkers": 11,
+    "astroAssets": 18,
+    "lexicalEdges": 24,
+    "lexicalTargets": 18,
+    "rawDiscoveredPaths": 176,
+    "nonemptyPaths": 175,
+    "sitemapLocations": 169,
+    "sourceMapCandidates": 34,
+    "sourceMapHttp508": 18,
+    "sourceMapHttp403": 1,
+    "sourceMapHttp404": 1,
+    "sourceMapSkipped": 14,
+    "validMaps": 0,
+    "declaredMaps": 0,
+    "inlineMaps": 0
+  },
+  "framework": {
+    "marketing": "WEBFLOW_WEBPACK_CONFIRMED",
+    "demo": "ASTRO_STRONG_EVIDENCE",
+    "reactRuntime": "HOLD",
+    "viteOriginal": "HOLD",
+    "nextOriginal": "NOT_OBSERVED"
+  },
+  "lockfile": {
+    "sourceArtifact": 16966207012,
+    "sha256": "75e8ac182baeff2020a2ebdd4f5e6f5bc4755e7f1d0d2bf2a11edd338ac447ad",
+    "bytes": 63171,
+    "packageRecords": 123,
+    "archiveVerified": true,
+    "repositoryState": "PENDING_IMPORT",
+    "lockedCI": "PENDING"
+  },
+  "holds": [
+    "Exact source maps (14 skipped; 20 HTTP errors)",
+    "Original module graph and runtime",
+    "Original source/media authorization",
+    "API contracts",
+    "Exact visual/motion parity",
+    "Locked CI and repository lockfile pending verification"
+  ],
+  "originalCodeImported": 0,
+  "deployed": false,
+  "advanceV2": false
+}
