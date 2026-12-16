@@ -1,7 +1,7 @@
 {
   "version": "1.2",
   "baseCommit": "18b7530f65555a4c735a044a3e3992d9fdd261a8",
-  "status": "CI_PENDING",
+  "status": "OFFLINE_EVIDENCE_AND_LOCAL_CI_PASS_ORIGINAL_RECOVERY_HOLD",
   "counts": {
     "pages": 8,
     "http200Pages": 8,
@@ -42,5 +42,34 @@
   ],
   "newOriginRequests": 0,
   "sourceBodiesImported": 0,
-  "deployed": false
+  "deployed": false,
+  "ci": {
+    "run": 49730177276,
+    "job": 153194166903,
+    "testedCommit": "6a4eb90c859d4ed1c9accad89dd3d5f93e633935",
+    "conclusion": "success",
+    "offlineEvidence": "PASS",
+    "unitPassed": 4,
+    "unitTotal": 4,
+    "browserPassed": 27,
+    "browserTotal": 27,
+    "build": "PASS",
+    "artifact": 16966324952,
+    "artifactDigestReported": "sha256:35e2b1c60162b5bbd559e5d5d23669d8b2e4872149207be5c029b026b0fc354b",
+    "artifactBytes": 230390,
+    "artifactContentVerified": false
+  },
+  "preservation": {
+    "baselineFiles": 35,
+    "finalFiles": 46,
+    "identicalHistoricalFiles": 34,
+    "modifiedHistoricalFiles": [
+      ".github/workflows/ci.yml"
+    ],
+    "appAndTestsIdentical": true,
+    "lockfileBlob": "6ebd2d8b93ea4981a53ae7b16a8b7fda20a51707",
+    "auditBlob": "81db0b799621618a5c6c0754b8154485d87ffba6",
+    "routeInventoryBlob": "7582451ea57a81f63e0e0edd6c307809dc8a9261"
+  },
+  "advanceV2": false
 }
