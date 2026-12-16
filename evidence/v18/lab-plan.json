@@ -1,0 +1,28 @@
+{
+  "scope": "LOCAL_ONLY",
+  "base": "4a89d58c56835330673be3bd29386d88d05d4797",
+  "planned": {
+    "historicalTests": 165,
+    "securityTests": 12,
+    "performanceTests": 16,
+    "chunkTests": 2,
+    "lifecycleTests": 2,
+    "newBrowserTests": 32,
+    "totalTests": 197,
+    "performanceSamples": 80,
+    "independentContextsPerGroup": 5
+  },
+  "budgets": {
+    "jsRawBytesLessThan": 1000000,
+    "headingReadyMsLessThan": 10000,
+    "scope": "coarse local failure ceilings, not field performance targets"
+  },
+  "holds": [
+    "Production hosting headers and TLS",
+    "Dependency vulnerability/advisory audit",
+    "Field performance and INP",
+    "General memory leak proof",
+    "Original runtime/source/API/visual/motion",
+    "Manual accessibility"
+  ]
+}

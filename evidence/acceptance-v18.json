@@ -1,0 +1,46 @@
+{
+  "version": "1.8",
+  "baseCommit": "4a89d58c56835330673be3bd29386d88d05d4797",
+  "status": "CI_PENDING",
+  "priorCI": [
+    49740397733,
+    49740992051,
+    49741506625
+  ],
+  "priorArtifacts": [
+    {
+      "id": 16971957245,
+      "sha256": "77f5ea1c04689f037a9583d7472cc3599a31bceb1b34fb4240e7253aa85431e9"
+    },
+    {
+      "id": 16973040199,
+      "sha256": "175a6483897838853b83ef14b2dc0beee04a1f0ea037c4ef122f9b7a7a7129e3"
+    }
+  ],
+  "historicalVerification": {
+    "behaviorFiles": 41,
+    "v16Files": 113,
+    "v15Files": 54,
+    "registers": 16,
+    "lockfileMatch": true
+  },
+  "planned": {
+    "historicalTests": 165,
+    "newBrowserTests": 32,
+    "total": 197,
+    "performanceSamples": 80
+  },
+  "holds": [
+    "Original runtime/source/API/visual/motion",
+    "Source/media rights",
+    "Manual accessibility",
+    "Production hosting headers and TLS",
+    "Dependency advisory audit",
+    "Field performance/INP",
+    "Full memory leak proof",
+    "V1.8 acceptance pending"
+  ],
+  "newOriginRequests": 0,
+  "deployed": false,
+  "advanceV2": false
+}

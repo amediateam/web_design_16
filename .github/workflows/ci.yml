@@ -21,9 +21,11 @@ jobs:
       - run: node scripts/verify-v15.mjs
       - run: node scripts/verify-v16.mjs
       - run: node scripts/verify-v17.mjs
+      - run: node scripts/verify-v18.mjs
       - run: npm test
       - run: node --test tests/offline-v14.test.mjs
       - run: npm run build
+      - run: node scripts/bundle-v18.mjs
       - name: Install Chromium and system dependencies
         run: |
           # The calibration used Ubuntu 26.04 with Playwright's full dependency set.
@@ -49,6 +51,7 @@ jobs:
       - run: python3 scripts/visual-v16.py
       - run: python3 scripts/verify-interaction-v16.py
       - run: node scripts/summarize-v17.mjs
+      - run: node scripts/summarize-v18.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -69,4 +72,7 @@ jobs:
             evidence/v17/
             evidence/acceptance-v17.json
             behavior-v17/
+            evidence/v18/
+            evidence/acceptance-v18.json
+            production-v18/
           if-no-files-found: warn
