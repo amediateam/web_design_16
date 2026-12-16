@@ -1,0 +1,37 @@
+{
+  "version": "1.7",
+  "baseCommit": "2b1218f6986c4fbef52dc142dc45dead634d7d86",
+  "status": "CI_PENDING",
+  "priorCI": [
+    49734656994,
+    49735675632,
+    49736980294
+  ],
+  "priorArtifacts": [
+    16970070404,
+    16970965636
+  ],
+  "historicalVerification": {
+    "v16Members": 113,
+    "v15Members": 54,
+    "priorRegisters": 16,
+    "lockfileMatch": true,
+    "pngDecoded": 56
+  },
+  "planned": {
+    "historicalTests": 132,
+    "newBrowser": 33,
+    "total": 165,
+    "navigationPairs": 64
+  },
+  "holds": [
+    "Original runtime/source maps/API",
+    "Original visual and motion parity",
+    "Source/media rights",
+    "Manual accessibility audit",
+    "V1.7 independent regression pending"
+  ],
+  "newOriginRequests": 0,
+  "deployed": false,
+  "advanceV2": false
+}

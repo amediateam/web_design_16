@@ -1,0 +1,138 @@
+{
+  "scope": "INDEPENDENT_LOCAL_BEHAVIOR_ONLY",
+  "originalRuntime": "HOLD",
+  "machines": [
+    {
+      "id": "tabs",
+      "source": "src/components/home/FeatureTabs.jsx",
+      "initial": "Discovery",
+      "states": [
+        "Discovery",
+        "Ordering",
+        "Retention",
+        "Mobile"
+      ],
+      "events": [
+        "pointer select",
+        "ArrowRight",
+        "ArrowLeft",
+        "Home",
+        "End"
+      ],
+      "reset": "on unmount/reload",
+      "expectedPointerEdges": [
+        "Discovery>Discovery",
+        "Discovery>Ordering",
+        "Discovery>Retention",
+        "Discovery>Mobile",
+        "Ordering>Discovery",
+        "Ordering>Ordering",
+        "Ordering>Retention",
+        "Ordering>Mobile",
+        "Retention>Discovery",
+        "Retention>Ordering",
+        "Retention>Retention",
+        "Retention>Mobile",
+        "Mobile>Discovery",
+        "Mobile>Ordering",
+        "Mobile>Retention",
+        "Mobile>Mobile"
+      ],
+      "expectedKeyboardEdges": [
+        "Discovery:ArrowRight>Ordering",
+        "Discovery:ArrowLeft>Mobile",
+        "Discovery:Home>Discovery",
+        "Discovery:End>Mobile",
+        "Ordering:ArrowRight>Retention",
+        "Ordering:ArrowLeft>Discovery",
+        "Ordering:Home>Discovery",
+        "Ordering:End>Mobile",
+        "Retention:ArrowRight>Mobile",
+        "Retention:ArrowLeft>Ordering",
+        "Retention:Home>Discovery",
+        "Retention:End>Mobile",
+        "Mobile:ArrowRight>Discovery",
+        "Mobile:ArrowLeft>Retention",
+        "Mobile:Home>Discovery",
+        "Mobile:End>Mobile"
+      ]
+    },
+    {
+      "id": "currency",
+      "source": "src/pages/Pricing.jsx",
+      "initial": "USD",
+      "states": [
+        "USD",
+        "CAD"
+      ],
+      "expectedEdges": [
+        "USD>USD",
+        "USD>CAD",
+        "CAD>USD",
+        "CAD>CAD"
+      ],
+      "reset": "on unmount/reload"
+    },
+    {
+      "id": "menu",
+      "source": "src/hooks/useDisclosure.js",
+      "initial": "closed",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "events": [
+        "toggle",
+        "Escape",
+        "navigation"
+      ],
+      "reset": "pathname changes through keyed Header"
+    },
+    {
+      "id": "lookup",
+      "source": "src/components/home/RestaurantSearch.jsx",
+      "initial": "empty",
+      "states": [
+        "empty",
+        "editing",
+        "validation",
+        "unavailable"
+      ],
+      "events": [
+        "edit",
+        "submit empty",
+        "submit nonempty"
+      ],
+      "transport": "disabled",
+      "reset": "on unmount/reload"
+    },
+    {
+      "id": "demo",
+      "source": "src/features/demo/DemoFeature.jsx",
+      "initial": "unavailable",
+      "states": [
+        "unavailable"
+      ],
+      "transport": "disabled",
+      "contract": "no collection or submission"
+    },
+    {
+      "id": "router",
+      "source": "src/App.jsx",
+      "states": [
+        "marketing",
+        "demo",
+        "not-found"
+      ],
+      "events": [
+        "link",
+        "back",
+        "forward",
+        "reload"
+      ],
+      "registeredPaths": 8,
+      "discoveredOnly": 167,
+      "aliases": "existing React Router matching"
+    }
+  ]
+}

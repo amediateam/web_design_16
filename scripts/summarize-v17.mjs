@@ -1,0 +1,16 @@
+import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'node:assert/strict';
+const dir='behavior-v17';const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));const model=read('evidence/v17/state-machine-registry.json');
+const records=fs.readdirSync(dir+'/records').filter(x=>x.endsWith('.json')).sort().map(x=>read(dir+'/records/'+x));
+assert.equal(records.length,33);assert.equal(new Set(records.map(r=>r.key)).size,33);
+const groups=Object.fromEntries([...new Set(records.map(x=>x.category))].sort().map(c=>[c,records.filter(x=>x.category===c)]));
+for(const r of groups['tab-pointer'])assert.deepEqual(r.rows.map(x=>x.edge).sort(),[...model.machines[0].expectedPointerEdges].sort());
+for(const r of groups['tab-keyboard'])assert.deepEqual(r.rows.map(x=>x.edge).sort(),[...model.machines[0].expectedKeyboardEdges].sort());
+for(const r of groups.currency)for(const mode of ['pointer','Enter','Space'])assert.deepEqual(r.rows.filter(x=>x.mode===mode).map(x=>x.edge).sort(),[...model.machines[1].expectedEdges].sort());
+const navigation=groups.navigation.flatMap(x=>x.rows);assert.equal(navigation.length,64);assert.equal(new Set(navigation.map(x=>x.from+'>'+x.to)).size,64);
+const count=c=>groups[c].reduce((n,x)=>n+x.rows.length,0);
+const summary={scope:'LOCAL_ONLY',browserTests:33,records:records.length,observations:records.reduce((n,x)=>n+x.rows.length,0),pointerTabEdges:count('tab-pointer'),keyboardTabEdges:count('tab-keyboard'),currencyEdges:count('currency'),navigationPairs:navigation.length,lookupObservations:count('lookup'),menuObservations:count('menu'),rapidObservations:count('rapid'),historyObservations:count('history')+count('unknown-history'),persistenceObservations:count('persistence'),syntheticBurstEvents:groups.burst[0].rows.reduce((n,x)=>n+x.events,0),originalRuntime:'HOLD'};
+const reports={'state-transition-coverage.json':{pointer:groups['tab-pointer'],keyboard:groups['tab-keyboard'],currency:groups.currency},'navigation-lifecycle-oracle.json':{rows:navigation},'keyboard-pointer-equivalence.json':{tabs:groups['tab-keyboard'],currency:groups.currency,lookup:groups.lookup,menu:groups.menu},'history-navigation.json':{rows:[...groups.history,...groups['unknown-history']]},'rapid-interaction-stress.json':{sequential:groups.rapid,synthetic:groups.burst},'state-reset-persistence.json':{rows:groups.persistence,history:groups.history},'summary.json':summary};
+for(const [name,data] of Object.entries(reports))fs.writeFileSync(dir+'/'+name,JSON.stringify(data,null,2)+'\n');
+const names=[...fs.readdirSync(dir+'/records').map(x=>'records/'+x),...Object.keys(reports)].sort();const sha=b=>crypto.createHash('sha256').update(b).digest('hex');const manifest={scope:'LOCAL_BEHAVIOR_BASELINE',memberCount:names.length,members:names.map(path=>({path,sha256:sha(fs.readFileSync(dir+'/'+path))}))};fs.writeFileSync(dir+'/manifest.json',JSON.stringify(manifest,null,2)+'\n');
+if(fs.existsSync('evidence/v17/behavior-baseline-pin.json')){assert.deepEqual(manifest,read('evidence/v17/behavior-baseline-pin.json'));console.log('V1.7 CROSS-RUN BASELINE PASS '+names.length+'/'+names.length)}
+console.log('V1.7 BEHAVIOR SUMMARY',JSON.stringify(summary));console.log('V1.7 MANIFEST SHA256',sha(fs.readFileSync(dir+'/manifest.json')));

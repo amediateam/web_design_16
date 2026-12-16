@@ -20,6 +20,7 @@ jobs:
       - run: node scripts/verify-v14.mjs
       - run: node scripts/verify-v15.mjs
       - run: node scripts/verify-v16.mjs
+      - run: node scripts/verify-v17.mjs
       - run: npm test
       - run: node --test tests/offline-v14.test.mjs
       - run: npm run build
@@ -47,6 +48,7 @@ jobs:
           path: historical-v15
       - run: python3 scripts/visual-v16.py
       - run: python3 scripts/verify-interaction-v16.py
+      - run: node scripts/summarize-v17.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -64,4 +66,7 @@ jobs:
             evidence/v16/
             evidence/acceptance-v16.json
             visual-v16/
+            evidence/v17/
+            evidence/acceptance-v17.json
+            behavior-v17/
           if-no-files-found: warn
