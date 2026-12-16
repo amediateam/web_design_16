@@ -1,0 +1,118 @@
+{
+  "scope": "LOCAL_ONLY",
+  "source": "src/styles/global.css",
+  "selectors": [
+    {
+      "selector": "header",
+      "measurement": "computed style + bounding rect when present"
+    },
+    {
+      "selector": ".brand",
+      "measurement": "computed style + bounding rect when present"
+    },
+    {
+      "selector": "header nav",
+      "measurement": "computed style + bounding rect when present"
+    },
+    {
+      "selector": ".menu",
+      "measurement": "computed style + bounding rect when present"
+    },
+    {
+      "selector": ".button",
+      "measurement": "computed style + bounding rect when present"
+    },
+    {
+      "selector": ".hero",
+      "measurement": "computed style + bounding rect when present"
+    },
+    {
+      "selector": ".section",
+      "measurement": "computed style + bounding rect when present"
+    },
+    {
+      "selector": ".eyebrow",
+      "measurement": "computed style + bounding rect when present"
+    },
+    {
+      "selector": "h1",
+      "measurement": "computed style + bounding rect when present"
+    },
+    {
+      "selector": "h2",
+      "measurement": "computed style + bounding rect when present"
+    },
+    {
+      "selector": "h3",
+      "measurement": "computed style + bounding rect when present"
+    },
+    {
+      "selector": "p",
+      "measurement": "computed style + bounding rect when present"
+    },
+    {
+      "selector": "label",
+      "measurement": "computed style + bounding rect when present"
+    },
+    {
+      "selector": "input",
+      "measurement": "computed style + bounding rect when present"
+    },
+    {
+      "selector": ".form-row",
+      "measurement": "computed style + bounding rect when present"
+    },
+    {
+      "selector": ".visual",
+      "measurement": "computed style + bounding rect when present"
+    },
+    {
+      "selector": ".visual-inner",
+      "measurement": "computed style + bounding rect when present"
+    },
+    {
+      "selector": ".bars",
+      "measurement": "computed style + bounding rect when present"
+    },
+    {
+      "selector": ".cards",
+      "measurement": "computed style + bounding rect when present"
+    },
+    {
+      "selector": ".panel",
+      "measurement": "computed style + bounding rect when present"
+    },
+    {
+      "selector": ".tabs",
+      "measurement": "computed style + bounding rect when present"
+    },
+    {
+      "selector": "[role=tab]",
+      "measurement": "computed style + bounding rect when present"
+    },
+    {
+      "selector": "[role=tabpanel]",
+      "measurement": "computed style + bounding rect when present"
+    },
+    {
+      "selector": "footer",
+      "measurement": "computed style + bounding rect when present"
+    }
+  ],
+  "typography": {
+    "family": "system-ui,sans-serif",
+    "h1": "clamp(2.6rem,6vw,5rem)",
+    "h2": "clamp(1.6rem,3vw,2.6rem)",
+    "h1LineHeight": 1.03,
+    "paragraphLineHeight": 1.6,
+    "h1LetterSpacing": "-.045em",
+    "h2LetterSpacing": "-.03em",
+    "originalFont": "HOLD"
+  },
+  "motion": {
+    "declaredAnimation": false,
+    "declaredTransition": false,
+    "explicitReducedMotion": false,
+    "originalMotion": "HOLD"
+  }
+}

@@ -1,0 +1,6 @@
+# OWNER V1.5 — Local Design System & Visual Laboratory
+
+Base f7652237525174fa9354cdfaf0f2310f8be30415. No original-site requests. Prior CI 49732347849 and closing CI 49732619521 succeeded. Artifact 16968751683 verified SHA-256, CRC, 16 historical evidence blob matches, lock SHA-256 and 44 expected browser tests. Existing app and tests unchanged.
+
+## Scope
+Static design tokens and component selector inventory, computed typography/styles/geometry for 8 routes x 3 viewport profiles, local screenshot baseline with repeated captures, limited accessibility observations, motion readiness, keyboard and breakpoint checks. All observations pertain only to independent local implementation. No WCAG certification, original visual/motion parity or original API inferred. Baseline calibration must be followed by a pinned cross-run comparison. CI pending.

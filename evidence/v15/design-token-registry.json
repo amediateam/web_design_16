@@ -1,0 +1,43 @@
+{
+  "scope": "INDEPENDENT_LOCAL_CSS_ONLY",
+  "source": "src/styles/global.css",
+  "sourceBlob": "c4a48310d5a144fe276396692172b9124fc27192",
+  "customProperties": [
+    {
+      "name": "--accent",
+      "value": "#d4f794"
+    },
+    {
+      "name": "--ink",
+      "value": "#172b20"
+    },
+    {
+      "name": "--line",
+      "value": "#d7dfd3"
+    }
+  ],
+  "colors": [
+    "#172b20",
+    "#18271e",
+    "#254833",
+    "#537000",
+    "#86958a",
+    "#8da95e",
+    "#8eae65",
+    "#d4f794",
+    "#d7dfd3",
+    "#fafbf8"
+  ],
+  "breakpoints": [
+    700,
+    1100
+  ],
+  "layout": {
+    "maxContentWidthPx": 1280,
+    "heroColumns": "1.05fr 1fr",
+    "mobileHeroColumns": "1fr",
+    "contentPadding": "clamp(24px,6vw,80px) clamp(16px,4vw,48px)"
+  },
+  "status": "CONFIRMED_LOCAL_DECLARATIONS",
+  "original": "HOLD"
+}

@@ -1,0 +1,35 @@
+{
+  "version": "1.5",
+  "baseCommit": "f7652237525174fa9354cdfaf0f2310f8be30415",
+  "status": "CALIBRATION_PENDING",
+  "priorCI": [
+    49732347849,
+    49732619521
+  ],
+  "priorArtifact": {
+    "id": 16968751683,
+    "sha256": "0dee7356dfa5cc04ce2662ecf87e93c99f384b2e2b4110a4f69e90ad2d2535c2",
+    "crc": "PASS",
+    "historicalEvidenceMatches": 16,
+    "lockfileMatch": true,
+    "browserExpected": 44
+  },
+  "planned": {
+    "priorTests": 60,
+    "newBrowserTests": 26,
+    "screenshots": 24,
+    "repeatCaptures": 24
+  },
+  "holds": [
+    "Original visual parity",
+    "Original source maps",
+    "Original runtime and API",
+    "Original motion",
+    "Source/media rights",
+    "Manual accessibility audit",
+    "Cross-run screenshot baseline until verified"
+  ],
+  "newOriginRequests": 0,
+  "deployed": false,
+  "advanceV2": false
+}

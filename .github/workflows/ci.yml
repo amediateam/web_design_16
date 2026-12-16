@@ -17,11 +17,13 @@ jobs:
       - run: node scripts/derive-v12.mjs
       - run: node scripts/derive-v13.mjs
       - run: node scripts/verify-v14.mjs
+      - run: node scripts/verify-v15.mjs
       - run: npm test
       - run: node --test tests/offline-v14.test.mjs
       - run: npm run build
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
+      - run: node scripts/summarize-v15.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -33,4 +35,7 @@ jobs:
             evidence/v12/
             evidence/v13/
             evidence/acceptance-v14.json
+            evidence/v15/
+            visual-v15/
+            evidence/acceptance-v15.json
           if-no-files-found: warn
