@@ -1,0 +1,70 @@
+{
+  "rows": [
+    {
+      "area": "Public route inventory",
+      "status": "PASS_METADATA",
+      "evidence": "175 discovered; only 8 HTTP verified",
+      "next": "Do not auto-promote paths"
+    },
+    {
+      "area": "Marketing asset membership",
+      "status": "PASS_METADATA",
+      "evidence": "17 fetched; 11 Webpack markers",
+      "next": "No internal module names"
+    },
+    {
+      "area": "Demo asset membership",
+      "status": "PASS_METADATA",
+      "evidence": "18 Astro-named resources",
+      "next": "No Astro component source"
+    },
+    {
+      "area": "Direct page associations",
+      "status": "PASS_METADATA",
+      "evidence": "120 recorded refs",
+      "next": "Not proof of execution"
+    },
+    {
+      "area": "Lexical graph",
+      "status": "PASS_CANDIDATES_ONLY",
+      "evidence": "24 edges; 2 missing targets",
+      "next": "No AST/import or runtime claim"
+    },
+    {
+      "area": "Source map recovery",
+      "status": "HOLD",
+      "evidence": "34 candidates; 0 valid",
+      "next": "No retries on blocked scope"
+    },
+    {
+      "area": "Exact original module architecture",
+      "status": "HOLD",
+      "evidence": "Only asset-level metadata",
+      "next": "Authorized build/source needed"
+    },
+    {
+      "area": "UI and motion parity",
+      "status": "HOLD",
+      "evidence": "No geometry or timeline evidence",
+      "next": "Authorized reference captures needed"
+    },
+    {
+      "area": "API contracts and data flow",
+      "status": "HOLD",
+      "evidence": "No request/response evidence",
+      "next": "Authorized fixtures/docs needed"
+    },
+    {
+      "area": "Third party source and media",
+      "status": "HOLD",
+      "evidence": "Rights not established",
+      "next": "No import"
+    },
+    {
+      "area": "Local React/Vite prototype",
+      "status": "HISTORICAL_PASS",
+      "evidence": "31/31 prior tests",
+      "next": "New CI required"
+    }
+  ]
+}

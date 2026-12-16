@@ -1,0 +1,623 @@
+{
+  "scope": "ASTRO_ASSET_LEVEL",
+  "resources": [
+    {
+      "id": "RES-018",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/Root.astro_astro_type_script_index_0_lang.C8jFHZl2.js",
+      "filename": "Root.astro_astro_type_script_index_0_lang.C8jFHZl2.js",
+      "family": "ASTRO_NAMESPACE",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 285,
+      "sha256": "9b334395fe895059107c887d81c73356163898fcd46fb5886cfbabbb73183109",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/17",
+      "directRoutes": [
+        "/demo"
+      ],
+      "maps": [
+        {
+          "pointer": "/maps/16",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/Root.astro_astro_type_script_index_0_lang.C8jFHZl2.js.map",
+          "status": 508,
+          "state": "HTTP_ERROR",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-019",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/demo.astro_astro_type_script_index_0_lang.CpdnFQjE.js",
+      "filename": "demo.astro_astro_type_script_index_0_lang.CpdnFQjE.js",
+      "family": "ASTRO_NAMESPACE",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 99,
+      "sha256": "b5047b94692633455e7108eb533253aa40a7f9766f1e6ab0856ab3ac8d7ac8f0",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/18",
+      "directRoutes": [
+        "/demo"
+      ],
+      "maps": [
+        {
+          "pointer": "/maps/17",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/demo.astro_astro_type_script_index_0_lang.CpdnFQjE.js.map",
+          "status": 508,
+          "state": "HTTP_ERROR",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-022",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/posthog.efTM9phH.js",
+      "filename": "posthog.efTM9phH.js",
+      "family": "ASTRO_NAMESPACE",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 12650,
+      "sha256": "26d8da44032cfb5446f22432274e572ca3a47e033ba0364672ad1bea4441785c",
+      "markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/21",
+      "directRoutes": [],
+      "maps": [
+        {
+          "pointer": "/maps/18",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/posthog.efTM9phH.js.map",
+          "status": 508,
+          "state": "HTTP_ERROR",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-023",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/osano.D0LeXEKL.js",
+      "filename": "osano.D0LeXEKL.js",
+      "family": "ASTRO_NAMESPACE",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 1769,
+      "sha256": "833b654b3675d9ad8739c73f359fb88e21e93becfc7c083efdb5e8d746af9b9e",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/22",
+      "directRoutes": [],
+      "maps": [
+        {
+          "pointer": "/maps/19",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/osano.D0LeXEKL.js.map",
+          "status": 508,
+          "state": "HTTP_ERROR",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-024",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/datadog.BT1CTkzL.js",
+      "filename": "datadog.BT1CTkzL.js",
+      "family": "ASTRO_NAMESPACE",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 17735,
+      "sha256": "181d2b939b498d40f10990717dd60cdc64193138794b75cadf30490087f84434",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/23",
+      "directRoutes": [],
+      "maps": [
+        {
+          "pointer": "/maps/20",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/datadog.BT1CTkzL.js.map",
+          "status": 508,
+          "state": "HTTP_ERROR",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-025",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/isInternalOwnerEmbed.7mq1TQ7Y.js",
+      "filename": "isInternalOwnerEmbed.7mq1TQ7Y.js",
+      "family": "ASTRO_NAMESPACE",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 979,
+      "sha256": "d1e0f2088c7307983a53378680755c400635828a5fc1a846dbff50596fde4169",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/24",
+      "directRoutes": [],
+      "maps": [
+        {
+          "pointer": "/maps/21",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/isInternalOwnerEmbed.7mq1TQ7Y.js.map",
+          "status": 508,
+          "state": "HTTP_ERROR",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-026",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/intercom.CMNwOsd6.js",
+      "filename": "intercom.CMNwOsd6.js",
+      "family": "ASTRO_NAMESPACE",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 4254,
+      "sha256": "2b34e6b3836bdfc48bbe62e954f761db30190a3aba98a225fba21ffa49dadd64",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/25",
+      "directRoutes": [],
+      "maps": [
+        {
+          "pointer": "/maps/22",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/intercom.CMNwOsd6.js.map",
+          "status": 508,
+          "state": "HTTP_ERROR",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-027",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/module.7gWLvw4D.js",
+      "filename": "module.7gWLvw4D.js",
+      "family": "ASTRO_NAMESPACE",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 364007,
+      "sha256": "f38b9d9a570950d27d4f115a81fd8bdd5a4a8325c153211ca7ea2dc8f9569129",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/26",
+      "directRoutes": [],
+      "maps": [
+        {
+          "pointer": "/maps/23",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/module.7gWLvw4D.js.map",
+          "status": 508,
+          "state": "HTTP_ERROR",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-028",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/env.DV7Q5qI2.js",
+      "filename": "env.DV7Q5qI2.js",
+      "family": "ASTRO_NAMESPACE",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 1097,
+      "sha256": "56fea6f2b552cc9a030565e6467ba5b60fb565bac8740be773229698fde34b62",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/27",
+      "directRoutes": [],
+      "maps": [
+        {
+          "pointer": "/maps/24",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/env.DV7Q5qI2.js.map",
+          "status": 508,
+          "state": "HTTP_ERROR",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-029",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/graderSurfaces.BT0dIcax.js",
+      "filename": "graderSurfaces.BT0dIcax.js",
+      "family": "ASTRO_NAMESPACE",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 3868,
+      "sha256": "25a7885af08debc1eade73e31f639f1fd294a05769a47521b6ed5f0419c9ada2",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/28",
+      "directRoutes": [],
+      "maps": [
+        {
+          "pointer": "/maps/25",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/graderSurfaces.BT0dIcax.js.map",
+          "status": 508,
+          "state": "HTTP_ERROR",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-030",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/featureFlags.g5fBknya.js",
+      "filename": "featureFlags.g5fBknya.js",
+      "family": "ASTRO_NAMESPACE",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 3428,
+      "sha256": "a6f8fc922c53f8c212ac975eb46714a7fe1243cc34ce387b166dd534289187ac",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/29",
+      "directRoutes": [],
+      "maps": [
+        {
+          "pointer": "/maps/26",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/featureFlags.g5fBknya.js.map",
+          "status": 508,
+          "state": "HTTP_ERROR",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-031",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/graderLocale.DbSZbfTd.js",
+      "filename": "graderLocale.DbSZbfTd.js",
+      "family": "ASTRO_NAMESPACE",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 1360,
+      "sha256": "7025b803970ba49499bb26d75a44ef0df7063e5f7fc4dc839c9714d97c078aec",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/30",
+      "directRoutes": [],
+      "maps": [
+        {
+          "pointer": "/maps/27",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/graderLocale.DbSZbfTd.js.map",
+          "status": 508,
+          "state": "HTTP_ERROR",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-032",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/reportLinkKey.D2RqLVl5.js",
+      "filename": "reportLinkKey.D2RqLVl5.js",
+      "family": "ASTRO_NAMESPACE",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 1060,
+      "sha256": "983bd1042a50f5fba9f8d7cbde2fa1e1a3652b76df5e18b810ea99b9187cb351",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/31",
+      "directRoutes": [],
+      "maps": [
+        {
+          "pointer": "/maps/28",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/reportLinkKey.D2RqLVl5.js.map",
+          "status": 508,
+          "state": "HTTP_ERROR",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-033",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/phone.C7XUb0Lf.js",
+      "filename": "phone.C7XUb0Lf.js",
+      "family": "ASTRO_NAMESPACE",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 700,
+      "sha256": "1d5abca21e663972ebfc56f9f313affc740ed4dc30f3c3297e1c058c1253ca7b",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/32",
+      "directRoutes": [],
+      "maps": [
+        {
+          "pointer": "/maps/29",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/phone.C7XUb0Lf.js.map",
+          "status": 508,
+          "state": "HTTP_ERROR",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-034",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/main.BXm1TPGT.js",
+      "filename": "main.BXm1TPGT.js",
+      "family": "ASTRO_NAMESPACE",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 169341,
+      "sha256": "49fbffcbfae79e5b9e93331c80e4c5028875573b6dfb04593df3cfcaf14be03c",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/33",
+      "directRoutes": [],
+      "maps": [
+        {
+          "pointer": "/maps/30",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/main.BXm1TPGT.js.map",
+          "status": 508,
+          "state": "HTTP_ERROR",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-035",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/react.Bg3d_2vx.js",
+      "filename": "react.Bg3d_2vx.js",
+      "family": "ASTRO_NAMESPACE",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 8822,
+      "sha256": "b49ba2d3084a28be1fed492bce05e95dbe2dff81229be1aab477ba054766d629",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/34",
+      "directRoutes": [],
+      "maps": [
+        {
+          "pointer": "/maps/31",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/react.Bg3d_2vx.js.map",
+          "status": 508,
+          "state": "HTTP_ERROR",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-036",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/usePostHogFeatureFlagsReady.DBr_Pany.js",
+      "filename": "usePostHogFeatureFlagsReady.DBr_Pany.js",
+      "family": "ASTRO_NAMESPACE",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 1512,
+      "sha256": "94b90630bca2cd1882006dfa6d4dece33213eb95213b4916e918569e9da142f1",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/35",
+      "directRoutes": [],
+      "maps": [
+        {
+          "pointer": "/maps/32",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/usePostHogFeatureFlagsReady.DBr_Pany.js.map",
+          "status": 508,
+          "state": "HTTP_ERROR",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-037",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/preload-helper.C8D_Bk6_.js",
+      "filename": "preload-helper.C8D_Bk6_.js",
+      "family": "ASTRO_NAMESPACE",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 1581,
+      "sha256": "e8bb6b559567b20c6a287a19e9b31284ab3aa9fc71e4ef8b7da5bddcd51d674b",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/36",
+      "directRoutes": [],
+      "maps": [
+        {
+          "pointer": "/maps/33",
+          "url": "https://www.owner.com/_apps/grader/assets/_astro/preload-helper.C8D_Bk6_.js.map",
+          "status": 508,
+          "state": "HTTP_ERROR",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    }
+  ],
+  "directIds": [
+    "RES-018",
+    "RES-019"
+  ],
+  "candidateOnlyIds": [
+    "RES-022",
+    "RES-023",
+    "RES-024",
+    "RES-025",
+    "RES-026",
+    "RES-027",
+    "RES-028",
+    "RES-029",
+    "RES-030",
+    "RES-031",
+    "RES-032",
+    "RES-033",
+    "RES-034",
+    "RES-035",
+    "RES-036",
+    "RES-037"
+  ],
+  "externalRefs": [
+    {
+      "id": "EXT-001",
+      "url": "https://cmp.osano.com/AzqBqTUKofHpN9BP6/bc5de159-9bc3-41aa-835b-aa6932b07086/osano.js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-013",
+      "url": "https://maps.googleapis.com/maps/api/js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    }
+  ]
+}

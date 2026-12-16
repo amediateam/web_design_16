@@ -1,0 +1,1341 @@
+{
+  "nodes": [
+    {
+      "id": "PAGE-1",
+      "url": "https://www.owner.com/",
+      "status": 200,
+      "family": "PAGE"
+    },
+    {
+      "id": "PAGE-2",
+      "url": "https://www.owner.com/pricing",
+      "status": 200,
+      "family": "PAGE"
+    },
+    {
+      "id": "PAGE-3",
+      "url": "https://www.owner.com/how-owner-works",
+      "status": 200,
+      "family": "PAGE"
+    },
+    {
+      "id": "PAGE-4",
+      "url": "https://www.owner.com/restaurant-website-ai",
+      "status": 200,
+      "family": "PAGE"
+    },
+    {
+      "id": "PAGE-5",
+      "url": "https://www.owner.com/restaurant-seo",
+      "status": 200,
+      "family": "PAGE"
+    },
+    {
+      "id": "PAGE-6",
+      "url": "https://www.owner.com/case-studies",
+      "status": 200,
+      "family": "PAGE"
+    },
+    {
+      "id": "PAGE-7",
+      "url": "https://www.owner.com/blog",
+      "status": 200,
+      "family": "PAGE"
+    },
+    {
+      "id": "PAGE-8",
+      "url": "https://www.owner.com/demo",
+      "status": 200,
+      "family": "PAGE"
+    },
+    {
+      "id": "RES-001",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c%2F689e5ba67671442434f3ca35%2F6a517cdf22baabd2e32df8b4%2Fdatadogrum-1.0.0.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "OTHER"
+    },
+    {
+      "id": "RES-002",
+      "url": "https://www.owner.com/haqt6iy0yx2eNjliOTMzMGM4YjcwMTQyZTRlNWY3ZDNj/Bivoiw0mvMwT5MHpvzKh99s-Aw",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "OTHER"
+    },
+    {
+      "id": "RES-003",
+      "url": "https://www.owner.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "OTHER"
+    },
+    {
+      "id": "RES-004",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.a3140c51201be139.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "WEBFLOW_WEBPACK_FILENAME"
+    },
+    {
+      "id": "RES-005",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.c42549641b7d4501.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "WEBFLOW_WEBPACK_FILENAME"
+    },
+    {
+      "id": "RES-006",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.7678e32879ac56c6.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "WEBFLOW_WEBPACK_FILENAME"
+    },
+    {
+      "id": "RES-007",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.72533d9aae0f8576.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "WEBFLOW_WEBPACK_FILENAME"
+    },
+    {
+      "id": "RES-008",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.155ea2100295e315.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "WEBFLOW_WEBPACK_FILENAME"
+    },
+    {
+      "id": "RES-009",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.61d0cf372c33aec0.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "WEBFLOW_WEBPACK_FILENAME"
+    },
+    {
+      "id": "RES-010",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.1646bc3d89ebc021.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "WEBFLOW_WEBPACK_FILENAME"
+    },
+    {
+      "id": "RES-011",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.40429cc5.c962f13a1b50382d.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "WEBFLOW_WEBPACK_FILENAME"
+    },
+    {
+      "id": "RES-012",
+      "url": "https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "MOTION_LIBRARY_URL"
+    },
+    {
+      "id": "RES-013",
+      "url": "https://cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "MOTION_LIBRARY_URL"
+    },
+    {
+      "id": "RES-014",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/css/owner-redesign-2026.webflow.shared.70a9ae38b.min.css",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "WEBFLOW_SHARED_CSS"
+    },
+    {
+      "id": "RES-015",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.3cc512ae.609844688aba0b3e.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "WEBFLOW_WEBPACK_FILENAME"
+    },
+    {
+      "id": "RES-016",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.fd9b9ef8be011933.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "WEBFLOW_WEBPACK_FILENAME"
+    },
+    {
+      "id": "RES-017",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.9ef23b89.415a3f6a6e5a0a37.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "WEBFLOW_WEBPACK_FILENAME"
+    },
+    {
+      "id": "RES-018",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/Root.astro_astro_type_script_index_0_lang.C8jFHZl2.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "ASTRO_NAMESPACE"
+    },
+    {
+      "id": "RES-019",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/demo.astro_astro_type_script_index_0_lang.CpdnFQjE.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "ASTRO_NAMESPACE"
+    },
+    {
+      "id": "RES-020",
+      "url": "https://www.owner.com/analytics.js",
+      "status": 404,
+      "state": "HTTP_ERROR",
+      "family": "OTHER"
+    },
+    {
+      "id": "RES-021",
+      "url": "https://www.owner.com/gtm.js",
+      "status": 404,
+      "state": "HTTP_ERROR",
+      "family": "OTHER"
+    },
+    {
+      "id": "RES-022",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/posthog.efTM9phH.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "ASTRO_NAMESPACE"
+    },
+    {
+      "id": "RES-023",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/osano.D0LeXEKL.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "ASTRO_NAMESPACE"
+    },
+    {
+      "id": "RES-024",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/datadog.BT1CTkzL.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "ASTRO_NAMESPACE"
+    },
+    {
+      "id": "RES-025",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/isInternalOwnerEmbed.7mq1TQ7Y.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "ASTRO_NAMESPACE"
+    },
+    {
+      "id": "RES-026",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/intercom.CMNwOsd6.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "ASTRO_NAMESPACE"
+    },
+    {
+      "id": "RES-027",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/module.7gWLvw4D.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "ASTRO_NAMESPACE"
+    },
+    {
+      "id": "RES-028",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/env.DV7Q5qI2.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "ASTRO_NAMESPACE"
+    },
+    {
+      "id": "RES-029",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/graderSurfaces.BT0dIcax.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "ASTRO_NAMESPACE"
+    },
+    {
+      "id": "RES-030",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/featureFlags.g5fBknya.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "ASTRO_NAMESPACE"
+    },
+    {
+      "id": "RES-031",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/graderLocale.DbSZbfTd.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "ASTRO_NAMESPACE"
+    },
+    {
+      "id": "RES-032",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/reportLinkKey.D2RqLVl5.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "ASTRO_NAMESPACE"
+    },
+    {
+      "id": "RES-033",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/phone.C7XUb0Lf.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "ASTRO_NAMESPACE"
+    },
+    {
+      "id": "RES-034",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/main.BXm1TPGT.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "ASTRO_NAMESPACE"
+    },
+    {
+      "id": "RES-035",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/react.Bg3d_2vx.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "ASTRO_NAMESPACE"
+    },
+    {
+      "id": "RES-036",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/usePostHogFeatureFlagsReady.DBr_Pany.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "ASTRO_NAMESPACE"
+    },
+    {
+      "id": "RES-037",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/preload-helper.C8D_Bk6_.js",
+      "status": 200,
+      "state": "FETCHED",
+      "family": "ASTRO_NAMESPACE"
+    },
+    {
+      "id": "EXT-001",
+      "url": "https://cmp.osano.com/AzqBqTUKofHpN9BP6/bc5de159-9bc3-41aa-835b-aa6932b07086/osano.js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-002",
+      "url": "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-003",
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-004",
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-005",
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-006",
+      "url": "https://cdn.jsdelivr.net/npm/split-type@0.3.4/public/index.js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-007",
+      "url": "https://unpkg.com/smooothy",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-008",
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-009",
+      "url": "https://js.hsforms.net/forms/embed/v2.js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-010",
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/cleave.js/1.6.0/cleave.min.js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-011",
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/cleave.js/1.6.0/addons/cleave-phone.us.js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-012",
+      "url": "https://player.vimeo.com/api/player.js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-013",
+      "url": "https://maps.googleapis.com/maps/api/js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    }
+  ],
+  "edges": [
+    {
+      "from": "PAGE-1",
+      "to": "EXT-001",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/0/scripts/0"
+    },
+    {
+      "from": "PAGE-1",
+      "to": "RES-001",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/0/scripts/1"
+    },
+    {
+      "from": "PAGE-1",
+      "to": "RES-002",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/0/scripts/2"
+    },
+    {
+      "from": "PAGE-1",
+      "to": "RES-003",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/0/scripts/3"
+    },
+    {
+      "from": "PAGE-1",
+      "to": "EXT-002",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/0/scripts/4"
+    },
+    {
+      "from": "PAGE-1",
+      "to": "RES-004",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/0/scripts/5"
+    },
+    {
+      "from": "PAGE-1",
+      "to": "RES-005",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/0/scripts/6"
+    },
+    {
+      "from": "PAGE-1",
+      "to": "RES-006",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/0/scripts/7"
+    },
+    {
+      "from": "PAGE-1",
+      "to": "RES-007",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/0/scripts/8"
+    },
+    {
+      "from": "PAGE-1",
+      "to": "RES-008",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/0/scripts/9"
+    },
+    {
+      "from": "PAGE-1",
+      "to": "RES-009",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/0/scripts/10"
+    },
+    {
+      "from": "PAGE-1",
+      "to": "RES-010",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/0/scripts/11"
+    },
+    {
+      "from": "PAGE-1",
+      "to": "RES-011",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/0/scripts/12"
+    },
+    {
+      "from": "PAGE-1",
+      "to": "RES-012",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/0/scripts/13"
+    },
+    {
+      "from": "PAGE-1",
+      "to": "RES-013",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/0/scripts/14"
+    },
+    {
+      "from": "PAGE-1",
+      "to": "EXT-003",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/0/scripts/15"
+    },
+    {
+      "from": "PAGE-1",
+      "to": "EXT-004",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/0/scripts/16"
+    },
+    {
+      "from": "PAGE-1",
+      "to": "EXT-005",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/0/scripts/17"
+    },
+    {
+      "from": "PAGE-1",
+      "to": "EXT-006",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/0/scripts/18"
+    },
+    {
+      "from": "PAGE-1",
+      "to": "EXT-007",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/0/scripts/19"
+    },
+    {
+      "from": "PAGE-1",
+      "to": "EXT-008",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/0/scripts/20"
+    },
+    {
+      "from": "PAGE-1",
+      "to": "RES-014",
+      "kind": "STYLESHEET",
+      "sourcePointer": "/pages/0/styles/0"
+    },
+    {
+      "from": "PAGE-2",
+      "to": "EXT-001",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/1/scripts/0"
+    },
+    {
+      "from": "PAGE-2",
+      "to": "EXT-009",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/1/scripts/1"
+    },
+    {
+      "from": "PAGE-2",
+      "to": "EXT-010",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/1/scripts/2"
+    },
+    {
+      "from": "PAGE-2",
+      "to": "EXT-011",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/1/scripts/3"
+    },
+    {
+      "from": "PAGE-2",
+      "to": "RES-001",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/1/scripts/4"
+    },
+    {
+      "from": "PAGE-2",
+      "to": "RES-002",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/1/scripts/5"
+    },
+    {
+      "from": "PAGE-2",
+      "to": "RES-003",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/1/scripts/6"
+    },
+    {
+      "from": "PAGE-2",
+      "to": "EXT-002",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/1/scripts/7"
+    },
+    {
+      "from": "PAGE-2",
+      "to": "RES-006",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/1/scripts/8"
+    },
+    {
+      "from": "PAGE-2",
+      "to": "RES-015",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/1/scripts/9"
+    },
+    {
+      "from": "PAGE-2",
+      "to": "EXT-003",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/1/scripts/10"
+    },
+    {
+      "from": "PAGE-2",
+      "to": "EXT-004",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/1/scripts/11"
+    },
+    {
+      "from": "PAGE-2",
+      "to": "EXT-005",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/1/scripts/12"
+    },
+    {
+      "from": "PAGE-2",
+      "to": "EXT-006",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/1/scripts/13"
+    },
+    {
+      "from": "PAGE-2",
+      "to": "EXT-007",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/1/scripts/14"
+    },
+    {
+      "from": "PAGE-2",
+      "to": "EXT-008",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/1/scripts/15"
+    },
+    {
+      "from": "PAGE-2",
+      "to": "RES-014",
+      "kind": "STYLESHEET",
+      "sourcePointer": "/pages/1/styles/0"
+    },
+    {
+      "from": "PAGE-3",
+      "to": "EXT-001",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/2/scripts/0"
+    },
+    {
+      "from": "PAGE-3",
+      "to": "RES-001",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/2/scripts/1"
+    },
+    {
+      "from": "PAGE-3",
+      "to": "RES-002",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/2/scripts/2"
+    },
+    {
+      "from": "PAGE-3",
+      "to": "RES-003",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/2/scripts/3"
+    },
+    {
+      "from": "PAGE-3",
+      "to": "EXT-002",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/2/scripts/4"
+    },
+    {
+      "from": "PAGE-3",
+      "to": "RES-004",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/2/scripts/5"
+    },
+    {
+      "from": "PAGE-3",
+      "to": "RES-005",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/2/scripts/6"
+    },
+    {
+      "from": "PAGE-3",
+      "to": "RES-006",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/2/scripts/7"
+    },
+    {
+      "from": "PAGE-3",
+      "to": "RES-007",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/2/scripts/8"
+    },
+    {
+      "from": "PAGE-3",
+      "to": "RES-009",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/2/scripts/9"
+    },
+    {
+      "from": "PAGE-3",
+      "to": "RES-016",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/2/scripts/10"
+    },
+    {
+      "from": "PAGE-3",
+      "to": "RES-017",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/2/scripts/11"
+    },
+    {
+      "from": "PAGE-3",
+      "to": "EXT-003",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/2/scripts/12"
+    },
+    {
+      "from": "PAGE-3",
+      "to": "EXT-004",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/2/scripts/13"
+    },
+    {
+      "from": "PAGE-3",
+      "to": "EXT-005",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/2/scripts/14"
+    },
+    {
+      "from": "PAGE-3",
+      "to": "EXT-006",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/2/scripts/15"
+    },
+    {
+      "from": "PAGE-3",
+      "to": "EXT-007",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/2/scripts/16"
+    },
+    {
+      "from": "PAGE-3",
+      "to": "EXT-008",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/2/scripts/17"
+    },
+    {
+      "from": "PAGE-3",
+      "to": "RES-014",
+      "kind": "STYLESHEET",
+      "sourcePointer": "/pages/2/styles/0"
+    },
+    {
+      "from": "PAGE-4",
+      "to": "EXT-001",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/3/scripts/0"
+    },
+    {
+      "from": "PAGE-4",
+      "to": "RES-001",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/3/scripts/1"
+    },
+    {
+      "from": "PAGE-4",
+      "to": "RES-002",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/3/scripts/2"
+    },
+    {
+      "from": "PAGE-4",
+      "to": "RES-003",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/3/scripts/3"
+    },
+    {
+      "from": "PAGE-4",
+      "to": "EXT-002",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/3/scripts/4"
+    },
+    {
+      "from": "PAGE-4",
+      "to": "RES-006",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/3/scripts/5"
+    },
+    {
+      "from": "PAGE-4",
+      "to": "RES-015",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/3/scripts/6"
+    },
+    {
+      "from": "PAGE-4",
+      "to": "EXT-003",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/3/scripts/7"
+    },
+    {
+      "from": "PAGE-4",
+      "to": "EXT-004",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/3/scripts/8"
+    },
+    {
+      "from": "PAGE-4",
+      "to": "EXT-005",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/3/scripts/9"
+    },
+    {
+      "from": "PAGE-4",
+      "to": "EXT-006",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/3/scripts/10"
+    },
+    {
+      "from": "PAGE-4",
+      "to": "EXT-007",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/3/scripts/11"
+    },
+    {
+      "from": "PAGE-4",
+      "to": "EXT-008",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/3/scripts/12"
+    },
+    {
+      "from": "PAGE-4",
+      "to": "EXT-012",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/3/scripts/13"
+    },
+    {
+      "from": "PAGE-4",
+      "to": "RES-014",
+      "kind": "STYLESHEET",
+      "sourcePointer": "/pages/3/styles/0"
+    },
+    {
+      "from": "PAGE-5",
+      "to": "EXT-001",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/4/scripts/0"
+    },
+    {
+      "from": "PAGE-5",
+      "to": "RES-001",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/4/scripts/1"
+    },
+    {
+      "from": "PAGE-5",
+      "to": "RES-002",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/4/scripts/2"
+    },
+    {
+      "from": "PAGE-5",
+      "to": "RES-003",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/4/scripts/3"
+    },
+    {
+      "from": "PAGE-5",
+      "to": "EXT-002",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/4/scripts/4"
+    },
+    {
+      "from": "PAGE-5",
+      "to": "RES-006",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/4/scripts/5"
+    },
+    {
+      "from": "PAGE-5",
+      "to": "RES-015",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/4/scripts/6"
+    },
+    {
+      "from": "PAGE-5",
+      "to": "EXT-003",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/4/scripts/7"
+    },
+    {
+      "from": "PAGE-5",
+      "to": "EXT-004",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/4/scripts/8"
+    },
+    {
+      "from": "PAGE-5",
+      "to": "EXT-005",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/4/scripts/9"
+    },
+    {
+      "from": "PAGE-5",
+      "to": "EXT-006",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/4/scripts/10"
+    },
+    {
+      "from": "PAGE-5",
+      "to": "EXT-007",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/4/scripts/11"
+    },
+    {
+      "from": "PAGE-5",
+      "to": "EXT-008",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/4/scripts/12"
+    },
+    {
+      "from": "PAGE-5",
+      "to": "EXT-012",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/4/scripts/13"
+    },
+    {
+      "from": "PAGE-5",
+      "to": "RES-014",
+      "kind": "STYLESHEET",
+      "sourcePointer": "/pages/4/styles/0"
+    },
+    {
+      "from": "PAGE-6",
+      "to": "EXT-001",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/5/scripts/0"
+    },
+    {
+      "from": "PAGE-6",
+      "to": "RES-001",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/5/scripts/1"
+    },
+    {
+      "from": "PAGE-6",
+      "to": "RES-002",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/5/scripts/2"
+    },
+    {
+      "from": "PAGE-6",
+      "to": "RES-003",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/5/scripts/3"
+    },
+    {
+      "from": "PAGE-6",
+      "to": "EXT-002",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/5/scripts/4"
+    },
+    {
+      "from": "PAGE-6",
+      "to": "RES-006",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/5/scripts/5"
+    },
+    {
+      "from": "PAGE-6",
+      "to": "RES-015",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/5/scripts/6"
+    },
+    {
+      "from": "PAGE-6",
+      "to": "EXT-003",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/5/scripts/7"
+    },
+    {
+      "from": "PAGE-6",
+      "to": "EXT-004",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/5/scripts/8"
+    },
+    {
+      "from": "PAGE-6",
+      "to": "EXT-005",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/5/scripts/9"
+    },
+    {
+      "from": "PAGE-6",
+      "to": "EXT-006",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/5/scripts/10"
+    },
+    {
+      "from": "PAGE-6",
+      "to": "EXT-007",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/5/scripts/11"
+    },
+    {
+      "from": "PAGE-6",
+      "to": "EXT-008",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/5/scripts/12"
+    },
+    {
+      "from": "PAGE-6",
+      "to": "RES-014",
+      "kind": "STYLESHEET",
+      "sourcePointer": "/pages/5/styles/0"
+    },
+    {
+      "from": "PAGE-7",
+      "to": "EXT-001",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/6/scripts/0"
+    },
+    {
+      "from": "PAGE-7",
+      "to": "RES-001",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/6/scripts/1"
+    },
+    {
+      "from": "PAGE-7",
+      "to": "RES-002",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/6/scripts/2"
+    },
+    {
+      "from": "PAGE-7",
+      "to": "RES-003",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/6/scripts/3"
+    },
+    {
+      "from": "PAGE-7",
+      "to": "EXT-002",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/6/scripts/4"
+    },
+    {
+      "from": "PAGE-7",
+      "to": "RES-006",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/6/scripts/5"
+    },
+    {
+      "from": "PAGE-7",
+      "to": "RES-015",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/6/scripts/6"
+    },
+    {
+      "from": "PAGE-7",
+      "to": "EXT-003",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/6/scripts/7"
+    },
+    {
+      "from": "PAGE-7",
+      "to": "EXT-004",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/6/scripts/8"
+    },
+    {
+      "from": "PAGE-7",
+      "to": "EXT-005",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/6/scripts/9"
+    },
+    {
+      "from": "PAGE-7",
+      "to": "EXT-006",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/6/scripts/10"
+    },
+    {
+      "from": "PAGE-7",
+      "to": "EXT-007",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/6/scripts/11"
+    },
+    {
+      "from": "PAGE-7",
+      "to": "EXT-008",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/6/scripts/12"
+    },
+    {
+      "from": "PAGE-7",
+      "to": "RES-014",
+      "kind": "STYLESHEET",
+      "sourcePointer": "/pages/6/styles/0"
+    },
+    {
+      "from": "PAGE-8",
+      "to": "EXT-001",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/7/scripts/0"
+    },
+    {
+      "from": "PAGE-8",
+      "to": "RES-018",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/7/scripts/1"
+    },
+    {
+      "from": "PAGE-8",
+      "to": "EXT-013",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/7/scripts/2"
+    },
+    {
+      "from": "PAGE-8",
+      "to": "RES-019",
+      "kind": "SCRIPT_OR_MODULEPRELOAD",
+      "sourcePointer": "/pages/7/scripts/3"
+    },
+    {
+      "from": "RES-002",
+      "to": "RES-020",
+      "targetUrl": "https://www.owner.com/analytics.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 404,
+      "sourcePointer": "/resources/1/lexical_dependency_candidates/0",
+      "runtimeImport": "HOLD"
+    },
+    {
+      "from": "RES-002",
+      "to": "RES-021",
+      "targetUrl": "https://www.owner.com/gtm.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 404,
+      "sourcePointer": "/resources/1/lexical_dependency_candidates/1",
+      "runtimeImport": "HOLD"
+    },
+    {
+      "from": "RES-018",
+      "to": "RES-024",
+      "targetUrl": "https://www.owner.com/_apps/grader/assets/_astro/datadog.BT1CTkzL.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 200,
+      "sourcePointer": "/resources/17/lexical_dependency_candidates/0",
+      "runtimeImport": "HOLD"
+    },
+    {
+      "from": "RES-018",
+      "to": "RES-025",
+      "targetUrl": "https://www.owner.com/_apps/grader/assets/_astro/isInternalOwnerEmbed.7mq1TQ7Y.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 200,
+      "sourcePointer": "/resources/17/lexical_dependency_candidates/1",
+      "runtimeImport": "HOLD"
+    },
+    {
+      "from": "RES-018",
+      "to": "RES-023",
+      "targetUrl": "https://www.owner.com/_apps/grader/assets/_astro/osano.D0LeXEKL.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 200,
+      "sourcePointer": "/resources/17/lexical_dependency_candidates/2",
+      "runtimeImport": "HOLD"
+    },
+    {
+      "from": "RES-018",
+      "to": "RES-022",
+      "targetUrl": "https://www.owner.com/_apps/grader/assets/_astro/posthog.efTM9phH.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 200,
+      "sourcePointer": "/resources/17/lexical_dependency_candidates/3",
+      "runtimeImport": "HOLD"
+    },
+    {
+      "from": "RES-019",
+      "to": "RES-026",
+      "targetUrl": "https://www.owner.com/_apps/grader/assets/_astro/intercom.CMNwOsd6.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 200,
+      "sourcePointer": "/resources/18/lexical_dependency_candidates/0",
+      "runtimeImport": "HOLD"
+    },
+    {
+      "from": "RES-022",
+      "to": "RES-028",
+      "targetUrl": "https://www.owner.com/_apps/grader/assets/_astro/env.DV7Q5qI2.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 200,
+      "sourcePointer": "/resources/21/lexical_dependency_candidates/0",
+      "runtimeImport": "HOLD"
+    },
+    {
+      "from": "RES-022",
+      "to": "RES-030",
+      "targetUrl": "https://www.owner.com/_apps/grader/assets/_astro/featureFlags.g5fBknya.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 200,
+      "sourcePointer": "/resources/21/lexical_dependency_candidates/1",
+      "runtimeImport": "HOLD"
+    },
+    {
+      "from": "RES-022",
+      "to": "RES-031",
+      "targetUrl": "https://www.owner.com/_apps/grader/assets/_astro/graderLocale.DbSZbfTd.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 200,
+      "sourcePointer": "/resources/21/lexical_dependency_candidates/2",
+      "runtimeImport": "HOLD"
+    },
+    {
+      "from": "RES-022",
+      "to": "RES-029",
+      "targetUrl": "https://www.owner.com/_apps/grader/assets/_astro/graderSurfaces.BT0dIcax.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 200,
+      "sourcePointer": "/resources/21/lexical_dependency_candidates/3",
+      "runtimeImport": "HOLD"
+    },
+    {
+      "from": "RES-022",
+      "to": "RES-027",
+      "targetUrl": "https://www.owner.com/_apps/grader/assets/_astro/module.7gWLvw4D.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 200,
+      "sourcePointer": "/resources/21/lexical_dependency_candidates/4",
+      "runtimeImport": "HOLD"
+    },
+    {
+      "from": "RES-022",
+      "to": "RES-033",
+      "targetUrl": "https://www.owner.com/_apps/grader/assets/_astro/phone.C7XUb0Lf.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 200,
+      "sourcePointer": "/resources/21/lexical_dependency_candidates/5",
+      "runtimeImport": "HOLD"
+    },
+    {
+      "from": "RES-022",
+      "to": "RES-032",
+      "targetUrl": "https://www.owner.com/_apps/grader/assets/_astro/reportLinkKey.D2RqLVl5.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 200,
+      "sourcePointer": "/resources/21/lexical_dependency_candidates/6",
+      "runtimeImport": "HOLD"
+    },
+    {
+      "from": "RES-023",
+      "to": "RES-027",
+      "targetUrl": "https://www.owner.com/_apps/grader/assets/_astro/module.7gWLvw4D.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 200,
+      "sourcePointer": "/resources/22/lexical_dependency_candidates/0",
+      "runtimeImport": "HOLD"
+    },
+    {
+      "from": "RES-024",
+      "to": "RES-028",
+      "targetUrl": "https://www.owner.com/_apps/grader/assets/_astro/env.DV7Q5qI2.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 200,
+      "sourcePointer": "/resources/23/lexical_dependency_candidates/0",
+      "runtimeImport": "HOLD"
+    },
+    {
+      "from": "RES-024",
+      "to": "RES-034",
+      "targetUrl": "https://www.owner.com/_apps/grader/assets/_astro/main.BXm1TPGT.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 200,
+      "sourcePointer": "/resources/23/lexical_dependency_candidates/1",
+      "runtimeImport": "HOLD"
+    },
+    {
+      "from": "RES-024",
+      "to": "RES-022",
+      "targetUrl": "https://www.owner.com/_apps/grader/assets/_astro/posthog.efTM9phH.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 200,
+      "sourcePointer": "/resources/23/lexical_dependency_candidates/2",
+      "runtimeImport": "HOLD"
+    },
+    {
+      "from": "RES-026",
+      "to": "RES-028",
+      "targetUrl": "https://www.owner.com/_apps/grader/assets/_astro/env.DV7Q5qI2.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 200,
+      "sourcePointer": "/resources/25/lexical_dependency_candidates/0",
+      "runtimeImport": "HOLD"
+    },
+    {
+      "from": "RES-026",
+      "to": "RES-030",
+      "targetUrl": "https://www.owner.com/_apps/grader/assets/_astro/featureFlags.g5fBknya.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 200,
+      "sourcePointer": "/resources/25/lexical_dependency_candidates/1",
+      "runtimeImport": "HOLD"
+    },
+    {
+      "from": "RES-026",
+      "to": "RES-035",
+      "targetUrl": "https://www.owner.com/_apps/grader/assets/_astro/react.Bg3d_2vx.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 200,
+      "sourcePointer": "/resources/25/lexical_dependency_candidates/2",
+      "runtimeImport": "HOLD"
+    },
+    {
+      "from": "RES-026",
+      "to": "RES-036",
+      "targetUrl": "https://www.owner.com/_apps/grader/assets/_astro/usePostHogFeatureFlagsReady.DBr_Pany.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 200,
+      "sourcePointer": "/resources/25/lexical_dependency_candidates/3",
+      "runtimeImport": "HOLD"
+    },
+    {
+      "from": "RES-034",
+      "to": "RES-037",
+      "targetUrl": "https://www.owner.com/_apps/grader/assets/_astro/preload-helper.C8D_Bk6_.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 200,
+      "sourcePointer": "/resources/33/lexical_dependency_candidates/0",
+      "runtimeImport": "HOLD"
+    },
+    {
+      "from": "RES-036",
+      "to": "RES-035",
+      "targetUrl": "https://www.owner.com/_apps/grader/assets/_astro/react.Bg3d_2vx.js",
+      "kind": "LEXICAL_CANDIDATE",
+      "targetStatus": 200,
+      "sourcePointer": "/resources/35/lexical_dependency_candidates/0",
+      "runtimeImport": "HOLD"
+    }
+  ],
+  "runtimeGraph": "HOLD"
+}

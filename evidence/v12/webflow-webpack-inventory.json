@@ -1,0 +1,710 @@
+{
+  "scope": "MARKETING_ASSET_LEVEL",
+  "resources": [
+    {
+      "id": "RES-001",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c%2F689e5ba67671442434f3ca35%2F6a517cdf22baabd2e32df8b4%2Fdatadogrum-1.0.0.js",
+      "filename": "69b9330c8b70142e4e5f7d3c%2F689e5ba67671442434f3ca35%2F6a517cdf22baabd2e32df8b4%2Fdatadogrum-1.0.0.js",
+      "family": "OTHER",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 653,
+      "sha256": "45af14a8dfd4685fb7a2d93202d8b8d61dd4328b0cc290df1f7136560472b613",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/0",
+      "directRoutes": [
+        "/",
+        "/pricing",
+        "/how-owner-works",
+        "/restaurant-website-ai",
+        "/restaurant-seo",
+        "/case-studies",
+        "/blog"
+      ],
+      "maps": [
+        {
+          "pointer": "/maps/0",
+          "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c%2F689e5ba67671442434f3ca35%2F6a517cdf22baabd2e32df8b4%2Fdatadogrum-1.0.0.js.map",
+          "status": 403,
+          "state": "HTTP_ERROR",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-002",
+      "url": "https://www.owner.com/haqt6iy0yx2eNjliOTMzMGM4YjcwMTQyZTRlNWY3ZDNj/Bivoiw0mvMwT5MHpvzKh99s-Aw",
+      "filename": "Bivoiw0mvMwT5MHpvzKh99s-Aw",
+      "family": "OTHER",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 660138,
+      "sha256": "0523f3586fc6fcdad34bedd91f0615c24083c90ba53df399bc18a638587efe55",
+      "markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/1",
+      "directRoutes": [
+        "/",
+        "/pricing",
+        "/how-owner-works",
+        "/restaurant-website-ai",
+        "/restaurant-seo",
+        "/case-studies",
+        "/blog"
+      ],
+      "maps": [],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-003",
+      "url": "https://www.owner.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      "filename": "email-decode.min.js",
+      "family": "OTHER",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 1239,
+      "sha256": "2595496fe48df6fcf9b1bc57c29a744c121eb4dd11566466bc13d2e52e6bbcc8",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/2",
+      "directRoutes": [
+        "/",
+        "/pricing",
+        "/how-owner-works",
+        "/restaurant-website-ai",
+        "/restaurant-seo",
+        "/case-studies",
+        "/blog"
+      ],
+      "maps": [
+        {
+          "pointer": "/maps/1",
+          "url": "https://www.owner.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js.map",
+          "status": 404,
+          "state": "HTTP_ERROR",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-004",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.a3140c51201be139.js",
+      "filename": "webflow.schunk.a3140c51201be139.js",
+      "family": "WEBFLOW_WEBPACK_FILENAME",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 41433,
+      "sha256": "f10c6fa12764374e526e2e99726c4fc5df492aa1357286b5e5a2342ce5341f54",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": true,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/3",
+      "directRoutes": [
+        "/",
+        "/how-owner-works"
+      ],
+      "maps": [
+        {
+          "pointer": "/maps/2",
+          "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.a3140c51201be139.js.map",
+          "status": null,
+          "state": "SKIPPED_SCOPE_OR_BLOCK",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-005",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.c42549641b7d4501.js",
+      "filename": "webflow.schunk.c42549641b7d4501.js",
+      "family": "WEBFLOW_WEBPACK_FILENAME",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 304844,
+      "sha256": "607722432d4ddeba975fd45aad48dd4ac68c28c8b8511f25b64f3a5c1e86fc06",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": true,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/4",
+      "directRoutes": [
+        "/",
+        "/how-owner-works"
+      ],
+      "maps": [
+        {
+          "pointer": "/maps/3",
+          "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.c42549641b7d4501.js.map",
+          "status": null,
+          "state": "SKIPPED_SCOPE_OR_BLOCK",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-006",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.7678e32879ac56c6.js",
+      "filename": "webflow.schunk.7678e32879ac56c6.js",
+      "family": "WEBFLOW_WEBPACK_FILENAME",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 50709,
+      "sha256": "0cdcf4f4aff7c8bc8449008f9bacb6cd293c4f00467b116c6740cb151a4a761c",
+      "markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": true,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/5",
+      "directRoutes": [
+        "/",
+        "/pricing",
+        "/how-owner-works",
+        "/restaurant-website-ai",
+        "/restaurant-seo",
+        "/case-studies",
+        "/blog"
+      ],
+      "maps": [
+        {
+          "pointer": "/maps/4",
+          "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.7678e32879ac56c6.js.map",
+          "status": null,
+          "state": "SKIPPED_SCOPE_OR_BLOCK",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-007",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.72533d9aae0f8576.js",
+      "filename": "webflow.schunk.72533d9aae0f8576.js",
+      "family": "WEBFLOW_WEBPACK_FILENAME",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 78497,
+      "sha256": "1873bacccc6e26a36a72555ded653c757250deb8990accdd093145fd69c3cec0",
+      "markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": true,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/6",
+      "directRoutes": [
+        "/",
+        "/how-owner-works"
+      ],
+      "maps": [
+        {
+          "pointer": "/maps/5",
+          "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.72533d9aae0f8576.js.map",
+          "status": null,
+          "state": "SKIPPED_SCOPE_OR_BLOCK",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-008",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.155ea2100295e315.js",
+      "filename": "webflow.schunk.155ea2100295e315.js",
+      "family": "WEBFLOW_WEBPACK_FILENAME",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 224383,
+      "sha256": "d93ee1e0b6ce8dcacb82e0bf6795509366b256c74a3d401f588b11ba29a2ec6d",
+      "markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": true,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/7",
+      "directRoutes": [
+        "/"
+      ],
+      "maps": [
+        {
+          "pointer": "/maps/6",
+          "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.155ea2100295e315.js.map",
+          "status": null,
+          "state": "SKIPPED_SCOPE_OR_BLOCK",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-009",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.61d0cf372c33aec0.js",
+      "filename": "webflow.schunk.61d0cf372c33aec0.js",
+      "family": "WEBFLOW_WEBPACK_FILENAME",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 17367,
+      "sha256": "2837995fa343e17d8ec3f769dd49146291ac87585cc11afda72446551cd4db8b",
+      "markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": true,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/8",
+      "directRoutes": [
+        "/",
+        "/how-owner-works"
+      ],
+      "maps": [
+        {
+          "pointer": "/maps/7",
+          "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.61d0cf372c33aec0.js.map",
+          "status": null,
+          "state": "SKIPPED_SCOPE_OR_BLOCK",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-010",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.1646bc3d89ebc021.js",
+      "filename": "webflow.schunk.1646bc3d89ebc021.js",
+      "family": "WEBFLOW_WEBPACK_FILENAME",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 10160,
+      "sha256": "da1f338bba665fd920e1e008910cfff106dfea4273343fb11654b2981f2f135a",
+      "markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": true,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/9",
+      "directRoutes": [
+        "/"
+      ],
+      "maps": [
+        {
+          "pointer": "/maps/8",
+          "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.1646bc3d89ebc021.js.map",
+          "status": null,
+          "state": "SKIPPED_SCOPE_OR_BLOCK",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-011",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.40429cc5.c962f13a1b50382d.js",
+      "filename": "webflow.40429cc5.c962f13a1b50382d.js",
+      "family": "WEBFLOW_WEBPACK_FILENAME",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 51601,
+      "sha256": "70c6e846ca8dc1bd06249bf6308d99756fd1420148d614931997973c69f0db28",
+      "markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": true,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/10",
+      "directRoutes": [
+        "/"
+      ],
+      "maps": [
+        {
+          "pointer": "/maps/9",
+          "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.40429cc5.c962f13a1b50382d.js.map",
+          "status": null,
+          "state": "SKIPPED_SCOPE_OR_BLOCK",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-012",
+      "url": "https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js",
+      "filename": "gsap.min.js",
+      "family": "MOTION_LIBRARY_URL",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 72927,
+      "sha256": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/11",
+      "directRoutes": [
+        "/"
+      ],
+      "maps": [
+        {
+          "pointer": "/maps/10",
+          "url": "https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js.map",
+          "status": null,
+          "state": "SKIPPED_SCOPE_OR_BLOCK",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-013",
+      "url": "https://cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js",
+      "filename": "ScrollTrigger.min.js",
+      "family": "MOTION_LIBRARY_URL",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 44575,
+      "sha256": "b0b14d67b55b0c43c756ac0b106cfcb09d0879945f6ead64451065b0672916a2",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/12",
+      "directRoutes": [
+        "/"
+      ],
+      "maps": [
+        {
+          "pointer": "/maps/11",
+          "url": "https://cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js.map",
+          "status": null,
+          "state": "SKIPPED_SCOPE_OR_BLOCK",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-014",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/css/owner-redesign-2026.webflow.shared.70a9ae38b.min.css",
+      "filename": "owner-redesign-2026.webflow.shared.70a9ae38b.min.css",
+      "family": "WEBFLOW_SHARED_CSS",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 507768,
+      "sha256": "8ad6245387e862f2f9968f3f9972efa6912e78ed325f36d62e8fa5a98c95f1c9",
+      "markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": false,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/13",
+      "directRoutes": [
+        "/",
+        "/pricing",
+        "/how-owner-works",
+        "/restaurant-website-ai",
+        "/restaurant-seo",
+        "/case-studies",
+        "/blog"
+      ],
+      "maps": [
+        {
+          "pointer": "/maps/12",
+          "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/css/owner-redesign-2026.webflow.shared.70a9ae38b.min.css.map",
+          "status": null,
+          "state": "SKIPPED_SCOPE_OR_BLOCK",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-015",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.3cc512ae.609844688aba0b3e.js",
+      "filename": "webflow.3cc512ae.609844688aba0b3e.js",
+      "family": "WEBFLOW_WEBPACK_FILENAME",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 1085,
+      "sha256": "e98334522aca8ed75689987e6010e2881abb1a41bcefb9774b87401dd1cb3214",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": true,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/14",
+      "directRoutes": [
+        "/pricing",
+        "/restaurant-website-ai",
+        "/restaurant-seo",
+        "/case-studies",
+        "/blog"
+      ],
+      "maps": [
+        {
+          "pointer": "/maps/13",
+          "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.3cc512ae.609844688aba0b3e.js.map",
+          "status": null,
+          "state": "SKIPPED_SCOPE_OR_BLOCK",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-016",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.fd9b9ef8be011933.js",
+      "filename": "webflow.schunk.fd9b9ef8be011933.js",
+      "family": "WEBFLOW_WEBPACK_FILENAME",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 45685,
+      "sha256": "14b98ab531532c02c7e7d98f2802ee20ad0f25c09db423488966357da71fcf14",
+      "markers": {
+        "webflow": true,
+        "vite": false,
+        "webpack": true,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/15",
+      "directRoutes": [
+        "/how-owner-works"
+      ],
+      "maps": [
+        {
+          "pointer": "/maps/14",
+          "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.fd9b9ef8be011933.js.map",
+          "status": null,
+          "state": "SKIPPED_SCOPE_OR_BLOCK",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    },
+    {
+      "id": "RES-017",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.9ef23b89.415a3f6a6e5a0a37.js",
+      "filename": "webflow.9ef23b89.415a3f6a6e5a0a37.js",
+      "family": "WEBFLOW_WEBPACK_FILENAME",
+      "status": 200,
+      "state": "FETCHED",
+      "bytes": 1893,
+      "sha256": "14f56f4b138c12f72bea428c1d55c052267b942c2e8c1389e53e0488a93765a9",
+      "markers": {
+        "webflow": false,
+        "vite": false,
+        "webpack": true,
+        "next": false,
+        "react": false
+      },
+      "sourcePointer": "/resources/16",
+      "directRoutes": [
+        "/how-owner-works"
+      ],
+      "maps": [
+        {
+          "pointer": "/maps/15",
+          "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.9ef23b89.415a3f6a6e5a0a37.js.map",
+          "status": null,
+          "state": "SKIPPED_SCOPE_OR_BLOCK",
+          "method": [
+            "ADJACENT_SUFFIX"
+          ]
+        }
+      ],
+      "internalModules": "HOLD",
+      "roleEvidence": "FILENAME_OR_LEXICAL_MARKERS_ONLY"
+    }
+  ],
+  "webpackIds": [
+    "RES-004",
+    "RES-005",
+    "RES-006",
+    "RES-007",
+    "RES-008",
+    "RES-009",
+    "RES-010",
+    "RES-011",
+    "RES-015",
+    "RES-016",
+    "RES-017"
+  ],
+  "externalRefs": [
+    {
+      "id": "EXT-001",
+      "url": "https://cmp.osano.com/AzqBqTUKofHpN9BP6/bc5de159-9bc3-41aa-835b-aa6932b07086/osano.js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-002",
+      "url": "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-003",
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-004",
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-005",
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-006",
+      "url": "https://cdn.jsdelivr.net/npm/split-type@0.3.4/public/index.js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-007",
+      "url": "https://unpkg.com/smooothy",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-008",
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-009",
+      "url": "https://js.hsforms.net/forms/embed/v2.js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-010",
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/cleave.js/1.6.0/cleave.min.js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-011",
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/cleave.js/1.6.0/addons/cleave-phone.us.js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    },
+    {
+      "id": "EXT-012",
+      "url": "https://player.vimeo.com/api/player.js",
+      "status": null,
+      "state": "NOT_FETCHED_IN_AUDIT",
+      "family": "EXTERNAL_REFERENCE"
+    }
+  ]
+}

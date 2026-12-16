@@ -1,0 +1,482 @@
+{
+  "maps": [
+    {
+      "id": "MAP-1",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c%2F689e5ba67671442434f3ca35%2F6a517cdf22baabd2e32df8b4%2Fdatadogrum-1.0.0.js.map",
+      "status": 403,
+      "state": "HTTP_ERROR",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c%2F689e5ba67671442434f3ca35%2F6a517cdf22baabd2e32df8b4%2Fdatadogrum-1.0.0.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/0",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-2",
+      "url": "https://www.owner.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js.map",
+      "status": 404,
+      "state": "HTTP_ERROR",
+      "discovery": [
+        {
+          "from": "https://www.owner.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/1",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-3",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.a3140c51201be139.js.map",
+      "status": null,
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.a3140c51201be139.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/2",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-4",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.c42549641b7d4501.js.map",
+      "status": null,
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.c42549641b7d4501.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/3",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-5",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.7678e32879ac56c6.js.map",
+      "status": null,
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.7678e32879ac56c6.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/4",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-6",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.72533d9aae0f8576.js.map",
+      "status": null,
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.72533d9aae0f8576.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/5",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-7",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.155ea2100295e315.js.map",
+      "status": null,
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.155ea2100295e315.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/6",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-8",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.61d0cf372c33aec0.js.map",
+      "status": null,
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.61d0cf372c33aec0.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/7",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-9",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.1646bc3d89ebc021.js.map",
+      "status": null,
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.1646bc3d89ebc021.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/8",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-10",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.40429cc5.c962f13a1b50382d.js.map",
+      "status": null,
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.40429cc5.c962f13a1b50382d.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/9",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-11",
+      "url": "https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js.map",
+      "status": null,
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/10",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-12",
+      "url": "https://cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js.map",
+      "status": null,
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/11",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-13",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/css/owner-redesign-2026.webflow.shared.70a9ae38b.min.css.map",
+      "status": null,
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/css/owner-redesign-2026.webflow.shared.70a9ae38b.min.css",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/12",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-14",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.3cc512ae.609844688aba0b3e.js.map",
+      "status": null,
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.3cc512ae.609844688aba0b3e.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/13",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-15",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.fd9b9ef8be011933.js.map",
+      "status": null,
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.schunk.fd9b9ef8be011933.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/14",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-16",
+      "url": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.9ef23b89.415a3f6a6e5a0a37.js.map",
+      "status": null,
+      "state": "SKIPPED_SCOPE_OR_BLOCK",
+      "discovery": [
+        {
+          "from": "https://cdn.prod.website-files.com/69b9330c8b70142e4e5f7d3c/js/webflow.9ef23b89.415a3f6a6e5a0a37.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/15",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-17",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/Root.astro_astro_type_script_index_0_lang.C8jFHZl2.js.map",
+      "status": 508,
+      "state": "HTTP_ERROR",
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/Root.astro_astro_type_script_index_0_lang.C8jFHZl2.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/16",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-18",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/demo.astro_astro_type_script_index_0_lang.CpdnFQjE.js.map",
+      "status": 508,
+      "state": "HTTP_ERROR",
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/demo.astro_astro_type_script_index_0_lang.CpdnFQjE.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/17",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-19",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/posthog.efTM9phH.js.map",
+      "status": 508,
+      "state": "HTTP_ERROR",
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/posthog.efTM9phH.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/18",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-20",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/osano.D0LeXEKL.js.map",
+      "status": 508,
+      "state": "HTTP_ERROR",
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/osano.D0LeXEKL.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/19",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-21",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/datadog.BT1CTkzL.js.map",
+      "status": 508,
+      "state": "HTTP_ERROR",
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/datadog.BT1CTkzL.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/20",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-22",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/isInternalOwnerEmbed.7mq1TQ7Y.js.map",
+      "status": 508,
+      "state": "HTTP_ERROR",
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/isInternalOwnerEmbed.7mq1TQ7Y.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/21",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-23",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/intercom.CMNwOsd6.js.map",
+      "status": 508,
+      "state": "HTTP_ERROR",
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/intercom.CMNwOsd6.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/22",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-24",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/module.7gWLvw4D.js.map",
+      "status": 508,
+      "state": "HTTP_ERROR",
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/module.7gWLvw4D.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/23",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-25",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/env.DV7Q5qI2.js.map",
+      "status": 508,
+      "state": "HTTP_ERROR",
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/env.DV7Q5qI2.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/24",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-26",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/graderSurfaces.BT0dIcax.js.map",
+      "status": 508,
+      "state": "HTTP_ERROR",
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/graderSurfaces.BT0dIcax.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/25",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-27",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/featureFlags.g5fBknya.js.map",
+      "status": 508,
+      "state": "HTTP_ERROR",
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/featureFlags.g5fBknya.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/26",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-28",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/graderLocale.DbSZbfTd.js.map",
+      "status": 508,
+      "state": "HTTP_ERROR",
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/graderLocale.DbSZbfTd.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/27",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-29",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/reportLinkKey.D2RqLVl5.js.map",
+      "status": 508,
+      "state": "HTTP_ERROR",
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/reportLinkKey.D2RqLVl5.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/28",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-30",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/phone.C7XUb0Lf.js.map",
+      "status": 508,
+      "state": "HTTP_ERROR",
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/phone.C7XUb0Lf.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/29",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-31",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/main.BXm1TPGT.js.map",
+      "status": 508,
+      "state": "HTTP_ERROR",
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/main.BXm1TPGT.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/30",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-32",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/react.Bg3d_2vx.js.map",
+      "status": 508,
+      "state": "HTTP_ERROR",
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/react.Bg3d_2vx.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/31",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-33",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/usePostHogFeatureFlagsReady.DBr_Pany.js.map",
+      "status": 508,
+      "state": "HTTP_ERROR",
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/usePostHogFeatureFlagsReady.DBr_Pany.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/32",
+      "recovery": "HOLD"
+    },
+    {
+      "id": "MAP-34",
+      "url": "https://www.owner.com/_apps/grader/assets/_astro/preload-helper.C8D_Bk6_.js.map",
+      "status": 508,
+      "state": "HTTP_ERROR",
+      "discovery": [
+        {
+          "from": "https://www.owner.com/_apps/grader/assets/_astro/preload-helper.C8D_Bk6_.js",
+          "method": "ADJACENT_SUFFIX"
+        }
+      ],
+      "sourcePointer": "/maps/33",
+      "recovery": "HOLD"
+    }
+  ],
+  "valid": 0,
+  "scope": "HISTORICAL_ONLY"
+}
