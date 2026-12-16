@@ -6,7 +6,7 @@ permissions:
   contents: read
 jobs:
   checks:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
@@ -21,7 +21,20 @@ jobs:
       - run: npm test
       - run: node --test tests/offline-v14.test.mjs
       - run: npm run build
-      - run: npx playwright install --with-deps chromium
+      - name: Install Chromium and system dependencies
+        run: |
+          # The calibration used Ubuntu 26.04 with Playwright's full dependency set.
+          # Microsoft package feeds are unrelated to this job; disable only dedicated feeds on this ephemeral runner.
+          for f in /etc/apt/sources.list.d/*; do
+            [ -f "$f" ] || continue
+            case "$f" in *.list|*.sources)
+              if grep -q 'packages.microsoft.com' "$f" && ! grep -E '^[[:space:]]*(deb |URIs:)' "$f" | grep -qv 'packages.microsoft.com'; then
+                sudo mv "$f" "$f.disabled-v15"
+              fi
+              ;;
+            esac
+          done
+          npx playwright install --with-deps chromium
       - run: npm run test:e2e
       - run: node scripts/summarize-v15.mjs
       - uses: actions/upload-artifact@v4

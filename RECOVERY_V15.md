@@ -7,3 +7,5 @@ Static design tokens and component selector inventory, computed typography/style
 
 ## Calibration
 Run 49733006864: 86/86 tests, 24 full-page PNGs, 24 exact within-run repeat hashes, 323 geometry records, 135 typography records, 294 small-target observations (not WCAG violations), zero active animations in 24 reduced-motion captures, no horizontal overflow. Artifact 16969187518 downloaded, SHA-256 and CRC verified, 24 PNG hashes independently verified, 70 expected browser tests, 16 historical evidence blobs and lockfile match. Detailed observed registers and PNGs are in the artifact under visual-v15/. Pin manifest from that archive; cross-run regression pending.
+
+Regression attempt 49733370332 failed before browser tests because unrelated Microsoft apt feed returned HTTP 403. Pin Ubuntu 26.04 (calibration OS) and disable only dedicated Microsoft apt feeds on ephemeral CI runner; retain full Chromium dependency installation and exact screenshot gates. Five measured register hashes also pinned. No test thresholds relaxed.

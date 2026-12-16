@@ -51,6 +51,24 @@
     "activeAnimations": 0,
     "manifestSha256": "95bd21687380c62746c8fe65ff0588465f71b77e53803a41d3dbf90bc24a9636",
     "historicalEvidenceMatches": 16,
-    "lockfileMatch": true
+    "lockfileMatch": true,
+    "registerSha256": {
+      "responsive-geometry.json": "33430c6922c2a0401b11710b5c10ac98af7df4222f9c431a941d3fe9eda76b41",
+      "typography-inventory.json": "d534985a6197ea058d2a329ebccae391b42d81e46dcb8b0f3c7bf5a4fe8d1166",
+      "accessibility-register.json": "d42499e70f5c2a01570db04b78f6a1b3231f848e9453069e4f9efaa902b6e568",
+      "motion-readiness.json": "f1bcea7e517363705ea4ce052c3e221c2f788b15c73db89d3f998d25973f2515",
+      "summary.json": "a0a91237c1f8300bc6d4d0f8e7f2eaaee414de9e65de2f5c8ff3c1315f48bec0"
+    },
+    "runner": {
+      "os": "ubuntu-26.04",
+      "imageVersion": "20261129.15.1",
+      "chromium": "160.0.8195.19"
+    }
+  },
+  "regressionAttempt": {
+    "run": 49733370332,
+    "job": 153204513230,
+    "status": "INFRASTRUCTURE_FAILURE",
+    "reason": "Microsoft apt repository HTTP 403; browser tests and visual comparison skipped"
   }
 }
