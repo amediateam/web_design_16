@@ -1,7 +1,7 @@
 {
   "version": "1.3",
   "baseCommit": "405d361b349ab356e6adca5a4d3d91401ebf63ff",
-  "status": "CI_PENDING",
+  "status": "ROUTE_INTELLIGENCE_AND_LOCAL_CI_PASS_ORIGINAL_RECOVERY_HOLD",
   "priorCI": 49730177276,
   "priorArtifact": {
     "id": 16966324952,
@@ -69,5 +69,53 @@
   "newOriginRequests": 0,
   "sourceBodiesImported": 0,
   "deployed": false,
-  "advanceV2": false
+  "advanceV2": false,
+  "ci": {
+    "run": 49730793885,
+    "job": 153196172542,
+    "testedCommit": "c3b0632cebfee53cb7b59108d80432a864b33db7",
+    "conclusion": "success",
+    "offlineV12": "PASS",
+    "offlineV13": "PASS",
+    "unitPassed": 4,
+    "unitTotal": 4,
+    "browserPassed": 27,
+    "browserTotal": 27,
+    "build": "PASS",
+    "artifact": 16968350938,
+    "artifactSha256": "3335cdfbdbbeaae5841af8aa658aaabb6c1235168b7b0f1389aef2884d250ac2",
+    "artifactBytes": 247330,
+    "artifactContentVerified": true,
+    "crc": "PASS",
+    "artifactV12BlobMatches": 8,
+    "artifactV13BlobMatches": 8,
+    "lockfileBlobMatch": true,
+    "browserReport": {
+      "total": 27,
+      "expected": 27,
+      "unexpected": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    "artifactV13Blobs": {
+      "component-boundary-hypotheses.json": "87ee4160d69d0da460706ff6d0cc9abd05591aaf",
+      "integration-boundaries.json": "67a694592b4fac196e703aaf80d91efc6d5f9f7d",
+      "page-family-clusters.json": "f8eb0a33ad9be956eda145bff332cf2e4b512ad5",
+      "prioritized-recovery-backlog.json": "c043f72969611ad1a4f004ee329ce2be67d197bb",
+      "reconstruction-blueprint.json": "778a56c83b0867bdf01a74e651234f7c4d3ee891",
+      "route-similarity-matrix.json": "d7b5ecdf45c0c405435c8f44d15e3cc432475e03",
+      "route-taxonomy.json": "11ceb444158209e366611daea3f9b0e21bf032d3",
+      "shared-resource-intersection-matrix.json": "aa70a44246e96a6873ce5db3ac8f9b4fc5ac67a9"
+    }
+  },
+  "preservation": {
+    "baselineFiles": 46,
+    "finalFiles": 57,
+    "identicalHistoricalFiles": 45,
+    "modifiedHistoricalFiles": [
+      ".github/workflows/ci.yml"
+    ],
+    "appAndTestsIdentical": true,
+    "lockfileBlob": "6ebd2d8b93ea4981a53ae7b16a8b7fda20a51707"
+  }
 }
