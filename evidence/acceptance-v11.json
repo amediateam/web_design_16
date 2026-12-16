@@ -56,7 +56,10 @@
     "sourceMapSkipped": 14,
     "validMaps": 0,
     "declaredMaps": 0,
-    "inlineMaps": 0
+    "inlineMaps": 0,
+    "outOfScopeScriptRefs": 13,
+    "preservedFile": "evidence/public-audit-v1.json",
+    "preservedBlob": "81db0b799621618a5c6c0754b8154485d87ffba6"
   },
   "framework": {
     "marketing": "WEBFLOW_WEBPACK_CONFIRMED",
@@ -72,7 +75,18 @@
     "packageRecords": 123,
     "archiveVerified": true,
     "repositoryState": "VERIFIED_ARTIFACT_IMPORTED",
-    "lockedCI": "PENDING"
+    "lockedCI": "PENDING",
+    "repositoryCommit": "a3e267d865709264d76d7519572979cd0e636d7f",
+    "gitBlob": "6ebd2d8b93ea4981a53ae7b16a8b7fda20a51707",
+    "versions": {
+      "react": "19.3.1",
+      "reactDom": "19.3.1",
+      "reactRouterDom": "7.18.7",
+      "vite": "7.3.8",
+      "viteReactPlugin": "5.2.0",
+      "playwright": "1.66.0"
+    },
+    "lockedRun": 49727737899
   },
   "holds": [
     "Exact source maps (14 skipped; 20 HTTP errors)",
@@ -84,5 +98,16 @@
   ],
   "originalCodeImported": 0,
   "deployed": false,
-  "advanceV2": false
+  "advanceV2": false,
+  "importRuns": [
+    {
+      "id": 49727682361,
+      "state": "FAIL_WORKFLOW_PERMISSION",
+      "reason": "Actions token rejected workflow YAML modification"
+    },
+    {
+      "id": 49727737899,
+      "state": "PRESERVATION_PASS_LOCKED_CHECKS_PENDING"
+    }
+  ]
 }
