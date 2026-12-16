@@ -1,0 +1,390 @@
+{
+  "scope": "LOCAL_INDEPENDENT_BASELINE",
+  "browser": "160.0.8195.19",
+  "rows": [
+    {
+      "key": "desktop-01",
+      "path": "/",
+      "profile": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "document": {
+        "width": 1440,
+        "height": 2011
+      },
+      "sha256": "87259675f8351ccfaee74948064ebdd92ba11959ffe1a09e6dfdb9ac33f8999d",
+      "bytes": 134990
+    },
+    {
+      "key": "desktop-02",
+      "path": "/pricing",
+      "profile": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "document": {
+        "width": 1440,
+        "height": 900
+      },
+      "sha256": "3ba28c41b7366e8fbf9a190b55c84a60e54bf46f7e3b73f23e7247853e5ae858",
+      "bytes": 61470
+    },
+    {
+      "key": "desktop-03",
+      "path": "/how-owner-works",
+      "profile": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "document": {
+        "width": 1440,
+        "height": 900
+      },
+      "sha256": "7df060029bc06d9e61d41e5585d54abebfab88272cd8c0a70086afabb9119e1e",
+      "bytes": 49310
+    },
+    {
+      "key": "desktop-04",
+      "path": "/restaurant-website-ai",
+      "profile": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "document": {
+        "width": 1440,
+        "height": 900
+      },
+      "sha256": "ed1288654d0ef41e0021a4abb6fd51de52f2402ab0c8ecf471b645ed79d6059a",
+      "bytes": 52002
+    },
+    {
+      "key": "desktop-05",
+      "path": "/restaurant-seo",
+      "profile": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "document": {
+        "width": 1440,
+        "height": 900
+      },
+      "sha256": "8b6a6ea3c89f9bbe17a22f75b2ecd2b35e6f85998f28377235aecf101f8367bc",
+      "bytes": 50660
+    },
+    {
+      "key": "desktop-06",
+      "path": "/case-studies",
+      "profile": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "document": {
+        "width": 1440,
+        "height": 900
+      },
+      "sha256": "c8f2830a74049dbba108718fe7ce976e71e50ab60fbef5e3fca64d6e2462e24b",
+      "bytes": 50999
+    },
+    {
+      "key": "desktop-07",
+      "path": "/blog",
+      "profile": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "document": {
+        "width": 1440,
+        "height": 900
+      },
+      "sha256": "9f71ca2fb67de3292aba41a6f949083cbde82c48e06dd4062fcd13d59286c387",
+      "bytes": 44968
+    },
+    {
+      "key": "desktop-08",
+      "path": "/demo",
+      "profile": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "document": {
+        "width": 1440,
+        "height": 900
+      },
+      "sha256": "20ae129a8e722df7c9874abe765dcaf8fe13d141b72fdb344d52f87e060cd60d",
+      "bytes": 53112
+    },
+    {
+      "key": "mobile-01",
+      "path": "/",
+      "profile": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "document": {
+        "width": 390,
+        "height": 2084
+      },
+      "sha256": "533965a6690f45132dff96138f1f170ace0f54dc83dc9236b2383c5a11845660",
+      "bytes": 99272
+    },
+    {
+      "key": "mobile-02",
+      "path": "/pricing",
+      "profile": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "document": {
+        "width": 390,
+        "height": 906
+      },
+      "sha256": "ba71ef778eb53e39dfd09b4bf6ad15e34a39e61bd52c053a60a845ee7febf2b6",
+      "bytes": 46877
+    },
+    {
+      "key": "mobile-03",
+      "path": "/how-owner-works",
+      "profile": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "document": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "5d2d05c82e51df4aaf9656132063c671c13a507f753305c90d1d1d0941db3e7e",
+      "bytes": 32605
+    },
+    {
+      "key": "mobile-04",
+      "path": "/restaurant-website-ai",
+      "profile": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "document": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "447dab0e90b670c125d7439e83ee5e6710ea430f2c9e23ac05c5c9b961ce6496",
+      "bytes": 35470
+    },
+    {
+      "key": "mobile-05",
+      "path": "/restaurant-seo",
+      "profile": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "document": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "3f6bd60e12524acf4be883aa2ef66d48a74c20355047688226aba666eb9d7711",
+      "bytes": 32169
+    },
+    {
+      "key": "mobile-06",
+      "path": "/case-studies",
+      "profile": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "document": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "534c00d8459094b7720561e9648b58ceee4263d172e1405c9055459f299c921c",
+      "bytes": 33786
+    },
+    {
+      "key": "mobile-07",
+      "path": "/blog",
+      "profile": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "document": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "e1d0439bf81122a4dc33e7a785d1a18c465ac7d5a3f0fd404d181b60c6740b9a",
+      "bytes": 30404
+    },
+    {
+      "key": "mobile-08",
+      "path": "/demo",
+      "profile": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "document": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "5c4d38a148829f46bf6a3ecfd6ed245f3ea8e9169791d533f09a74256a9c1176",
+      "bytes": 32972
+    },
+    {
+      "key": "tablet-01",
+      "path": "/",
+      "profile": "tablet",
+      "viewport": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1
+      },
+      "document": {
+        "width": 768,
+        "height": 1595
+      },
+      "sha256": "82dabbcecf028f56f039d4690bba8b365762917a29ba9ecb1081e91c152a5f44",
+      "bytes": 101115
+    },
+    {
+      "key": "tablet-02",
+      "path": "/pricing",
+      "profile": "tablet",
+      "viewport": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1
+      },
+      "document": {
+        "width": 768,
+        "height": 1024
+      },
+      "sha256": "3cdd3fe2d65b6d00dd6af387b477d0b81ec727926c4904399b1513b164724346",
+      "bytes": 48501
+    },
+    {
+      "key": "tablet-03",
+      "path": "/how-owner-works",
+      "profile": "tablet",
+      "viewport": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1
+      },
+      "document": {
+        "width": 768,
+        "height": 1024
+      },
+      "sha256": "114d7afb061e1c6b31637345f8417ee2ca42efbfce450723a68e87be1cbb518c",
+      "bytes": 35672
+    },
+    {
+      "key": "tablet-04",
+      "path": "/restaurant-website-ai",
+      "profile": "tablet",
+      "viewport": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1
+      },
+      "document": {
+        "width": 768,
+        "height": 1024
+      },
+      "sha256": "7ad5029d3bd79f1bdacbcd062f7fc3556a4f2167318e6d9700574c78648de5c4",
+      "bytes": 37227
+    },
+    {
+      "key": "tablet-05",
+      "path": "/restaurant-seo",
+      "profile": "tablet",
+      "viewport": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1
+      },
+      "document": {
+        "width": 768,
+        "height": 1024
+      },
+      "sha256": "22775599671d57a7b3d371fed42c26c1274be43da0e7f39a2f380e383de47f9b",
+      "bytes": 34562
+    },
+    {
+      "key": "tablet-06",
+      "path": "/case-studies",
+      "profile": "tablet",
+      "viewport": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1
+      },
+      "document": {
+        "width": 768,
+        "height": 1024
+      },
+      "sha256": "ad511c78856dbb9e134148feebec895ff18322796f8f5d1284105652edaff921",
+      "bytes": 36830
+    },
+    {
+      "key": "tablet-07",
+      "path": "/blog",
+      "profile": "tablet",
+      "viewport": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1
+      },
+      "document": {
+        "width": 768,
+        "height": 1024
+      },
+      "sha256": "96ade343a9afaa59ab7cb3ea567a090beadd650f2725adc2451882c492cfdc16",
+      "bytes": 32195
+    },
+    {
+      "key": "tablet-08",
+      "path": "/demo",
+      "profile": "tablet",
+      "viewport": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1
+      },
+      "document": {
+        "width": 768,
+        "height": 1024
+      },
+      "sha256": "9a25eeafbf59a6706bddf067911b89a0a154a1169ace58c3003ee462dc6490a7",
+      "bytes": 36172
+    }
+  ]
+}

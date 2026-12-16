@@ -1,7 +1,7 @@
 {
   "version": "1.5",
   "baseCommit": "f7652237525174fa9354cdfaf0f2310f8be30415",
-  "status": "CALIBRATION_PENDING",
+  "status": "CALIBRATION_PASS_CROSS_RUN_PENDING",
   "priorCI": [
     49732347849,
     49732619521
@@ -31,5 +31,26 @@
   ],
   "newOriginRequests": 0,
   "deployed": false,
-  "advanceV2": false
+  "advanceV2": false,
+  "calibration": {
+    "run": 49733006864,
+    "job": 153203343820,
+    "testedCommit": "296c7cdd345704bce1a3968bcc75fdd4eeb71c24",
+    "tests": 86,
+    "unit": 16,
+    "browser": 70,
+    "artifact": 16969187518,
+    "artifactSha256": "a13ce5174d4d216ef2e32bd237ca0795c5a2c57d62a7815d3d85bbf7c4e5a169",
+    "artifactBytes": 1417436,
+    "crc": "PASS",
+    "screenshotHashesVerified": 24,
+    "repeatMatches": 24,
+    "geometryRecords": 323,
+    "typographyRecords": 135,
+    "smallTargetObservations": 294,
+    "activeAnimations": 0,
+    "manifestSha256": "95bd21687380c62746c8fe65ff0588465f71b77e53803a41d3dbf90bc24a9636",
+    "historicalEvidenceMatches": 16,
+    "lockfileMatch": true
+  }
 }
