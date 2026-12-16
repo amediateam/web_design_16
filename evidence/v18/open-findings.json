@@ -1,0 +1,115 @@
+{
+  "scope": "LOCAL_LOOPBACK_CHROMIUM_MEASUREMENTS",
+  "runs": [
+    49742461559,
+    49743100597
+  ],
+  "artifacts": [
+    16973003475,
+    16973685762
+  ],
+  "findings": [
+    {
+      "id": "PERF-18-01",
+      "status": "HOLD_CAUSAL_ATTRIBUTION",
+      "priority": "P0",
+      "observation": "Sum of observed layout-shift events on initial Home and Pricing loads reproduced in both runs; this is not field CLS or a session-window CLS calculation.",
+      "groups": [
+        {
+          "path": "/",
+          "profile": "desktop",
+          "median": 0.9088888888888889
+        },
+        {
+          "path": "/",
+          "profile": "mobile",
+          "median": 0.9075829383886256
+        },
+        {
+          "path": "/pricing",
+          "profile": "desktop",
+          "median": 0.348787109375
+        },
+        {
+          "path": "/pricing",
+          "profile": "mobile",
+          "median": 0.6245513440988523
+        }
+      ],
+      "next": "Capture layout-shift sources and timestamps, isolate transient lazy-loading fallback and layout; only integrate candidate after protected V1.5–V1.7 regression gates."
+    },
+    {
+      "id": "PERF-18-02",
+      "status": "HOLD_LEAK_CAUSAL_PROOF",
+      "priority": "P1",
+      "observation": "After warmup and five route cycles, used heap increased despite forced GC; live DOM and observed listener counts stable. Does not prove leak.",
+      "runsByProfile": [
+        {
+          "run": 49742461559,
+          "profile": "desktop",
+          "firstBytes": 3420720,
+          "lastBytes": 3851048
+        },
+        {
+          "run": 49742461559,
+          "profile": "mobile",
+          "firstBytes": 3417096,
+          "lastBytes": 3864324
+        },
+        {
+          "run": 49743100597,
+          "profile": "desktop",
+          "firstBytes": 3420812,
+          "lastBytes": 3857568
+        },
+        {
+          "run": 49743100597,
+          "profile": "mobile",
+          "firstBytes": 3420968,
+          "lastBytes": 3868204
+        }
+      ],
+      "finalCounters": {
+        "documentElements": 80,
+        "mainElements": 42,
+        "cdpNodes": 133,
+        "cdpJsEventListeners": 186,
+        "windowKeydownListeners": 1,
+        "checkpoints": 12
+      },
+      "next": "Measure longer controlled runs with heap snapshots and retaining paths, and distinguish test instrumentation/history growth from retained application objects."
+    },
+    {
+      "id": "PERF-18-03",
+      "status": "HOLD_MEASUREMENT_ATTRIBUTION",
+      "priority": "P1",
+      "observation": "Heading-ready median varies between runs and includes locator polling, so it is not a pure render-ready measurement.",
+      "firstMediansMs": {
+        "desktop": 395.5,
+        "mobile": 374.55
+      },
+      "finalMediansMs": {
+        "desktop": 843.55,
+        "mobile": 845.1
+      },
+      "next": "Use in-page MutationObserver/Performance marks without Playwright polling delay; retain raw prior measurements."
+    },
+    {
+      "id": "SEC-18-01",
+      "status": "HOLD_DEPLOYMENT_ENVIRONMENT",
+      "priority": "P0",
+      "observation": "Vite preview returns 200 with enforced meta CSP, but none of seven inspected security response headers are present. No production host exists to validate.",
+      "headers": [
+        "content-security-policy",
+        "strict-transport-security",
+        "x-content-type-options",
+        "x-frame-options",
+        "referrer-policy",
+        "permissions-policy",
+        "cross-origin-opener-policy"
+      ],
+      "next": "Validate host-specific HTTP header policy, frame-ancestors and TLS before any deployment; no deployment authorized."
+    }
+  ],
+  "appChanges": 0
+}

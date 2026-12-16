@@ -1,0 +1,19 @@
+{
+  "scope": "LOCAL_DETERMINISTIC_V18_REGISTER",
+  "artifact": 16973685762,
+  "testedCommit": "899f31d3f5d2d9ff1d6f493b3e4b6ea6a1b2ec46",
+  "sha256": "4ee99201fe22e86e19571934c7652b2674d2038a360e3d209418150062cfbf6a",
+  "members": [
+    "bundle files",
+    "enforced CSP probe invariants and positive controls",
+    "ordered route transitions and sorted scripts",
+    "live DOM and explicit window keydown invariants"
+  ],
+  "excluded": [
+    "timing measurements",
+    "heap bytes",
+    "HTTP request-attempt notifications",
+    "runtime-specific CDP counters"
+  ],
+  "futureCrossRunVerification": "PINNED_NOT_YET_OBSERVED"
+}
