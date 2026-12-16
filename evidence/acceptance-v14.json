@@ -1,7 +1,7 @@
 {
   "version": "1.4",
   "baseCommit": "9763020902a85788caf32e9286ad86c5f0dc9af8",
-  "status": "CI_PENDING",
+  "status": "INDEPENDENT_ARCHITECTURE_AND_LOCAL_RUNTIME_CI_PASS_ORIGINAL_RECOVERY_HOLD",
   "previousCI": [
     49730793885,
     49730965526
@@ -11,7 +11,15 @@
     "sha256": "3335cdfbdbbeaae5841af8aa658aaabb6c1235168b7b0f1389aef2884d250ac2",
     "crc": "PASS",
     "evidenceMembers": 16,
-    "lockSha256Match": true
+    "lockSha256Match": true,
+    "evidenceBlobMatches": 16,
+    "browserReport": {
+      "total": 27,
+      "expected": 27,
+      "unexpected": 0,
+      "flaky": 0,
+      "skipped": 0
+    }
   },
   "counts": {
     "paths": 175,
@@ -36,5 +44,56 @@
   "externalIntegrationsEnabled": 0,
   "deployed": false,
   "advanceV2": false,
-  "aliasCompatibility": "React Router canonical match for layout only; exact route registry remains unchanged"
+  "aliasCompatibility": "React Router canonical match for layout only; exact route registry remains unchanged",
+  "ci": {
+    "run": 49732347849,
+    "job": 153201183890,
+    "testedCommit": "c575c80a69057d8e31c6572b47d8e53618063dc4",
+    "conclusion": "success",
+    "firstRun": 49732247160,
+    "firstRunConclusion": "success",
+    "firstRunTests": 57,
+    "offlineV12": "PASS",
+    "offlineV13": "PASS",
+    "offlineV14": "PASS",
+    "unitPassed": 16,
+    "unitTotal": 16,
+    "browserPassed": 44,
+    "browserTotal": 44,
+    "testsPassed": 60,
+    "testsTotal": 60,
+    "build": "PASS",
+    "artifact": 16968751683,
+    "artifactSha256": "0dee7356dfa5cc04ce2662ecf87e93c99f384b2e2b4110a4f69e90ad2d2535c2",
+    "artifactBytes": 255646,
+    "artifactContentVerified": true,
+    "crc": "PASS",
+    "artifactV12BlobMatches": 8,
+    "artifactV13BlobMatches": 8,
+    "lockfileSha256Match": true,
+    "browserReport": {
+      "total": 44,
+      "expected": 44,
+      "unexpected": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    "artifactAcceptanceSnapshot": "CI_PENDING at tested commit; final acceptance recorded after artifact verification"
+  },
+  "preservation": {
+    "baselineFiles": 57,
+    "finalFiles": 72,
+    "identicalHistoricalFiles": 52,
+    "modifiedHistoricalFiles": [
+      ".github/workflows/ci.yml",
+      "src/App.jsx",
+      "src/pages/Demo.jsx",
+      "src/services/restaurants.js",
+      "vite.config.js"
+    ],
+    "historicalTestsIdentical": true,
+    "historicalEvidenceIdentical": true,
+    "routeConfigIdentical": true,
+    "lockfileBlob": "6ebd2d8b93ea4981a53ae7b16a8b7fda20a51707"
+  }
 }
