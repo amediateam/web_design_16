@@ -1,0 +1,45 @@
+{
+  "version": "1.8.1",
+  "baseCommit": "b68fb2d889c9b635ec35666abebc5510802e51ae",
+  "status": "CI_PENDING",
+  "priorClosing": {
+    "run": 49743876070,
+    "job": 153238735672,
+    "artifact": 16972604529,
+    "sha256": "9e8bd1d42d9f4ce88e7abdb76b74d3745403bbe97d2103e4754e2f77cedf70f3",
+    "conclusion": "success",
+    "tests": 197,
+    "deterministicPin": "PASS",
+    "byteMatches": {
+      "v15": 54,
+      "v16": 113,
+      "v17": 41,
+      "registers": 16,
+      "dist": 9,
+      "lockfile": true
+    }
+  },
+  "planned": {
+    "oldTests": 197,
+    "newTests": 22,
+    "total": 219,
+    "layoutSamples": 60,
+    "heapRuns": 10,
+    "heapSnapshots": 20,
+    "heapCheckpoints": 60,
+    "postWarmTransitions": 1600
+  },
+  "holds": [
+    "Layout shift cause pending actual measurements",
+    "Heap leak causal attribution",
+    "Production headers/TLS",
+    "Dependency advisory audit",
+    "Field CWV/INP",
+    "Manual accessibility",
+    "Original runtime/source/API/visual/motion",
+    "Source/media rights"
+  ],
+  "newOriginRequests": 0,
+  "deployed": false,
+  "advanceV2": false
+}

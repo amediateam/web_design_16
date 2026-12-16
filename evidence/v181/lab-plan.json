@@ -1,0 +1,61 @@
+{
+  "scope": "LOCAL_DIAGNOSTIC_ONLY",
+  "base": "b68fb2d889c9b635ec35666abebc5510802e51ae",
+  "baseline": {
+    "closingRun": 49743876070,
+    "closingJob": 153238735672,
+    "artifact": 16972604529,
+    "deterministicSha256": "4ee99201fe22e86e19571934c7652b2674d2038a360e3d209418150062cfbf6a",
+    "visualFiles": 54,
+    "interactionFiles": 113,
+    "behaviorFiles": 41,
+    "distFiles": 9,
+    "historicalRegisters": 16,
+    "priorTests": 197
+  },
+  "layout": {
+    "profiles": [
+      "desktop",
+      "mobile"
+    ],
+    "paths": [
+      "/",
+      "/pricing"
+    ],
+    "conditions": [
+      "control",
+      "delay",
+      "reserve"
+    ],
+    "repetitions": 5,
+    "samples": 60,
+    "delayMs": 600,
+    "reservePx": {
+      "desktop:/": 1796.484,
+      "desktop:/pricing": 641.609,
+      "mobile:/": 1815.719,
+      "mobile:/pricing": 638.391
+    },
+    "reserveProvenance": "V1.5 footer y minus header bottom; diagnostic fixed height not general production solution",
+    "source": "visual-v15/records/{desktop,mobile}-{01,02}.json"
+  },
+  "heap": {
+    "profile": "desktop",
+    "modes": [
+      "push",
+      "replace"
+    ],
+    "repetitions": 5,
+    "postWarmCycles": 20,
+    "routeTransitionsPerCycle": 8,
+    "snapshotsPerRun": 2,
+    "analysis": "Strong non-weak BFS paths from snapshot root; sample paths only, not dominator tree or leak proof"
+  },
+  "planned": {
+    "layoutTests": 12,
+    "heapTests": 10,
+    "newBrowserTests": 22,
+    "totalTests": 219
+  },
+  "noApplicationChanges": true
+}
