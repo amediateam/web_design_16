@@ -42,5 +42,15 @@
   ],
   "newOriginRequests": 0,
   "deployed": false,
-  "advanceV2": false
+  "advanceV2": false,
+  "attempts": [
+    {
+      "run": 49742346475,
+      "job": 153233755069,
+      "status": "LAB_PARSER_FAILURE",
+      "reason": "CSP attribute apostrophes encoded as &#39; by Vite; raw string assertion rejected equivalent policy",
+      "browser": "NOT_RUN",
+      "fix": "Decode CSP meta attribute apostrophes before exact policy assertion; no app/CSP changes"
+    }
+  ]
 }
